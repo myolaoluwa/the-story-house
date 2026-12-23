@@ -1,0 +1,11 @@
+.env
+.env.*
+.git
+.vercel
+.next
+node_modules
+supabase
+data
+test-results
+playwright-report
+*.tsbuildinfo

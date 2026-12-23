@@ -1,0 +1,685 @@
+requirement_id,source_document,source_page,source_line,source_section,source_text,implementation_module,row_type,implementation_status,implementation_reference,verification_status,verification_evidence
+STRUCT-0001,OFFICE WEBSITE STRUCTURE.pdf,1,1,Document context,OFFICE WEBSITE STRUCTURE,Reference Context,requirement_or_heading,planned,,not_run,
+STRUCT-0002,OFFICE WEBSITE STRUCTURE.pdf,1,2,Document context,"Complete List of Website Sections, Pages and Subsections",Reference Context,requirement_or_heading,planned,,not_run,
+STRUCT-0003,OFFICE WEBSITE STRUCTURE.pdf,1,3,1. HOME PAGE,1. HOME PAGE,Public Home,requirement_or_heading,planned,,not_run,
+STRUCT-0004,OFFICE WEBSITE STRUCTURE.pdf,1,4,1. HOME PAGE,Main banner and company introduction,Public Home,requirement_or_heading,partial,app/page.tsx,partial,tests/landing.mjs and docs/IMPLEMENTATION_STATUS.md Phase 13
+STRUCT-0005,OFFICE WEBSITE STRUCTURE.pdf,1,5,1. HOME PAGE,Welcome message,Public Home,requirement_or_heading,planned,,not_run,
+STRUCT-0006,OFFICE WEBSITE STRUCTURE.pdf,1,6,1. HOME PAGE,Overview of the company’s services,Public Home,requirement_or_heading,partial,app/page.tsx,partial,tests/landing.mjs and docs/IMPLEMENTATION_STATUS.md Phase 13
+STRUCT-0007,OFFICE WEBSITE STRUCTURE.pdf,1,7,1. HOME PAGE,Featured services,Public Home,requirement_or_heading,partial,app/page.tsx,partial,tests/landing.mjs and docs/IMPLEMENTATION_STATUS.md Phase 13
+STRUCT-0008,OFFICE WEBSITE STRUCTURE.pdf,1,8,1. HOME PAGE,Featured authors,Public Home,requirement_or_heading,partial,app/highlights.tsx,partial,tests/highlights.test.ts and tests/discovery.test.ts
+STRUCT-0009,OFFICE WEBSITE STRUCTURE.pdf,1,9,1. HOME PAGE,Featured books,Public Home,requirement_or_heading,partial,app/highlights.tsx,partial,tests/highlights.test.ts and tests/discovery.test.ts
+STRUCT-0010,OFFICE WEBSITE STRUCTURE.pdf,1,10,1. HOME PAGE,Latest published books,Public Home,requirement_or_heading,partial,app/highlights.tsx,partial,tests/highlights.test.ts and tests/discovery.test.ts
+STRUCT-0011,OFFICE WEBSITE STRUCTURE.pdf,1,11,1. HOME PAGE,Featured projects,Public Home,requirement_or_heading,planned,,not_run,
+STRUCT-0012,OFFICE WEBSITE STRUCTURE.pdf,1,12,1. HOME PAGE,Portfolio highlights,Public Home,requirement_or_heading,partial,app/editing-example.tsx,partial,tests/landing.mjs and docs/IMPLEMENTATION_STATUS.md Phase 13
+STRUCT-0013,OFFICE WEBSITE STRUCTURE.pdf,1,13,1. HOME PAGE,Client testimonials,Public Home,requirement_or_heading,partial,app/highlights.tsx,partial,tests/highlights.test.ts and tests/discovery.test.ts
+STRUCT-0014,OFFICE WEBSITE STRUCTURE.pdf,1,14,1. HOME PAGE,Author success stories,Public Home,requirement_or_heading,planned,,not_run,
+STRUCT-0015,OFFICE WEBSITE STRUCTURE.pdf,1,15,1. HOME PAGE,Latest blog posts,Public Home,requirement_or_heading,partial,app/highlights.tsx,partial,tests/highlights.test.ts and tests/discovery.test.ts
+STRUCT-0016,OFFICE WEBSITE STRUCTURE.pdf,1,16,1. HOME PAGE,How our services work,Public Home,requirement_or_heading,partial,app/page.tsx,partial,tests/landing.mjs and docs/IMPLEMENTATION_STATUS.md Phase 13
+STRUCT-0017,OFFICE WEBSITE STRUCTURE.pdf,1,17,1. HOME PAGE,Call-to-action buttons,Public Home,requirement_or_heading,partial,app/page.tsx,partial,tests/landing.mjs and docs/IMPLEMENTATION_STATUS.md Phase 13
+STRUCT-0018,OFFICE WEBSITE STRUCTURE.pdf,1,18,1. HOME PAGE,Contact information,Public Home,requirement_or_heading,planned,,not_run,
+STRUCT-0019,OFFICE WEBSITE STRUCTURE.pdf,1,19,1. HOME PAGE,Newsletter subscription,Public Home,requirement_or_heading,planned,,not_run,
+STRUCT-0020,OFFICE WEBSITE STRUCTURE.pdf,1,20,2. ABOUT US,2. ABOUT US,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0021,OFFICE WEBSITE STRUCTURE.pdf,1,21,2. ABOUT US,Company Overview,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0022,OFFICE WEBSITE STRUCTURE.pdf,1,22,2. ABOUT US,Our Story,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0023,OFFICE WEBSITE STRUCTURE.pdf,1,23,2. ABOUT US,Our Mission,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0024,OFFICE WEBSITE STRUCTURE.pdf,1,24,2. ABOUT US,Our Vision,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0025,OFFICE WEBSITE STRUCTURE.pdf,1,25,2. ABOUT US,Our Core Values,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0026,OFFICE WEBSITE STRUCTURE.pdf,1,26,2. ABOUT US,Our Goals and Objectives,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0027,OFFICE WEBSITE STRUCTURE.pdf,1,27,2. ABOUT US,Why Choose Us?,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0028,OFFICE WEBSITE STRUCTURE.pdf,1,28,2. ABOUT US,What Makes Us Different?,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0029,OFFICE WEBSITE STRUCTURE.pdf,1,29,2. ABOUT US,Our Working Process,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0030,OFFICE WEBSITE STRUCTURE.pdf,1,30,2. ABOUT US,Our Quality Standards,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0031,OFFICE WEBSITE STRUCTURE.pdf,1,31,2. ABOUT US,Meet Our Team,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0032,OFFICE WEBSITE STRUCTURE.pdf,1,32,2. ABOUT US,Our Experience and Expertise,About and Team,requirement_or_heading,planned,,not_run,
+STRUCT-0033,OFFICE WEBSITE STRUCTURE.pdf,1,33,3. SERVICES,3. SERVICES,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0034,OFFICE WEBSITE STRUCTURE.pdf,1,34,3. SERVICES,A. Book Writing and Ghostwriting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0035,OFFICE WEBSITE STRUCTURE.pdf,1,35,3. SERVICES,Book Writing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0036,OFFICE WEBSITE STRUCTURE.pdf,2,1,3. SERVICES,Ebook Writing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0037,OFFICE WEBSITE STRUCTURE.pdf,2,2,3. SERVICES,Ghostwriting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0038,OFFICE WEBSITE STRUCTURE.pdf,2,3,3. SERVICES,Fiction Writing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0039,OFFICE WEBSITE STRUCTURE.pdf,2,4,3. SERVICES,Nonfiction Writing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0040,OFFICE WEBSITE STRUCTURE.pdf,2,5,3. SERVICES,Children’s Book Writing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0041,OFFICE WEBSITE STRUCTURE.pdf,2,6,3. SERVICES,Manuscript Development,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0042,OFFICE WEBSITE STRUCTURE.pdf,2,7,3. SERVICES,Book Outlining,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0043,OFFICE WEBSITE STRUCTURE.pdf,2,8,3. SERVICES,Book Research,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0044,OFFICE WEBSITE STRUCTURE.pdf,2,9,3. SERVICES,Book Description Writing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0045,OFFICE WEBSITE STRUCTURE.pdf,2,10,3. SERVICES,Author Biography Writing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0046,OFFICE WEBSITE STRUCTURE.pdf,2,11,3. SERVICES,Book Content Development,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0047,OFFICE WEBSITE STRUCTURE.pdf,2,12,3. SERVICES,B. Editing and Proofreading,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0048,OFFICE WEBSITE STRUCTURE.pdf,2,13,3. SERVICES,Developmental Editing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0049,OFFICE WEBSITE STRUCTURE.pdf,2,14,3. SERVICES,Manuscript Editing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0050,OFFICE WEBSITE STRUCTURE.pdf,2,15,3. SERVICES,Line Editing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0051,OFFICE WEBSITE STRUCTURE.pdf,2,16,3. SERVICES,Copyediting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0052,OFFICE WEBSITE STRUCTURE.pdf,2,17,3. SERVICES,Grammar and Punctuation Correction,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0053,OFFICE WEBSITE STRUCTURE.pdf,2,18,3. SERVICES,Proofreading,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0054,OFFICE WEBSITE STRUCTURE.pdf,2,19,3. SERVICES,Structural Editing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0055,OFFICE WEBSITE STRUCTURE.pdf,2,20,3. SERVICES,Manuscript Review,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0056,OFFICE WEBSITE STRUCTURE.pdf,2,21,3. SERVICES,C. Book Cover Design and Graphic Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0057,OFFICE WEBSITE STRUCTURE.pdf,2,22,3. SERVICES,Ebook Cover Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0058,OFFICE WEBSITE STRUCTURE.pdf,2,23,3. SERVICES,Paperback Cover Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0059,OFFICE WEBSITE STRUCTURE.pdf,2,24,3. SERVICES,Hardcover Cover Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0060,OFFICE WEBSITE STRUCTURE.pdf,2,25,3. SERVICES,Full-Wrap Book Cover Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0061,OFFICE WEBSITE STRUCTURE.pdf,2,26,3. SERVICES,Children’s Book Cover Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0062,OFFICE WEBSITE STRUCTURE.pdf,2,27,3. SERVICES,Coloring Book Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0063,OFFICE WEBSITE STRUCTURE.pdf,2,28,3. SERVICES,Book Illustrations,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0064,OFFICE WEBSITE STRUCTURE.pdf,2,29,3. SERVICES,Interior Book Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0065,OFFICE WEBSITE STRUCTURE.pdf,2,30,3. SERVICES,Book Promotional Graphics,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0066,OFFICE WEBSITE STRUCTURE.pdf,2,31,3. SERVICES,Social Media Graphics,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0067,OFFICE WEBSITE STRUCTURE.pdf,2,32,3. SERVICES,Author Branding Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0068,OFFICE WEBSITE STRUCTURE.pdf,2,33,3. SERVICES,Marketing Flyers and Banners,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0069,OFFICE WEBSITE STRUCTURE.pdf,2,34,3. SERVICES,Promotional Posters,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0070,OFFICE WEBSITE STRUCTURE.pdf,2,35,3. SERVICES,Book Mockup Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0071,OFFICE WEBSITE STRUCTURE.pdf,2,36,3. SERVICES,D. Book Formatting and Typesetting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0072,OFFICE WEBSITE STRUCTURE.pdf,2,37,3. SERVICES,Ebook Formatting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0073,OFFICE WEBSITE STRUCTURE.pdf,2,38,3. SERVICES,Kindle Formatting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0074,OFFICE WEBSITE STRUCTURE.pdf,2,39,3. SERVICES,Paperback Formatting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0075,OFFICE WEBSITE STRUCTURE.pdf,3,1,3. SERVICES,Hardcover Formatting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0076,OFFICE WEBSITE STRUCTURE.pdf,3,2,3. SERVICES,Print-Ready Book Formatting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0077,OFFICE WEBSITE STRUCTURE.pdf,3,3,3. SERVICES,Interior Layout Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0078,OFFICE WEBSITE STRUCTURE.pdf,3,4,3. SERVICES,Children’s Book Formatting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0079,OFFICE WEBSITE STRUCTURE.pdf,3,5,3. SERVICES,Coloring Book Formatting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0080,OFFICE WEBSITE STRUCTURE.pdf,3,6,3. SERVICES,Formatting for Amazon KDP,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0081,OFFICE WEBSITE STRUCTURE.pdf,3,7,3. SERVICES,Formatting for IngramSpark,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0082,OFFICE WEBSITE STRUCTURE.pdf,3,8,3. SERVICES,Formatting for Lulu,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0083,OFFICE WEBSITE STRUCTURE.pdf,3,9,3. SERVICES,Formatting for Other Publishing Platforms,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0084,OFFICE WEBSITE STRUCTURE.pdf,3,10,3. SERVICES,E. Book Publishing Services,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0085,OFFICE WEBSITE STRUCTURE.pdf,3,11,3. SERVICES,Amazon Kindle Direct Publishing (KDP),Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0086,OFFICE WEBSITE STRUCTURE.pdf,3,12,3. SERVICES,Kindle Ebook Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0087,OFFICE WEBSITE STRUCTURE.pdf,3,13,3. SERVICES,Paperback Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0088,OFFICE WEBSITE STRUCTURE.pdf,3,14,3. SERVICES,Hardcover Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0089,OFFICE WEBSITE STRUCTURE.pdf,3,15,3. SERVICES,KDP Book Setup,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0090,OFFICE WEBSITE STRUCTURE.pdf,3,16,3. SERVICES,Book Metadata Setup,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0091,OFFICE WEBSITE STRUCTURE.pdf,3,17,3. SERVICES,Book Categories and Keywords,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0092,OFFICE WEBSITE STRUCTURE.pdf,3,18,3. SERVICES,ISBN Guidance,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0093,OFFICE WEBSITE STRUCTURE.pdf,3,19,3. SERVICES,Book Upload and Publishing Support,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0094,OFFICE WEBSITE STRUCTURE.pdf,3,20,3. SERVICES,Publishing File Preparation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0095,OFFICE WEBSITE STRUCTURE.pdf,3,21,3. SERVICES,IngramSpark Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0096,OFFICE WEBSITE STRUCTURE.pdf,3,22,3. SERVICES,Paperback Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0097,OFFICE WEBSITE STRUCTURE.pdf,3,23,3. SERVICES,Hardcover Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0098,OFFICE WEBSITE STRUCTURE.pdf,3,24,3. SERVICES,Ebook Distribution,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0099,OFFICE WEBSITE STRUCTURE.pdf,3,25,3. SERVICES,Print Distribution Setup,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0100,OFFICE WEBSITE STRUCTURE.pdf,3,26,3. SERVICES,Interior File Preparation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0101,OFFICE WEBSITE STRUCTURE.pdf,3,27,3. SERVICES,Cover File Preparation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0102,OFFICE WEBSITE STRUCTURE.pdf,3,28,3. SERVICES,ISBN and Metadata Guidance,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0103,OFFICE WEBSITE STRUCTURE.pdf,3,29,3. SERVICES,IngramSpark Account and Book Setup,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0104,OFFICE WEBSITE STRUCTURE.pdf,3,30,3. SERVICES,Lulu Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0105,OFFICE WEBSITE STRUCTURE.pdf,3,31,3. SERVICES,Ebook Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0106,OFFICE WEBSITE STRUCTURE.pdf,3,32,3. SERVICES,Paperback Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0107,OFFICE WEBSITE STRUCTURE.pdf,3,33,3. SERVICES,Hardcover Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0108,OFFICE WEBSITE STRUCTURE.pdf,3,34,3. SERVICES,Print-on-Demand Publishing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0109,OFFICE WEBSITE STRUCTURE.pdf,3,35,3. SERVICES,Book Distribution Setup,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0110,OFFICE WEBSITE STRUCTURE.pdf,3,36,3. SERVICES,Book File Preparation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0111,OFFICE WEBSITE STRUCTURE.pdf,3,37,3. SERVICES,Other Publishing Platforms,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0112,OFFICE WEBSITE STRUCTURE.pdf,4,1,3. SERVICES,Barnes & Noble Press,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0113,OFFICE WEBSITE STRUCTURE.pdf,4,2,3. SERVICES,Apple Books,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0114,OFFICE WEBSITE STRUCTURE.pdf,4,3,3. SERVICES,Kobo,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0115,OFFICE WEBSITE STRUCTURE.pdf,4,4,3. SERVICES,Google Play Books,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0116,OFFICE WEBSITE STRUCTURE.pdf,4,5,3. SERVICES,Other Digital and Print Publishing Platforms,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0117,OFFICE WEBSITE STRUCTURE.pdf,4,6,3. SERVICES,F. Audiobook Production,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0118,OFFICE WEBSITE STRUCTURE.pdf,4,7,3. SERVICES,Audiobook Creation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0119,OFFICE WEBSITE STRUCTURE.pdf,4,8,3. SERVICES,Human Voice Narration,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0120,OFFICE WEBSITE STRUCTURE.pdf,4,9,3. SERVICES,AI-Assisted Narration,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0121,OFFICE WEBSITE STRUCTURE.pdf,4,10,3. SERVICES,Narrator Selection,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0122,OFFICE WEBSITE STRUCTURE.pdf,4,11,3. SERVICES,Voice Selection,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0123,OFFICE WEBSITE STRUCTURE.pdf,4,12,3. SERVICES,Audiobook Recording,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0124,OFFICE WEBSITE STRUCTURE.pdf,4,13,3. SERVICES,Audio Editing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0125,OFFICE WEBSITE STRUCTURE.pdf,4,14,3. SERVICES,Audio Mastering,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0126,OFFICE WEBSITE STRUCTURE.pdf,4,15,3. SERVICES,Chapter Splitting,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0127,OFFICE WEBSITE STRUCTURE.pdf,4,16,3. SERVICES,Audiobook File Preparation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0128,OFFICE WEBSITE STRUCTURE.pdf,4,17,3. SERVICES,Audiobook Cover Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0129,OFFICE WEBSITE STRUCTURE.pdf,4,18,3. SERVICES,ACX/Audible Publishing Support,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0130,OFFICE WEBSITE STRUCTURE.pdf,4,19,3. SERVICES,Audiobook Distribution Guidance,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0131,OFFICE WEBSITE STRUCTURE.pdf,4,20,3. SERVICES,G. Book Marketing and Promotion,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0132,OFFICE WEBSITE STRUCTURE.pdf,4,21,3. SERVICES,Book Marketing Strategy,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0133,OFFICE WEBSITE STRUCTURE.pdf,4,22,3. SERVICES,Market Research Analysis (MRA),Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0134,OFFICE WEBSITE STRUCTURE.pdf,4,23,3. SERVICES,Audience Discovery Research,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0135,OFFICE WEBSITE STRUCTURE.pdf,4,24,3. SERVICES,Target Reader Identification,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0136,OFFICE WEBSITE STRUCTURE.pdf,4,25,3. SERVICES,Competitor Research,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0137,OFFICE WEBSITE STRUCTURE.pdf,4,26,3. SERVICES,Genre Research,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0138,OFFICE WEBSITE STRUCTURE.pdf,4,27,3. SERVICES,Book Positioning,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0139,OFFICE WEBSITE STRUCTURE.pdf,4,28,3. SERVICES,Book Launch Campaigns,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0140,OFFICE WEBSITE STRUCTURE.pdf,4,29,3. SERVICES,Amazon Book Promotion,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0141,OFFICE WEBSITE STRUCTURE.pdf,4,30,3. SERVICES,Goodreads Book Promotion,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0142,OFFICE WEBSITE STRUCTURE.pdf,4,31,3. SERVICES,Social Media Book Promotion,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0143,OFFICE WEBSITE STRUCTURE.pdf,4,32,3. SERVICES,Author Brand Promotion,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0144,OFFICE WEBSITE STRUCTURE.pdf,4,33,3. SERVICES,Influencer Outreach,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0145,OFFICE WEBSITE STRUCTURE.pdf,4,34,3. SERVICES,Book Blogger Outreach,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0146,OFFICE WEBSITE STRUCTURE.pdf,4,35,3. SERVICES,Reader Engagement Campaigns,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0147,OFFICE WEBSITE STRUCTURE.pdf,4,36,3. SERVICES,Email Marketing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0148,OFFICE WEBSITE STRUCTURE.pdf,4,37,3. SERVICES,Paid Advertising Strategy,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0149,OFFICE WEBSITE STRUCTURE.pdf,4,38,3. SERVICES,Book Visibility Campaigns,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0150,OFFICE WEBSITE STRUCTURE.pdf,4,39,3. SERVICES,Long-Term Book Marketing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0151,OFFICE WEBSITE STRUCTURE.pdf,5,1,3. SERVICES,H. Social Media Marketing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0152,OFFICE WEBSITE STRUCTURE.pdf,5,2,3. SERVICES,Facebook Marketing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0153,OFFICE WEBSITE STRUCTURE.pdf,5,3,3. SERVICES,Instagram Marketing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0154,OFFICE WEBSITE STRUCTURE.pdf,5,4,3. SERVICES,TikTok Marketing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0155,OFFICE WEBSITE STRUCTURE.pdf,5,5,3. SERVICES,X (Twitter) Marketing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0156,OFFICE WEBSITE STRUCTURE.pdf,5,6,3. SERVICES,Threads Marketing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0157,OFFICE WEBSITE STRUCTURE.pdf,5,7,3. SERVICES,Pinterest Marketing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0158,OFFICE WEBSITE STRUCTURE.pdf,5,8,3. SERVICES,LinkedIn Marketing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0159,OFFICE WEBSITE STRUCTURE.pdf,5,9,3. SERVICES,Social Media Account Setup,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0160,OFFICE WEBSITE STRUCTURE.pdf,5,10,3. SERVICES,Social Media Profile Optimization,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0161,OFFICE WEBSITE STRUCTURE.pdf,5,11,3. SERVICES,Content Creation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0162,OFFICE WEBSITE STRUCTURE.pdf,5,12,3. SERVICES,Content Scheduling,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0163,OFFICE WEBSITE STRUCTURE.pdf,5,13,3. SERVICES,Social Media Management,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0164,OFFICE WEBSITE STRUCTURE.pdf,5,14,3. SERVICES,Audience Engagement,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0165,OFFICE WEBSITE STRUCTURE.pdf,5,15,3. SERVICES,Community Building,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0166,OFFICE WEBSITE STRUCTURE.pdf,5,16,3. SERVICES,Author Brand Development,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0167,OFFICE WEBSITE STRUCTURE.pdf,5,17,3. SERVICES,Social Media Advertising,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0168,OFFICE WEBSITE STRUCTURE.pdf,5,18,3. SERVICES,I. Video Creation and Multimedia Services,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0169,OFFICE WEBSITE STRUCTURE.pdf,5,19,3. SERVICES,Book Trailer Creation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0170,OFFICE WEBSITE STRUCTURE.pdf,5,20,3. SERVICES,AI Video Creation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0171,OFFICE WEBSITE STRUCTURE.pdf,5,21,3. SERVICES,UGC (User-Generated Content) Video Creation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0172,OFFICE WEBSITE STRUCTURE.pdf,5,22,3. SERVICES,Author Introduction Videos,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0173,OFFICE WEBSITE STRUCTURE.pdf,5,23,3. SERVICES,Book Promotional Videos,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0174,OFFICE WEBSITE STRUCTURE.pdf,5,24,3. SERVICES,Book Teaser Videos,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0175,OFFICE WEBSITE STRUCTURE.pdf,5,25,3. SERVICES,Social Media Reels,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0176,OFFICE WEBSITE STRUCTURE.pdf,5,26,3. SERVICES,TikTok Promotional Videos,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0177,OFFICE WEBSITE STRUCTURE.pdf,5,27,3. SERVICES,Instagram Reels,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0178,OFFICE WEBSITE STRUCTURE.pdf,5,28,3. SERVICES,YouTube Shorts,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0179,OFFICE WEBSITE STRUCTURE.pdf,5,29,3. SERVICES,Video Editing,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0180,OFFICE WEBSITE STRUCTURE.pdf,5,30,3. SERVICES,Animated Book Promotions,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0181,OFFICE WEBSITE STRUCTURE.pdf,5,31,3. SERVICES,Promotional Advertisements,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0182,OFFICE WEBSITE STRUCTURE.pdf,5,32,3. SERVICES,J. Author Branding and Online Presence,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0183,OFFICE WEBSITE STRUCTURE.pdf,5,33,3. SERVICES,Author Website Design,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0184,OFFICE WEBSITE STRUCTURE.pdf,5,34,3. SERVICES,Author Portfolio Website,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0185,OFFICE WEBSITE STRUCTURE.pdf,5,35,3. SERVICES,Author Branding,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0186,OFFICE WEBSITE STRUCTURE.pdf,5,36,3. SERVICES,Author Biography Development,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0187,OFFICE WEBSITE STRUCTURE.pdf,5,37,3. SERVICES,Author Profile Setup,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0188,OFFICE WEBSITE STRUCTURE.pdf,5,38,3. SERVICES,Goodreads Author Profile Setup,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0189,OFFICE WEBSITE STRUCTURE.pdf,5,39,3. SERVICES,Social Media Profile Setup,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0190,OFFICE WEBSITE STRUCTURE.pdf,5,40,3. SERVICES,Author Media Kit,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0191,OFFICE WEBSITE STRUCTURE.pdf,6,1,3. SERVICES,Author Press Kit,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0192,OFFICE WEBSITE STRUCTURE.pdf,6,2,3. SERVICES,Online Author Visibility,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0193,OFFICE WEBSITE STRUCTURE.pdf,6,3,3. SERVICES,K. Additional Author Support,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0194,OFFICE WEBSITE STRUCTURE.pdf,6,4,3. SERVICES,Publishing Consultation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0195,OFFICE WEBSITE STRUCTURE.pdf,6,5,3. SERVICES,Book Launch Planning,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0196,OFFICE WEBSITE STRUCTURE.pdf,6,6,3. SERVICES,Publishing Guidance,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0197,OFFICE WEBSITE STRUCTURE.pdf,6,7,3. SERVICES,Book Distribution Guidance,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0198,OFFICE WEBSITE STRUCTURE.pdf,6,8,3. SERVICES,Author Business Consultation,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0199,OFFICE WEBSITE STRUCTURE.pdf,6,9,3. SERVICES,Book Project Management,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0200,OFFICE WEBSITE STRUCTURE.pdf,6,10,3. SERVICES,General Author Assistance,Services Catalogue,requirement_or_heading,planned,,not_run,
+STRUCT-0201,OFFICE WEBSITE STRUCTURE.pdf,6,11,4. AUTHORS AND BOOK SHOWCASE,4. AUTHORS AND BOOK SHOWCASE,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0202,OFFICE WEBSITE STRUCTURE.pdf,6,12,4. AUTHORS AND BOOK SHOWCASE,Featured Authors,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0203,OFFICE WEBSITE STRUCTURE.pdf,6,13,4. AUTHORS AND BOOK SHOWCASE,Author Profiles,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0204,OFFICE WEBSITE STRUCTURE.pdf,6,14,4. AUTHORS AND BOOK SHOWCASE,Author Photographs,Authors and Books,requirement_or_heading,planned,,not_run,
+STRUCT-0205,OFFICE WEBSITE STRUCTURE.pdf,6,15,4. AUTHORS AND BOOK SHOWCASE,Author Biographies,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0206,OFFICE WEBSITE STRUCTURE.pdf,6,16,4. AUTHORS AND BOOK SHOWCASE,Author Websites,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0207,OFFICE WEBSITE STRUCTURE.pdf,6,17,4. AUTHORS AND BOOK SHOWCASE,Author Social Media Links,Authors and Books,requirement_or_heading,planned,,not_run,
+STRUCT-0208,OFFICE WEBSITE STRUCTURE.pdf,6,18,4. AUTHORS AND BOOK SHOWCASE,Author Interviews,Authors and Books,requirement_or_heading,planned,,not_run,
+STRUCT-0209,OFFICE WEBSITE STRUCTURE.pdf,6,19,4. AUTHORS AND BOOK SHOWCASE,Author Achievements,Authors and Books,requirement_or_heading,planned,,not_run,
+STRUCT-0210,OFFICE WEBSITE STRUCTURE.pdf,6,20,4. AUTHORS AND BOOK SHOWCASE,Author Publications,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0211,OFFICE WEBSITE STRUCTURE.pdf,6,21,4. AUTHORS AND BOOK SHOWCASE,Featured Books,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0212,OFFICE WEBSITE STRUCTURE.pdf,6,22,4. AUTHORS AND BOOK SHOWCASE,Book Covers,Authors and Books,requirement_or_heading,planned,,not_run,
+STRUCT-0213,OFFICE WEBSITE STRUCTURE.pdf,6,23,4. AUTHORS AND BOOK SHOWCASE,Book Titles,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0214,OFFICE WEBSITE STRUCTURE.pdf,6,24,4. AUTHORS AND BOOK SHOWCASE,Author Names,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0215,OFFICE WEBSITE STRUCTURE.pdf,6,25,4. AUTHORS AND BOOK SHOWCASE,Book Descriptions,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0216,OFFICE WEBSITE STRUCTURE.pdf,6,26,4. AUTHORS AND BOOK SHOWCASE,Book Genres,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0217,OFFICE WEBSITE STRUCTURE.pdf,6,27,4. AUTHORS AND BOOK SHOWCASE,Publication Information,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0218,OFFICE WEBSITE STRUCTURE.pdf,6,28,4. AUTHORS AND BOOK SHOWCASE,Reader Categories,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0219,OFFICE WEBSITE STRUCTURE.pdf,6,29,4. AUTHORS AND BOOK SHOWCASE,Book Purchase Links,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0220,OFFICE WEBSITE STRUCTURE.pdf,6,30,4. AUTHORS AND BOOK SHOWCASE,Author Profile Links,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0221,OFFICE WEBSITE STRUCTURE.pdf,6,31,4. AUTHORS AND BOOK SHOWCASE,Additional Showcase Sections,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0222,OFFICE WEBSITE STRUCTURE.pdf,6,32,4. AUTHORS AND BOOK SHOWCASE,Featured Books of the Month,Authors and Books,requirement_or_heading,partial,supabase/migrations/0003_publications.sql,partial,docs/PHASE_3.md
+STRUCT-0223,OFFICE WEBSITE STRUCTURE.pdf,6,33,4. AUTHORS AND BOOK SHOWCASE,New Book Releases,Authors and Books,requirement_or_heading,partial,supabase/migrations/0003_publications.sql,partial,docs/PHASE_3.md
+STRUCT-0224,OFFICE WEBSITE STRUCTURE.pdf,6,34,4. AUTHORS AND BOOK SHOWCASE,Recommended Books,Authors and Books,requirement_or_heading,partial,supabase/migrations/0003_publications.sql,partial,docs/PHASE_3.md
+STRUCT-0225,OFFICE WEBSITE STRUCTURE.pdf,6,35,4. AUTHORS AND BOOK SHOWCASE,Bestselling Books,Authors and Books,requirement_or_heading,partial,supabase/migrations/0003_publications.sql,partial,docs/PHASE_3.md
+STRUCT-0226,OFFICE WEBSITE STRUCTURE.pdf,7,1,4. AUTHORS AND BOOK SHOWCASE,Upcoming Releases,Authors and Books,requirement_or_heading,partial,supabase/migrations/0003_publications.sql,partial,docs/PHASE_3.md
+STRUCT-0227,OFFICE WEBSITE STRUCTURE.pdf,7,2,4. AUTHORS AND BOOK SHOWCASE,Author of the Month,Authors and Books,requirement_or_heading,partial,supabase/migrations/0003_publications.sql,partial,docs/PHASE_3.md
+STRUCT-0228,OFFICE WEBSITE STRUCTURE.pdf,7,3,4. AUTHORS AND BOOK SHOWCASE,Book of the Month,Authors and Books,requirement_or_heading,partial,supabase/migrations/0003_publications.sql,partial,docs/PHASE_3.md
+STRUCT-0229,OFFICE WEBSITE STRUCTURE.pdf,7,4,4. AUTHORS AND BOOK SHOWCASE,Author Success Stories,Authors and Books,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0230,OFFICE WEBSITE STRUCTURE.pdf,7,5,4. AUTHORS AND BOOK SHOWCASE,Submit Your Book for a Feature,Authors and Books,requirement_or_heading,partial,app/application.tsx,partial,docs/PHASE_3.md
+STRUCT-0231,OFFICE WEBSITE STRUCTURE.pdf,7,6,4. AUTHORS AND BOOK SHOWCASE,Submit Your Author Profile,Authors and Books,requirement_or_heading,partial,app/application.tsx,partial,docs/PHASE_3.md
+STRUCT-0232,OFFICE WEBSITE STRUCTURE.pdf,7,7,5. PORTFOLIO AND PREVIOUS PROJECTS,5. PORTFOLIO AND PREVIOUS PROJECTS,Portfolio and Case Studies,requirement_or_heading,partial,app/portfolio/page.tsx,partial,tests/services.mjs
+STRUCT-0233,OFFICE WEBSITE STRUCTURE.pdf,7,8,5. PORTFOLIO AND PREVIOUS PROJECTS,Book Cover Design Samples,Portfolio and Case Studies,requirement_or_heading,partial,app/portfolio/page.tsx,partial,tests/services.mjs
+STRUCT-0234,OFFICE WEBSITE STRUCTURE.pdf,7,9,5. PORTFOLIO AND PREVIOUS PROJECTS,Graphic Design Samples,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0235,OFFICE WEBSITE STRUCTURE.pdf,7,10,5. PORTFOLIO AND PREVIOUS PROJECTS,Book Formatting Samples,Portfolio and Case Studies,requirement_or_heading,partial,app/portfolio/page.tsx,partial,tests/services.mjs
+STRUCT-0236,OFFICE WEBSITE STRUCTURE.pdf,7,11,5. PORTFOLIO AND PREVIOUS PROJECTS,Published Book Projects,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0237,OFFICE WEBSITE STRUCTURE.pdf,7,12,5. PORTFOLIO AND PREVIOUS PROJECTS,Ebook Projects,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0238,OFFICE WEBSITE STRUCTURE.pdf,7,13,5. PORTFOLIO AND PREVIOUS PROJECTS,Paperback Projects,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0239,OFFICE WEBSITE STRUCTURE.pdf,7,14,5. PORTFOLIO AND PREVIOUS PROJECTS,Hardcover Projects,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0240,OFFICE WEBSITE STRUCTURE.pdf,7,15,5. PORTFOLIO AND PREVIOUS PROJECTS,Audiobook Samples,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0241,OFFICE WEBSITE STRUCTURE.pdf,7,16,5. PORTFOLIO AND PREVIOUS PROJECTS,Book Trailer Samples,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0242,OFFICE WEBSITE STRUCTURE.pdf,7,17,5. PORTFOLIO AND PREVIOUS PROJECTS,UGC Video Samples,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0243,OFFICE WEBSITE STRUCTURE.pdf,7,18,5. PORTFOLIO AND PREVIOUS PROJECTS,AI Video Samples,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0244,OFFICE WEBSITE STRUCTURE.pdf,7,19,5. PORTFOLIO AND PREVIOUS PROJECTS,Social Media Marketing Projects,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0245,OFFICE WEBSITE STRUCTURE.pdf,7,20,5. PORTFOLIO AND PREVIOUS PROJECTS,Author Branding Projects,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0246,OFFICE WEBSITE STRUCTURE.pdf,7,21,5. PORTFOLIO AND PREVIOUS PROJECTS,Website Design Projects,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0247,OFFICE WEBSITE STRUCTURE.pdf,7,22,5. PORTFOLIO AND PREVIOUS PROJECTS,Marketing Campaign Samples,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0248,OFFICE WEBSITE STRUCTURE.pdf,7,23,5. PORTFOLIO AND PREVIOUS PROJECTS,Client Case Studies,Portfolio and Case Studies,requirement_or_heading,planned,,not_run,
+STRUCT-0249,OFFICE WEBSITE STRUCTURE.pdf,7,24,5. PORTFOLIO AND PREVIOUS PROJECTS,Before-and-After Project Samples,Portfolio and Case Studies,requirement_or_heading,partial,app/portfolio/page.tsx,partial,tests/services.mjs
+STRUCT-0250,OFFICE WEBSITE STRUCTURE.pdf,7,25,6. BLOG AND AUTHOR RESOURCES,6. BLOG AND AUTHOR RESOURCES,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0251,OFFICE WEBSITE STRUCTURE.pdf,7,26,6. BLOG AND AUTHOR RESOURCES,Writing Tips,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0252,OFFICE WEBSITE STRUCTURE.pdf,7,27,6. BLOG AND AUTHOR RESOURCES,Book Publishing Guides,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0253,OFFICE WEBSITE STRUCTURE.pdf,7,28,6. BLOG AND AUTHOR RESOURCES,Amazon KDP Tutorials,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0254,OFFICE WEBSITE STRUCTURE.pdf,7,29,6. BLOG AND AUTHOR RESOURCES,IngramSpark Publishing Guides,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0255,OFFICE WEBSITE STRUCTURE.pdf,7,30,6. BLOG AND AUTHOR RESOURCES,Lulu Publishing Guides,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0256,OFFICE WEBSITE STRUCTURE.pdf,7,31,6. BLOG AND AUTHOR RESOURCES,Book Formatting Tips,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0257,OFFICE WEBSITE STRUCTURE.pdf,7,32,6. BLOG AND AUTHOR RESOURCES,Book Cover Design Tips,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0258,OFFICE WEBSITE STRUCTURE.pdf,7,33,6. BLOG AND AUTHOR RESOURCES,Editing and Proofreading Advice,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0259,OFFICE WEBSITE STRUCTURE.pdf,7,34,6. BLOG AND AUTHOR RESOURCES,Audiobook Production Guides,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0260,OFFICE WEBSITE STRUCTURE.pdf,7,35,6. BLOG AND AUTHOR RESOURCES,Book Marketing Strategies,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0261,OFFICE WEBSITE STRUCTURE.pdf,7,36,6. BLOG AND AUTHOR RESOURCES,Social Media Marketing Tips,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0262,OFFICE WEBSITE STRUCTURE.pdf,7,37,6. BLOG AND AUTHOR RESOURCES,Author Branding Tips,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0263,OFFICE WEBSITE STRUCTURE.pdf,7,38,6. BLOG AND AUTHOR RESOURCES,Book Launch Strategies,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0264,OFFICE WEBSITE STRUCTURE.pdf,7,39,6. BLOG AND AUTHOR RESOURCES,Industry News,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0265,OFFICE WEBSITE STRUCTURE.pdf,7,40,6. BLOG AND AUTHOR RESOURCES,Publishing Updates,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0266,OFFICE WEBSITE STRUCTURE.pdf,7,41,6. BLOG AND AUTHOR RESOURCES,Author Interviews,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0267,OFFICE WEBSITE STRUCTURE.pdf,8,1,6. BLOG AND AUTHOR RESOURCES,Frequently Asked Questions,Resources and Blog,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0268,OFFICE WEBSITE STRUCTURE.pdf,8,2,7. PRICING AND SERVICE PACKAGES,7. PRICING AND SERVICE PACKAGES,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0269,OFFICE WEBSITE STRUCTURE.pdf,8,3,7. PRICING AND SERVICE PACKAGES,Book Writing Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0270,OFFICE WEBSITE STRUCTURE.pdf,8,4,7. PRICING AND SERVICE PACKAGES,Ghostwriting Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0271,OFFICE WEBSITE STRUCTURE.pdf,8,5,7. PRICING AND SERVICE PACKAGES,Editing Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0272,OFFICE WEBSITE STRUCTURE.pdf,8,6,7. PRICING AND SERVICE PACKAGES,Proofreading Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0273,OFFICE WEBSITE STRUCTURE.pdf,8,7,7. PRICING AND SERVICE PACKAGES,Book Cover Design Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0274,OFFICE WEBSITE STRUCTURE.pdf,8,8,7. PRICING AND SERVICE PACKAGES,Book Formatting Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0275,OFFICE WEBSITE STRUCTURE.pdf,8,9,7. PRICING AND SERVICE PACKAGES,Amazon KDP Publishing Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0276,OFFICE WEBSITE STRUCTURE.pdf,8,10,7. PRICING AND SERVICE PACKAGES,IngramSpark Publishing Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0277,OFFICE WEBSITE STRUCTURE.pdf,8,11,7. PRICING AND SERVICE PACKAGES,Lulu Publishing Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0278,OFFICE WEBSITE STRUCTURE.pdf,8,12,7. PRICING AND SERVICE PACKAGES,Audiobook Production Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0279,OFFICE WEBSITE STRUCTURE.pdf,8,13,7. PRICING AND SERVICE PACKAGES,Book Marketing Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0280,OFFICE WEBSITE STRUCTURE.pdf,8,14,7. PRICING AND SERVICE PACKAGES,Social Media Marketing Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0281,OFFICE WEBSITE STRUCTURE.pdf,8,15,7. PRICING AND SERVICE PACKAGES,Book Trailer Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0282,OFFICE WEBSITE STRUCTURE.pdf,8,16,7. PRICING AND SERVICE PACKAGES,UGC Video Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0283,OFFICE WEBSITE STRUCTURE.pdf,8,17,7. PRICING AND SERVICE PACKAGES,AI Video Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0284,OFFICE WEBSITE STRUCTURE.pdf,8,18,7. PRICING AND SERVICE PACKAGES,Custom Service Packages,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0285,OFFICE WEBSITE STRUCTURE.pdf,8,19,7. PRICING AND SERVICE PACKAGES,Request a Custom Quote,Pricing and Quotes,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/services.mjs
+STRUCT-0286,OFFICE WEBSITE STRUCTURE.pdf,8,20,8. HOW IT WORKS,8. HOW IT WORKS,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0287,OFFICE WEBSITE STRUCTURE.pdf,8,21,8. HOW IT WORKS,Choose a Service,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0288,OFFICE WEBSITE STRUCTURE.pdf,8,22,8. HOW IT WORKS,Submit Your Project Details,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0289,OFFICE WEBSITE STRUCTURE.pdf,8,23,8. HOW IT WORKS,Initial Consultation,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0290,OFFICE WEBSITE STRUCTURE.pdf,8,24,8. HOW IT WORKS,Project Assessment,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0291,OFFICE WEBSITE STRUCTURE.pdf,8,25,8. HOW IT WORKS,Receive a Quotation,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0292,OFFICE WEBSITE STRUCTURE.pdf,8,26,8. HOW IT WORKS,Confirm the Project,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0293,OFFICE WEBSITE STRUCTURE.pdf,8,27,8. HOW IT WORKS,Project Commencement,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0294,OFFICE WEBSITE STRUCTURE.pdf,8,28,8. HOW IT WORKS,Work and Progress Updates,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0295,OFFICE WEBSITE STRUCTURE.pdf,8,29,8. HOW IT WORKS,Client Review,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0296,OFFICE WEBSITE STRUCTURE.pdf,8,30,8. HOW IT WORKS,Revisions and Adjustments,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0297,OFFICE WEBSITE STRUCTURE.pdf,8,31,8. HOW IT WORKS,Final Approval,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0298,OFFICE WEBSITE STRUCTURE.pdf,8,32,8. HOW IT WORKS,Project Delivery,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0299,OFFICE WEBSITE STRUCTURE.pdf,8,33,8. HOW IT WORKS,After-Service Support,Author and Project Journey,requirement_or_heading,planned,,not_run,
+STRUCT-0300,OFFICE WEBSITE STRUCTURE.pdf,8,34,9. CONTACT US,9. CONTACT US,Contact and Intake,requirement_or_heading,planned,,not_run,
+STRUCT-0301,OFFICE WEBSITE STRUCTURE.pdf,8,35,9. CONTACT US,General Enquiry Form,Contact and Intake,requirement_or_heading,partial,app/contact/general/page.tsx,partial,tests/consultation.mjs and tests/operations.test.ts
+STRUCT-0302,OFFICE WEBSITE STRUCTURE.pdf,8,36,9. CONTACT US,Request a Service,Contact and Intake,requirement_or_heading,partial,app/quote-form.tsx,partial,tests/consultation.mjs and tests/operations.test.ts
+STRUCT-0303,OFFICE WEBSITE STRUCTURE.pdf,8,37,9. CONTACT US,Request a Consultation,Contact and Intake,requirement_or_heading,partial,app/contact/consultation/page.tsx,partial,tests/consultation.mjs and tests/operations.test.ts
+STRUCT-0304,OFFICE WEBSITE STRUCTURE.pdf,8,38,9. CONTACT US,Request a Quote,Contact and Intake,requirement_or_heading,partial,app/quote-form.tsx,partial,tests/operations.test.ts
+STRUCT-0305,OFFICE WEBSITE STRUCTURE.pdf,8,39,9. CONTACT US,Business Email Address,Contact and Intake,requirement_or_heading,planned,,not_run,
+STRUCT-0306,OFFICE WEBSITE STRUCTURE.pdf,9,1,9. CONTACT US,Phone Number,Contact and Intake,requirement_or_heading,planned,,not_run,
+STRUCT-0307,OFFICE WEBSITE STRUCTURE.pdf,9,2,9. CONTACT US,WhatsApp Contact,Contact and Intake,requirement_or_heading,planned,,not_run,
+STRUCT-0308,OFFICE WEBSITE STRUCTURE.pdf,9,3,9. CONTACT US,Office Address,Contact and Intake,requirement_or_heading,planned,,not_run,
+STRUCT-0309,OFFICE WEBSITE STRUCTURE.pdf,9,4,9. CONTACT US,Business Hours,Contact and Intake,requirement_or_heading,planned,,not_run,
+STRUCT-0310,OFFICE WEBSITE STRUCTURE.pdf,9,5,9. CONTACT US,Social Media Links,Contact and Intake,requirement_or_heading,planned,,not_run,
+STRUCT-0311,OFFICE WEBSITE STRUCTURE.pdf,9,6,9. CONTACT US,Customer Support,Contact and Intake,requirement_or_heading,planned,,not_run,
+STRUCT-0312,OFFICE WEBSITE STRUCTURE.pdf,9,7,10. CLIENT AREA / CLIENT DASHBOARD,10. CLIENT AREA / CLIENT DASHBOARD,Client Portal,requirement_or_heading,planned,,not_run,
+STRUCT-0313,OFFICE WEBSITE STRUCTURE.pdf,9,8,10. CLIENT AREA / CLIENT DASHBOARD,Client Registration,Client Portal,requirement_or_heading,planned,,not_run,
+STRUCT-0314,OFFICE WEBSITE STRUCTURE.pdf,9,9,10. CLIENT AREA / CLIENT DASHBOARD,Client Login,Client Portal,requirement_or_heading,planned,,not_run,
+STRUCT-0315,OFFICE WEBSITE STRUCTURE.pdf,9,10,10. CLIENT AREA / CLIENT DASHBOARD,Client Dashboard,Client Portal,requirement_or_heading,planned,,not_run,
+STRUCT-0316,OFFICE WEBSITE STRUCTURE.pdf,9,11,10. CLIENT AREA / CLIENT DASHBOARD,Submit a New Project,Client Portal,requirement_or_heading,planned,,not_run,
+STRUCT-0317,OFFICE WEBSITE STRUCTURE.pdf,9,12,10. CLIENT AREA / CLIENT DASHBOARD,View Ongoing Projects,Client Portal,requirement_or_heading,partial,app/client/overview.tsx,partial,tests/delivery.test.ts
+STRUCT-0318,OFFICE WEBSITE STRUCTURE.pdf,9,13,10. CLIENT AREA / CLIENT DASHBOARD,Track Project Progress,Client Portal,requirement_or_heading,partial,app/client/overview.tsx,partial,tests/delivery.test.ts
+STRUCT-0319,OFFICE WEBSITE STRUCTURE.pdf,9,14,10. CLIENT AREA / CLIENT DASHBOARD,Upload Manuscripts,Client Portal,requirement_or_heading,partial,app/api/projects/[id]/files/route.ts,partial,tests/delivery.test.ts
+STRUCT-0320,OFFICE WEBSITE STRUCTURE.pdf,9,15,10. CLIENT AREA / CLIENT DASHBOARD,Upload Book Covers,Client Portal,requirement_or_heading,partial,app/api/projects/[id]/files/route.ts,partial,tests/delivery.test.ts
+STRUCT-0321,OFFICE WEBSITE STRUCTURE.pdf,9,16,10. CLIENT AREA / CLIENT DASHBOARD,Upload Project Materials,Client Portal,requirement_or_heading,partial,app/api/projects/[id]/files/route.ts,partial,tests/delivery.test.ts
+STRUCT-0322,OFFICE WEBSITE STRUCTURE.pdf,9,17,10. CLIENT AREA / CLIENT DASHBOARD,Review Submitted Work,Client Portal,requirement_or_heading,partial,app/client/projects/[id]/page.tsx,partial,tests/delivery.test.ts
+STRUCT-0323,OFFICE WEBSITE STRUCTURE.pdf,9,18,10. CLIENT AREA / CLIENT DASHBOARD,Approve Project Deliverables,Client Portal,requirement_or_heading,partial,app/client/projects/[id]/page.tsx,partial,tests/delivery.test.ts
+STRUCT-0324,OFFICE WEBSITE STRUCTURE.pdf,9,19,10. CLIENT AREA / CLIENT DASHBOARD,Request Revisions,Client Portal,requirement_or_heading,partial,app/client/projects/[id]/page.tsx,partial,tests/delivery.test.ts
+STRUCT-0325,OFFICE WEBSITE STRUCTURE.pdf,9,20,10. CLIENT AREA / CLIENT DASHBOARD,Communicate with Project Managers,Client Portal,requirement_or_heading,planned,,not_run,
+STRUCT-0326,OFFICE WEBSITE STRUCTURE.pdf,9,21,10. CLIENT AREA / CLIENT DASHBOARD,View Invoices,Client Portal,requirement_or_heading,partial,app/client/invoices/page.tsx,partial,tests/delivery.test.ts
+STRUCT-0327,OFFICE WEBSITE STRUCTURE.pdf,9,22,10. CLIENT AREA / CLIENT DASHBOARD,View Payment Records,Client Portal,requirement_or_heading,partial,app/client/invoices/page.tsx,partial,tests/delivery.test.ts
+STRUCT-0328,OFFICE WEBSITE STRUCTURE.pdf,9,23,10. CLIENT AREA / CLIENT DASHBOARD,Download Completed Projects,Client Portal,requirement_or_heading,partial,app/api/files/[id]/route.ts,partial,tests/delivery.test.ts
+STRUCT-0329,OFFICE WEBSITE STRUCTURE.pdf,9,24,10. CLIENT AREA / CLIENT DASHBOARD,Submit Support Requests,Client Portal,requirement_or_heading,partial,app/client/support/page.tsx,partial,tests/delivery.test.ts
+STRUCT-0330,OFFICE WEBSITE STRUCTURE.pdf,9,25,11. TEAM AND STAFF DASHBOARD,11. TEAM AND STAFF DASHBOARD,Staff Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0331,OFFICE WEBSITE STRUCTURE.pdf,9,26,11. TEAM AND STAFF DASHBOARD,Staff Login,Staff Portal,requirement_or_heading,partial,app/login/page.tsx,partial,docs/PHASE_4.md
+STRUCT-0332,OFFICE WEBSITE STRUCTURE.pdf,9,27,11. TEAM AND STAFF DASHBOARD,Staff Dashboard,Staff Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0333,OFFICE WEBSITE STRUCTURE.pdf,9,28,11. TEAM AND STAFF DASHBOARD,Staff Profiles,Staff Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0334,OFFICE WEBSITE STRUCTURE.pdf,9,29,11. TEAM AND STAFF DASHBOARD,Assigned Author Leads,Staff Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0335,OFFICE WEBSITE STRUCTURE.pdf,9,30,11. TEAM AND STAFF DASHBOARD,Author Enquiry Records,Staff Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0336,OFFICE WEBSITE STRUCTURE.pdf,9,31,11. TEAM AND STAFF DASHBOARD,Client Information,Staff Portal,requirement_or_heading,planned,,not_run,
+STRUCT-0337,OFFICE WEBSITE STRUCTURE.pdf,9,32,11. TEAM AND STAFF DASHBOARD,Project Assignments,Staff Portal,requirement_or_heading,partial,app/(private)/staff/projects/page.tsx,partial,tests/delivery.test.ts
+STRUCT-0338,OFFICE WEBSITE STRUCTURE.pdf,9,33,11. TEAM AND STAFF DASHBOARD,Project Progress Tracking,Staff Portal,requirement_or_heading,partial,app/client/projects/[id]/page.tsx,partial,tests/delivery.test.ts
+STRUCT-0339,OFFICE WEBSITE STRUCTURE.pdf,9,34,11. TEAM AND STAFF DASHBOARD,Internal Team Communication,Staff Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0340,OFFICE WEBSITE STRUCTURE.pdf,9,35,11. TEAM AND STAFF DASHBOARD,Referral Records,Staff Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0341,OFFICE WEBSITE STRUCTURE.pdf,9,36,11. TEAM AND STAFF DASHBOARD,Follow-Up Management,Staff Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0342,OFFICE WEBSITE STRUCTURE.pdf,9,37,11. TEAM AND STAFF DASHBOARD,Upload Portfolio Projects,Staff Portal,requirement_or_heading,planned,,not_run,
+STRUCT-0343,OFFICE WEBSITE STRUCTURE.pdf,9,38,11. TEAM AND STAFF DASHBOARD,Submit Author Features,Staff Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0344,OFFICE WEBSITE STRUCTURE.pdf,9,39,11. TEAM AND STAFF DASHBOARD,Team Performance Reports,Staff Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0345,OFFICE WEBSITE STRUCTURE.pdf,9,40,12. AUTHOR SCOUTING AND REFERRAL PORTAL,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0346,OFFICE WEBSITE STRUCTURE.pdf,10,1,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Staff/Scout Registration,Scout and Referral Portal,requirement_or_heading,partial,app/team/apply/page.tsx,partial,docs/PHASE_4.md
+STRUCT-0347,OFFICE WEBSITE STRUCTURE.pdf,10,2,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Scout Login,Scout and Referral Portal,requirement_or_heading,partial,app/login/page.tsx,partial,docs/PHASE_4.md
+STRUCT-0348,OFFICE WEBSITE STRUCTURE.pdf,10,3,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Referral Dashboard,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0349,OFFICE WEBSITE STRUCTURE.pdf,10,4,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Submit New Author Leads,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0350,OFFICE WEBSITE STRUCTURE.pdf,10,5,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Author Names and Contact Details,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0351,OFFICE WEBSITE STRUCTURE.pdf,10,6,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Author Email Addresses,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0352,OFFICE WEBSITE STRUCTURE.pdf,10,7,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Author Social Media Profiles,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0353,OFFICE WEBSITE STRUCTURE.pdf,10,8,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Author Websites,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0354,OFFICE WEBSITE STRUCTURE.pdf,10,9,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Book Titles and Genres,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0355,OFFICE WEBSITE STRUCTURE.pdf,10,10,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Book Publishing Status,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0356,OFFICE WEBSITE STRUCTURE.pdf,10,11,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Author Service Requirements,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0357,OFFICE WEBSITE STRUCTURE.pdf,10,12,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Services the Author Is Interested In,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0358,OFFICE WEBSITE STRUCTURE.pdf,10,13,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Referral Source,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0359,OFFICE WEBSITE STRUCTURE.pdf,10,14,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Scout Identification,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0360,OFFICE WEBSITE STRUCTURE.pdf,10,15,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Lead Status Tracking,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0361,OFFICE WEBSITE STRUCTURE.pdf,10,16,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Follow-Up Records,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0362,OFFICE WEBSITE STRUCTURE.pdf,10,17,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Referral History,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0363,OFFICE WEBSITE STRUCTURE.pdf,10,18,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Successful Referral Records,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0364,OFFICE WEBSITE STRUCTURE.pdf,10,19,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Scout Performance Reports,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0365,OFFICE WEBSITE STRUCTURE.pdf,10,20,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Referral Lead Status Categories,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0366,OFFICE WEBSITE STRUCTURE.pdf,10,21,12. AUTHOR SCOUTING AND REFERRAL PORTAL,New Lead,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0367,OFFICE WEBSITE STRUCTURE.pdf,10,22,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Contacted,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0368,OFFICE WEBSITE STRUCTURE.pdf,10,23,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Interested,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0369,OFFICE WEBSITE STRUCTURE.pdf,10,24,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Consultation Scheduled,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0370,OFFICE WEBSITE STRUCTURE.pdf,10,25,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Quotation Sent,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0371,OFFICE WEBSITE STRUCTURE.pdf,10,26,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Project Confirmed,Scout and Referral Portal,requirement_or_heading,planned,,not_run,
+STRUCT-0372,OFFICE WEBSITE STRUCTURE.pdf,10,27,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Converted to Client,Scout and Referral Portal,requirement_or_heading,planned,,not_run,
+STRUCT-0373,OFFICE WEBSITE STRUCTURE.pdf,10,28,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Not Interested,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0374,OFFICE WEBSITE STRUCTURE.pdf,10,29,12. AUTHOR SCOUTING AND REFERRAL PORTAL,Follow-Up Required,Scout and Referral Portal,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+STRUCT-0375,OFFICE WEBSITE STRUCTURE.pdf,10,30,13. ADMIN DASHBOARD,13. ADMIN DASHBOARD,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0376,OFFICE WEBSITE STRUCTURE.pdf,10,31,13. ADMIN DASHBOARD,Administrator Login,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0377,OFFICE WEBSITE STRUCTURE.pdf,10,32,13. ADMIN DASHBOARD,Main Admin Dashboard,Administration and CMS,requirement_or_heading,partial,app/(private)/admin/page.tsx,partial,tests/cms.test.ts
+STRUCT-0378,OFFICE WEBSITE STRUCTURE.pdf,10,33,13. ADMIN DASHBOARD,Manage Website Content,Administration and CMS,requirement_or_heading,partial,app/(private)/admin/copy/page.tsx,partial,tests/cms.test.ts
+STRUCT-0379,OFFICE WEBSITE STRUCTURE.pdf,10,34,13. ADMIN DASHBOARD,Manage Website Pages,Administration and CMS,requirement_or_heading,partial,app/(private)/admin/copy/page.tsx,partial,tests/cms.test.ts
+STRUCT-0380,OFFICE WEBSITE STRUCTURE.pdf,10,35,13. ADMIN DASHBOARD,Manage Services,Administration and CMS,requirement_or_heading,partial,app/services/[slug]/page.tsx,partial,tests/cms.test.ts
+STRUCT-0381,OFFICE WEBSITE STRUCTURE.pdf,10,36,13. ADMIN DASHBOARD,Manage Service Categories,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0382,OFFICE WEBSITE STRUCTURE.pdf,10,37,13. ADMIN DASHBOARD,Manage Staff Accounts,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0383,OFFICE WEBSITE STRUCTURE.pdf,10,38,13. ADMIN DASHBOARD,Manage Client Accounts,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0384,OFFICE WEBSITE STRUCTURE.pdf,10,39,13. ADMIN DASHBOARD,Manage Author Profiles,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0385,OFFICE WEBSITE STRUCTURE.pdf,10,40,13. ADMIN DASHBOARD,Manage Book Listings,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0386,OFFICE WEBSITE STRUCTURE.pdf,11,1,13. ADMIN DASHBOARD,Approve Author Submissions,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0387,OFFICE WEBSITE STRUCTURE.pdf,11,2,13. ADMIN DASHBOARD,Manage Featured Books,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0388,OFFICE WEBSITE STRUCTURE.pdf,11,3,13. ADMIN DASHBOARD,Manage Portfolio,Administration and CMS,requirement_or_heading,partial,app/portfolio/[slug]/page.tsx,partial,tests/cms.test.ts
+STRUCT-0389,OFFICE WEBSITE STRUCTURE.pdf,11,4,13. ADMIN DASHBOARD,Manage Blog Posts,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0390,OFFICE WEBSITE STRUCTURE.pdf,11,5,13. ADMIN DASHBOARD,Manage Testimonials,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0391,OFFICE WEBSITE STRUCTURE.pdf,11,6,13. ADMIN DASHBOARD,Manage Pricing,Administration and CMS,requirement_or_heading,partial,app/pricing/page.tsx,partial,tests/cms.test.ts
+STRUCT-0392,OFFICE WEBSITE STRUCTURE.pdf,11,7,13. ADMIN DASHBOARD,Manage Enquiries,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0393,OFFICE WEBSITE STRUCTURE.pdf,11,8,13. ADMIN DASHBOARD,Manage Author Referrals,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0394,OFFICE WEBSITE STRUCTURE.pdf,11,9,13. ADMIN DASHBOARD,Manage Project Records,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0395,OFFICE WEBSITE STRUCTURE.pdf,11,10,13. ADMIN DASHBOARD,Manage Website Images and Videos,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0396,OFFICE WEBSITE STRUCTURE.pdf,11,11,13. ADMIN DASHBOARD,Website Analytics,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0397,OFFICE WEBSITE STRUCTURE.pdf,11,12,13. ADMIN DASHBOARD,User Activity Reports,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0398,OFFICE WEBSITE STRUCTURE.pdf,11,13,13. ADMIN DASHBOARD,Security and Website Settings,Administration and CMS,requirement_or_heading,planned,,not_run,
+STRUCT-0399,OFFICE WEBSITE STRUCTURE.pdf,11,14,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,Testimonials and Success Stories,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0400,OFFICE WEBSITE STRUCTURE.pdf,11,15,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,Client Reviews,Testimonials and Success Stories,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0401,OFFICE WEBSITE STRUCTURE.pdf,11,16,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,Author Testimonials,Testimonials and Success Stories,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0402,OFFICE WEBSITE STRUCTURE.pdf,11,17,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,Publishing Success Stories,Testimonials and Success Stories,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0403,OFFICE WEBSITE STRUCTURE.pdf,11,18,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,Marketing Success Stories,Testimonials and Success Stories,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0404,OFFICE WEBSITE STRUCTURE.pdf,11,19,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,Design Project Reviews,Testimonials and Success Stories,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0405,OFFICE WEBSITE STRUCTURE.pdf,11,20,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,Audiobook Project Reviews,Testimonials and Success Stories,requirement_or_heading,partial,app/discovery.tsx,partial,docs/PHASE_3.md
+STRUCT-0406,OFFICE WEBSITE STRUCTURE.pdf,11,21,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,Client Feedback,Testimonials and Success Stories,requirement_or_heading,partial,app/application.tsx,partial,docs/PHASE_3.md
+STRUCT-0407,OFFICE WEBSITE STRUCTURE.pdf,11,22,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,Before-and-After Results,Testimonials and Success Stories,requirement_or_heading,planned,,not_run,
+STRUCT-0408,OFFICE WEBSITE STRUCTURE.pdf,11,23,14. TESTIMONIALS AND CLIENT SUCCESS STORIES,Submit a Testimonial,Testimonials and Success Stories,requirement_or_heading,partial,app/application.tsx,partial,docs/PHASE_3.md
+STRUCT-0409,OFFICE WEBSITE STRUCTURE.pdf,11,24,15. FREQUENTLY ASKED QUESTIONS,15. FREQUENTLY ASKED QUESTIONS,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0410,OFFICE WEBSITE STRUCTURE.pdf,11,25,15. FREQUENTLY ASKED QUESTIONS,General Company Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0411,OFFICE WEBSITE STRUCTURE.pdf,11,26,15. FREQUENTLY ASKED QUESTIONS,Book Writing Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0412,OFFICE WEBSITE STRUCTURE.pdf,11,27,15. FREQUENTLY ASKED QUESTIONS,Editing and Proofreading Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0413,OFFICE WEBSITE STRUCTURE.pdf,11,28,15. FREQUENTLY ASKED QUESTIONS,Book Design Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0414,OFFICE WEBSITE STRUCTURE.pdf,11,29,15. FREQUENTLY ASKED QUESTIONS,Formatting Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0415,OFFICE WEBSITE STRUCTURE.pdf,11,30,15. FREQUENTLY ASKED QUESTIONS,Amazon KDP Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0416,OFFICE WEBSITE STRUCTURE.pdf,11,31,15. FREQUENTLY ASKED QUESTIONS,IngramSpark Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0417,OFFICE WEBSITE STRUCTURE.pdf,11,32,15. FREQUENTLY ASKED QUESTIONS,Lulu Publishing Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0418,OFFICE WEBSITE STRUCTURE.pdf,11,33,15. FREQUENTLY ASKED QUESTIONS,Audiobook Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0419,OFFICE WEBSITE STRUCTURE.pdf,11,34,15. FREQUENTLY ASKED QUESTIONS,Marketing Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0420,OFFICE WEBSITE STRUCTURE.pdf,11,35,15. FREQUENTLY ASKED QUESTIONS,Video Creation Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0421,OFFICE WEBSITE STRUCTURE.pdf,11,36,15. FREQUENTLY ASKED QUESTIONS,Pricing Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0422,OFFICE WEBSITE STRUCTURE.pdf,11,37,15. FREQUENTLY ASKED QUESTIONS,Payment Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0423,OFFICE WEBSITE STRUCTURE.pdf,11,38,15. FREQUENTLY ASKED QUESTIONS,Project Delivery Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0424,OFFICE WEBSITE STRUCTURE.pdf,11,39,15. FREQUENTLY ASKED QUESTIONS,Revision Questions,FAQs,requirement_or_heading,planned,,not_run,
+STRUCT-0425,OFFICE WEBSITE STRUCTURE.pdf,11,40,16. LEGAL AND POLICY PAGES,16. LEGAL AND POLICY PAGES,Policies and Legal,requirement_or_heading,planned,,not_run,
+STRUCT-0426,OFFICE WEBSITE STRUCTURE.pdf,12,1,16. LEGAL AND POLICY PAGES,Privacy Policy,Policies and Legal,requirement_or_heading,planned,,not_run,
+STRUCT-0427,OFFICE WEBSITE STRUCTURE.pdf,12,2,16. LEGAL AND POLICY PAGES,Terms and Conditions,Policies and Legal,requirement_or_heading,planned,,not_run,
+STRUCT-0428,OFFICE WEBSITE STRUCTURE.pdf,12,3,16. LEGAL AND POLICY PAGES,Cookie Policy,Policies and Legal,requirement_or_heading,planned,,not_run,
+STRUCT-0429,OFFICE WEBSITE STRUCTURE.pdf,12,4,16. LEGAL AND POLICY PAGES,Refund Policy,Policies and Legal,requirement_or_heading,planned,,not_run,
+STRUCT-0430,OFFICE WEBSITE STRUCTURE.pdf,12,5,16. LEGAL AND POLICY PAGES,Cancellation Policy,Policies and Legal,requirement_or_heading,planned,,not_run,
+STRUCT-0431,OFFICE WEBSITE STRUCTURE.pdf,12,6,16. LEGAL AND POLICY PAGES,Copyright Policy,Policies and Legal,requirement_or_heading,planned,,not_run,
+STRUCT-0432,OFFICE WEBSITE STRUCTURE.pdf,12,7,16. LEGAL AND POLICY PAGES,Intellectual Property Policy,Policies and Legal,requirement_or_heading,planned,,not_run,
+STRUCT-0433,OFFICE WEBSITE STRUCTURE.pdf,12,8,16. LEGAL AND POLICY PAGES,Service Agreement,Policies and Legal,requirement_or_heading,planned,,not_run,
+STRUCT-0434,OFFICE WEBSITE STRUCTURE.pdf,12,9,16. LEGAL AND POLICY PAGES,Disclaimer,Policies and Legal,requirement_or_heading,planned,,not_run,
+STRUCT-0435,OFFICE WEBSITE STRUCTURE.pdf,12,10,17. WEBSITE FOOTER,17. WEBSITE FOOTER,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0436,OFFICE WEBSITE STRUCTURE.pdf,12,11,17. WEBSITE FOOTER,Company Logo,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0437,OFFICE WEBSITE STRUCTURE.pdf,12,12,17. WEBSITE FOOTER,Short Company Description,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0438,OFFICE WEBSITE STRUCTURE.pdf,12,13,17. WEBSITE FOOTER,Quick Navigation Links,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0439,OFFICE WEBSITE STRUCTURE.pdf,12,14,17. WEBSITE FOOTER,Services Links,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0440,OFFICE WEBSITE STRUCTURE.pdf,12,15,17. WEBSITE FOOTER,Authors and Books Links,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0441,OFFICE WEBSITE STRUCTURE.pdf,12,16,17. WEBSITE FOOTER,Portfolio Link,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0442,OFFICE WEBSITE STRUCTURE.pdf,12,17,17. WEBSITE FOOTER,Blog Link,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0443,OFFICE WEBSITE STRUCTURE.pdf,12,18,17. WEBSITE FOOTER,Contact Information,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0444,OFFICE WEBSITE STRUCTURE.pdf,12,19,17. WEBSITE FOOTER,Business Email,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0445,OFFICE WEBSITE STRUCTURE.pdf,12,20,17. WEBSITE FOOTER,WhatsApp Link,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0446,OFFICE WEBSITE STRUCTURE.pdf,12,21,17. WEBSITE FOOTER,Social Media Links,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0447,OFFICE WEBSITE STRUCTURE.pdf,12,22,17. WEBSITE FOOTER,Newsletter Subscription,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0448,OFFICE WEBSITE STRUCTURE.pdf,12,23,17. WEBSITE FOOTER,Privacy Policy,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0449,OFFICE WEBSITE STRUCTURE.pdf,12,24,17. WEBSITE FOOTER,Terms and Conditions,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0450,OFFICE WEBSITE STRUCTURE.pdf,12,25,17. WEBSITE FOOTER,Copyright Notice,Footer and Newsletter,requirement_or_heading,planned,,not_run,
+STRUCT-0451,OFFICE WEBSITE STRUCTURE.pdf,12,26,17. WEBSITE FOOTER,⸻,Footer and Newsletter,reference_context,reference_only,,not_applicable,
+STRUCT-0452,OFFICE WEBSITE STRUCTURE.pdf,12,27,MAIN WEBSITE NAVIGATION MENU,MAIN WEBSITE NAVIGATION MENU,Navigation,requirement_or_heading,planned,,not_run,
+STRUCT-0453,OFFICE WEBSITE STRUCTURE.pdf,12,28,MAIN WEBSITE NAVIGATION MENU,Home,Navigation,requirement_or_heading,planned,,not_run,
+STRUCT-0454,OFFICE WEBSITE STRUCTURE.pdf,12,29,MAIN WEBSITE NAVIGATION MENU,About Us,Navigation,requirement_or_heading,planned,,not_run,
+STRUCT-0455,OFFICE WEBSITE STRUCTURE.pdf,12,30,MAIN WEBSITE NAVIGATION MENU,Services,Navigation,requirement_or_heading,planned,,not_run,
+STRUCT-0456,OFFICE WEBSITE STRUCTURE.pdf,12,31,MAIN WEBSITE NAVIGATION MENU,Authors and Books,Navigation,requirement_or_heading,planned,,not_run,
+STRUCT-0457,OFFICE WEBSITE STRUCTURE.pdf,12,32,MAIN WEBSITE NAVIGATION MENU,Portfolio,Navigation,requirement_or_heading,planned,,not_run,
+STRUCT-0458,OFFICE WEBSITE STRUCTURE.pdf,12,33,MAIN WEBSITE NAVIGATION MENU,Blog and Resources,Navigation,requirement_or_heading,planned,,not_run,
+STRUCT-0459,OFFICE WEBSITE STRUCTURE.pdf,12,34,MAIN WEBSITE NAVIGATION MENU,Pricing,Navigation,requirement_or_heading,planned,,not_run,
+STRUCT-0460,OFFICE WEBSITE STRUCTURE.pdf,12,35,MAIN WEBSITE NAVIGATION MENU,How It Works,Navigation,requirement_or_heading,planned,,not_run,
+STRUCT-0461,OFFICE WEBSITE STRUCTURE.pdf,12,36,MAIN WEBSITE NAVIGATION MENU,Contact Us,Navigation,requirement_or_heading,planned,,not_run,
+STRUCT-0462,OFFICE WEBSITE STRUCTURE.pdf,12,37,ADDITIONAL LOGIN PORTALS,ADDITIONAL LOGIN PORTALS,Authentication and Portal Routes,requirement_or_heading,planned,,not_run,
+STRUCT-0463,OFFICE WEBSITE STRUCTURE.pdf,13,1,ADDITIONAL LOGIN PORTALS,Client Dashboard,Authentication and Portal Routes,requirement_or_heading,planned,,not_run,
+STRUCT-0464,OFFICE WEBSITE STRUCTURE.pdf,13,2,ADDITIONAL LOGIN PORTALS,Staff and Team Dashboard,Authentication and Portal Routes,requirement_or_heading,planned,,not_run,
+STRUCT-0465,OFFICE WEBSITE STRUCTURE.pdf,13,3,ADDITIONAL LOGIN PORTALS,Author Scouting and Referral Portal,Authentication and Portal Routes,requirement_or_heading,planned,,not_run,
+STRUCT-0466,OFFICE WEBSITE STRUCTURE.pdf,13,4,ADDITIONAL LOGIN PORTALS,Administrator Dashboard,Authentication and Portal Routes,requirement_or_heading,planned,,not_run,
+STRUCT-0467,OFFICE WEBSITE STRUCTURE.pdf,13,5,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0468,OFFICE WEBSITE STRUCTURE.pdf,13,6,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Home: /home,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0469,OFFICE WEBSITE STRUCTURE.pdf,13,7,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,About Us: /about,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0470,OFFICE WEBSITE STRUCTURE.pdf,13,8,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Services: /services,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0471,OFFICE WEBSITE STRUCTURE.pdf,13,9,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Book Writing: /services/book-writing,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0472,OFFICE WEBSITE STRUCTURE.pdf,13,10,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Ghostwriting: /services/ghostwriting,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0473,OFFICE WEBSITE STRUCTURE.pdf,13,11,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Editing and Proofreading: /services/editing-proofreading,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0474,OFFICE WEBSITE STRUCTURE.pdf,13,12,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Book Cover Design: /services/book-cover-design,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0475,OFFICE WEBSITE STRUCTURE.pdf,13,13,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Graphic Design: /services/graphic-design,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0476,OFFICE WEBSITE STRUCTURE.pdf,13,14,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Book Formatting: /services/book-formatting,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0477,OFFICE WEBSITE STRUCTURE.pdf,13,15,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Amazon KDP Publishing: /services/amazon-kdp,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0478,OFFICE WEBSITE STRUCTURE.pdf,13,16,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,IngramSpark Publishing: /services/ingramspark,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0479,OFFICE WEBSITE STRUCTURE.pdf,13,17,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Lulu Publishing: /services/lulu,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0480,OFFICE WEBSITE STRUCTURE.pdf,13,18,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Audiobook Production: /services/audiobook-production,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0481,OFFICE WEBSITE STRUCTURE.pdf,13,19,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Book Marketing: /services/book-marketing,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0482,OFFICE WEBSITE STRUCTURE.pdf,13,20,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Social Media Marketing: /services/social-media-marketing,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0483,OFFICE WEBSITE STRUCTURE.pdf,13,21,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Book Trailers: /services/book-trailers,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0484,OFFICE WEBSITE STRUCTURE.pdf,13,22,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,UGC Video Creation: /services/ugc-video,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0485,OFFICE WEBSITE STRUCTURE.pdf,13,23,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,AI Video Creation: /services/ai-video,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0486,OFFICE WEBSITE STRUCTURE.pdf,14,1,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Author Branding: /services/author-branding,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0487,OFFICE WEBSITE STRUCTURE.pdf,14,2,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Authors: /authors,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0488,OFFICE WEBSITE STRUCTURE.pdf,14,3,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Featured Books: /books,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0489,OFFICE WEBSITE STRUCTURE.pdf,14,4,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Submit Your Book: /books/submit,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0490,OFFICE WEBSITE STRUCTURE.pdf,14,5,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Portfolio: /portfolio,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0491,OFFICE WEBSITE STRUCTURE.pdf,14,6,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Blog: /blog,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0492,OFFICE WEBSITE STRUCTURE.pdf,14,7,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Pricing: /pricing,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0493,OFFICE WEBSITE STRUCTURE.pdf,14,8,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,How It Works: /how-it-works,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0494,OFFICE WEBSITE STRUCTURE.pdf,14,9,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Testimonials: /testimonials,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0495,OFFICE WEBSITE STRUCTURE.pdf,14,10,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,FAQ: /faq,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0496,OFFICE WEBSITE STRUCTURE.pdf,14,11,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Contact: /contact,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0497,OFFICE WEBSITE STRUCTURE.pdf,14,12,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Client Login: /client-login,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0498,OFFICE WEBSITE STRUCTURE.pdf,14,13,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Client Dashboard: /client-dashboard,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0499,OFFICE WEBSITE STRUCTURE.pdf,14,14,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Staff Login: /staff-login,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0500,OFFICE WEBSITE STRUCTURE.pdf,14,15,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Staff Dashboard: /staff-dashboard,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0501,OFFICE WEBSITE STRUCTURE.pdf,14,16,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Referral Portal: /referral-portal,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0502,OFFICE WEBSITE STRUCTURE.pdf,14,17,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Admin Login: /admin-login,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0503,OFFICE WEBSITE STRUCTURE.pdf,14,18,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Admin Dashboard: /admin-dashboard,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0504,OFFICE WEBSITE STRUCTURE.pdf,14,19,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Privacy Policy: /privacy-policy,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0505,OFFICE WEBSITE STRUCTURE.pdf,14,20,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Terms and Conditions: /terms-and-conditions,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0506,OFFICE WEBSITE STRUCTURE.pdf,15,1,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Refund Policy: /refund-policy,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0507,OFFICE WEBSITE STRUCTURE.pdf,15,2,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,Cookie Policy: /cookie-policy,Routes and SEO,requirement_or_heading,planned,,not_run,
+STRUCT-0508,OFFICE WEBSITE STRUCTURE.pdf,15,3,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,⸻,Routes and SEO,reference_context,reference_only,,not_applicable,
+STRUCT-0509,OFFICE WEBSITE STRUCTURE.pdf,15,4,PROPOSED WEBSITE PAGE LINKS / URL STRUCTURE,END OF OFFICE WEBSITE STRUCTURE,Routes and SEO,reference_context,reference_only,,not_applicable,
+PROP-0001,Website_Planning_Proposal.pdf,1,1,Document context,Internal planning proposal,Reference Context,reference_context,reference_only,,not_applicable,
+PROP-0002,Website_Planning_Proposal.pdf,1,2,Document context,Page 1,Reference Context,reference_context,reference_only,,not_applicable,
+PROP-0003,Website_Planning_Proposal.pdf,1,3,Document context,WEBSITE SECTIONS,Reference Context,requirement_or_heading,planned,,not_run,
+PROP-0004,Website_Planning_Proposal.pdf,1,4,Document context,AND FEATURES PROPOSAL,Reference Context,requirement_or_heading,planned,,not_run,
+PROP-0005,Website_Planning_Proposal.pdf,1,5,Document context,"A shared online platform for author services, publishing, book promotion and team referrals",Reference Context,requirement_or_heading,planned,,not_run,
+PROP-0006,Website_Planning_Proposal.pdf,1,6,Document context,PROJECT PURPOSE,Reference Context,requirement_or_heading,planned,,not_run,
+PROP-0007,Website_Planning_Proposal.pdf,1,7,Document context,"Create one professional website where authors can discover the office's services, view examples of work, submit project",Reference Context,requirement_or_heading,planned,,not_run,
+PROP-0008,Website_Planning_Proposal.pdf,1,8,Document context,"enquiries, and have their books or author profiles considered for featuring. The site will also be a central destination that",Reference Context,requirement_or_heading,planned,,not_run,
+PROP-0009,Website_Planning_Proposal.pdf,1,9,Document context,every team member can share with authors they scout or refer.,Reference Context,requirement_or_heading,planned,,not_run,
+PROP-0010,Website_Planning_Proposal.pdf,2,1,Document context,Internal planning proposal,Reference Context,reference_context,reference_only,,not_applicable,
+PROP-0011,Website_Planning_Proposal.pdf,2,2,Document context,Page 2,Reference Context,reference_context,reference_only,,not_applicable,
+PROP-0012,Website_Planning_Proposal.pdf,2,3,1. Main Website Sections,1. Main Website Sections,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0013,Website_Planning_Proposal.pdf,2,4,1. Main Website Sections,Home,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0014,Website_Planning_Proposal.pdf,2,5,1. Main Website Sections,"Company introduction, key services, featured books/authors, testimonials and clear calls to action such as Request a",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0015,Website_Planning_Proposal.pdf,2,6,1. Main Website Sections,Quote.,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0016,Website_Planning_Proposal.pdf,2,7,1. Main Website Sections,About Us,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0017,Website_Planning_Proposal.pdf,2,8,1. Main Website Sections,"Company mission, experience, values, team information and how the office supports authors.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0018,Website_Planning_Proposal.pdf,2,9,1. Main Website Sections,Services,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0019,Website_Planning_Proposal.pdf,2,10,1. Main Website Sections,"A central service directory with individual pages explaining each service, deliverables, process and enquiry route.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0020,Website_Planning_Proposal.pdf,2,11,1. Main Website Sections,Our Work / Portfolio,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0021,Website_Planning_Proposal.pdf,2,12,1. Main Website Sections,"Samples of book covers, formatting, illustrations, promotional graphics, trailers, videos and other completed projects.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0022,Website_Planning_Proposal.pdf,2,13,1. Main Website Sections,Display only work approved for public use.,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0023,Website_Planning_Proposal.pdf,2,14,1. Main Website Sections,Featured Authors,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0024,Website_Planning_Proposal.pdf,2,15,1. Main Website Sections,"Author biographies, approved photographs, social links, websites and their published books.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0025,Website_Planning_Proposal.pdf,2,16,1. Main Website Sections,Featured Books,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0026,Website_Planning_Proposal.pdf,2,17,1. Main Website Sections,"A searchable or filterable showcase with book cover, title, author, genre, description, formats and retailer links.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0027,Website_Planning_Proposal.pdf,2,18,1. Main Website Sections,How It Works,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0028,Website_Planning_Proposal.pdf,2,19,1. Main Website Sections,"Explain the journey from enquiry and consultation to quote, approval, production and delivery.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0029,Website_Planning_Proposal.pdf,2,20,1. Main Website Sections,Testimonials,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0030,Website_Planning_Proposal.pdf,2,21,1. Main Website Sections,"Genuine client feedback, published with permission.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0031,Website_Planning_Proposal.pdf,2,22,1. Main Website Sections,Blog / Author Resources,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0032,Website_Planning_Proposal.pdf,2,23,1. Main Website Sections,"Helpful articles about writing, editing, self-publishing, formatting, audiobooks and book marketing.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0033,Website_Planning_Proposal.pdf,2,24,1. Main Website Sections,FAQs,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0034,Website_Planning_Proposal.pdf,2,25,1. Main Website Sections,"Answers about services, timelines, files required, revisions, publishing platforms, payment and featuring submissions.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0035,Website_Planning_Proposal.pdf,2,26,1. Main Website Sections,Contact Us,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0036,Website_Planning_Proposal.pdf,2,27,1. Main Website Sections,"Enquiry form, official email, phone or messaging link, social accounts and office details as appropriate.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0037,Website_Planning_Proposal.pdf,2,28,1. Main Website Sections,Policies,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0038,Website_Planning_Proposal.pdf,2,29,1. Main Website Sections,"Privacy policy, terms of service, payment/refund terms, cancellation terms and intellectual-property permissions.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0039,Website_Planning_Proposal.pdf,2,30,2. Services to Include,2. Services to Include,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0040,Website_Planning_Proposal.pdf,2,31,2. Services to Include,A. Writing and Editorial,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0041,Website_Planning_Proposal.pdf,2,32,2. Services to Include,• Book and ebook writing,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0042,Website_Planning_Proposal.pdf,2,33,2. Services to Include,• Ghostwriting,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0043,Website_Planning_Proposal.pdf,2,34,2. Services to Include,• Developmental editing and manuscript assessment,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0044,Website_Planning_Proposal.pdf,2,35,2. Services to Include,"• Copyediting, line editing and proofreading",Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0045,Website_Planning_Proposal.pdf,2,36,2. Services to Include,"• Book descriptions, synopses and author biographies",Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0046,Website_Planning_Proposal.pdf,2,37,2. Services to Include,B. Design and Formatting,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0047,Website_Planning_Proposal.pdf,2,38,2. Services to Include,"• Book cover design, including full paperback wraps",Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0048,Website_Planning_Proposal.pdf,2,39,2. Services to Include,• Interior book formatting and layout,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0049,Website_Planning_Proposal.pdf,2,40,2. Services to Include,• Ebook formatting,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0050,Website_Planning_Proposal.pdf,3,1,2. Services to Include,Internal planning proposal,Services Catalogue,reference_context,reference_only,,not_applicable,
+PROP-0051,Website_Planning_Proposal.pdf,3,2,2. Services to Include,Page 3,Services Catalogue,reference_context,reference_only,,not_applicable,
+PROP-0052,Website_Planning_Proposal.pdf,3,3,2. Services to Include,• Children's book illustration and artwork,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0053,Website_Planning_Proposal.pdf,3,4,2. Services to Include,• Author branding and promotional graphic design,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0054,Website_Planning_Proposal.pdf,3,5,2. Services to Include,C. Publishing and Distribution,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0055,Website_Planning_Proposal.pdf,3,6,2. Services to Include,• Amazon Kindle Direct Publishing (KDP) support,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0056,Website_Planning_Proposal.pdf,3,7,2. Services to Include,• IngramSpark publishing support,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0057,Website_Planning_Proposal.pdf,3,8,2. Services to Include,• Lulu publishing support,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0058,Website_Planning_Proposal.pdf,3,9,2. Services to Include,"• Ebook, paperback and hardcover preparation",Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0059,Website_Planning_Proposal.pdf,3,10,2. Services to Include,• ISBN and metadata guidance where applicable,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0060,Website_Planning_Proposal.pdf,3,11,2. Services to Include,"• Platform setup, upload guidance and listing checks",Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0061,Website_Planning_Proposal.pdf,3,12,2. Services to Include,D. Audiobook,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0062,Website_Planning_Proposal.pdf,3,13,2. Services to Include,• Audiobook production coordination,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0063,Website_Planning_Proposal.pdf,3,14,2. Services to Include,• Human narration and voice selection,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0064,Website_Planning_Proposal.pdf,3,15,2. Services to Include,• AI narration where permitted and appropriate,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0065,Website_Planning_Proposal.pdf,3,16,2. Services to Include,"• Audio editing, mastering and quality checks",Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0066,Website_Planning_Proposal.pdf,3,17,2. Services to Include,• Audiobook cover preparation and distribution guidance,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0067,Website_Planning_Proposal.pdf,3,18,2. Services to Include,E. Marketing and Promotion,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0068,Website_Planning_Proposal.pdf,3,19,2. Services to Include,• Book marketing strategy and campaign planning,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0069,Website_Planning_Proposal.pdf,3,20,2. Services to Include,• Market and reader research / audience discovery research,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0070,Website_Planning_Proposal.pdf,3,21,2. Services to Include,• Amazon book promotion and advertising support,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0071,Website_Planning_Proposal.pdf,3,22,2. Services to Include,• Social media marketing and content planning,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0072,Website_Planning_Proposal.pdf,3,23,2. Services to Include,• Author profile and platform optimization,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0073,Website_Planning_Proposal.pdf,3,24,2. Services to Include,• Goodreads profile and book visibility support,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0074,Website_Planning_Proposal.pdf,3,25,2. Services to Include,• Book launch and ongoing promotion,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0075,Website_Planning_Proposal.pdf,3,26,2. Services to Include,F. Video and Creative Content,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0076,Website_Planning_Proposal.pdf,3,27,2. Services to Include,• UGC-style promotional videos,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0077,Website_Planning_Proposal.pdf,3,28,2. Services to Include,• AI-assisted video creation,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0078,Website_Planning_Proposal.pdf,3,29,2. Services to Include,• Book trailers and promotional videos,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0079,Website_Planning_Proposal.pdf,3,30,2. Services to Include,• Short-form social media videos,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0080,Website_Planning_Proposal.pdf,3,31,2. Services to Include,"• Motion graphics, video scripts and promotional copy",Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0081,Website_Planning_Proposal.pdf,3,32,2. Services to Include,G. Author and Book Visibility,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0082,Website_Planning_Proposal.pdf,3,33,2. Services to Include,• Featured author profiles and interviews,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0083,Website_Planning_Proposal.pdf,3,34,2. Services to Include,• Featured book listings and book spotlights,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0084,Website_Planning_Proposal.pdf,3,35,2. Services to Include,• Book release announcements,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0085,Website_Planning_Proposal.pdf,3,36,2. Services to Include,• Author and book directory listings,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0086,Website_Planning_Proposal.pdf,3,37,2. Services to Include,"• Sponsored promotional placements, if offered",Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0087,Website_Planning_Proposal.pdf,4,1,2. Services to Include,Internal planning proposal,Services Catalogue,reference_context,reference_only,,not_applicable,
+PROP-0088,Website_Planning_Proposal.pdf,4,2,2. Services to Include,Page 4,Services Catalogue,reference_context,reference_only,,not_applicable,
+PROP-0089,Website_Planning_Proposal.pdf,4,3,3. Important Website Features,3. Important Website Features,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0090,Website_Planning_Proposal.pdf,4,4,3. Important Website Features,Service enquiry forms,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0091,Website_Planning_Proposal.pdf,4,5,3. Important Website Features,"Let authors choose a service, describe their project and provide contact details.",Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0092,Website_Planning_Proposal.pdf,4,6,3. Important Website Features,Secure file submission,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0093,Website_Planning_Proposal.pdf,4,7,3. Important Website Features,"Allow relevant manuscript, cover, audio or brief uploads with clear file limits and access controls.",Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0094,Website_Planning_Proposal.pdf,4,8,3. Important Website Features,Author / book submission forms,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0095,Website_Planning_Proposal.pdf,4,9,3. Important Website Features,"Let authors apply to be featured, with permission and accuracy confirmations.",Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0096,Website_Planning_Proposal.pdf,4,10,3. Important Website Features,Search and filters,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0097,Website_Planning_Proposal.pdf,4,11,3. Important Website Features,"Help visitors browse authors and books by genre, format or category.",Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0098,Website_Planning_Proposal.pdf,4,12,3. Important Website Features,Clear calls to action,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0099,Website_Planning_Proposal.pdf,4,13,3. Important Website Features,"Use buttons such as Request a Quote, Submit Your Book, Get Publishing Help and Contact Us.",Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0100,Website_Planning_Proposal.pdf,4,14,3. Important Website Features,Mobile-friendly design,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0101,Website_Planning_Proposal.pdf,4,15,3. Important Website Features,"Ensure menus, pages, images and forms work smoothly on phones.",Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0102,Website_Planning_Proposal.pdf,4,16,3. Important Website Features,Content management,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0103,Website_Planning_Proposal.pdf,4,17,3. Important Website Features,"Allow authorized staff to update services, portfolio items, articles, authors and books.",Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0104,Website_Planning_Proposal.pdf,4,18,3. Important Website Features,Lead and referral tracking,Public Features and Integrations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0105,Website_Planning_Proposal.pdf,4,19,3. Important Website Features,"Record each enquiry, requested service, assigned staff member, status and referring team member.",Public Features and Integrations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0106,Website_Planning_Proposal.pdf,4,20,3. Important Website Features,Email notifications,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0107,Website_Planning_Proposal.pdf,4,21,3. Important Website Features,Acknowledge enquiries and notify the appropriate team inbox or staff member.,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0108,Website_Planning_Proposal.pdf,4,22,3. Important Website Features,Analytics,Public Features and Integrations,requirement_or_heading,partial,app/(private)/admin/page.tsx,partial,tests/operations.test.ts
+PROP-0109,Website_Planning_Proposal.pdf,4,23,3. Important Website Features,"Measure visits, popular service pages, referral traffic and enquiry conversions.",Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0110,Website_Planning_Proposal.pdf,4,24,3. Important Website Features,Security and privacy,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0111,Website_Planning_Proposal.pdf,4,25,3. Important Website Features,"Use secure forms, staff permissions, backups, spam protection and a clear privacy policy.",Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0112,Website_Planning_Proposal.pdf,4,26,4. Suggested Private Team / Admin Area,4. Suggested Private Team / Admin Area,Team and Admin Operations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0113,Website_Planning_Proposal.pdf,4,27,4. Suggested Private Team / Admin Area,"• Dashboard for new enquiries, active leads, pending follow-ups and assigned staff.",Team and Admin Operations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0114,Website_Planning_Proposal.pdf,4,28,4. Suggested Private Team / Admin Area,"• Lead records containing author contact details, service requested, project notes and status.",Team and Admin Operations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0115,Website_Planning_Proposal.pdf,4,29,4. Suggested Private Team / Admin Area,• Scout/referrer records and unique referral links or codes for each team member.,Team and Admin Operations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0116,Website_Planning_Proposal.pdf,4,30,4. Suggested Private Team / Admin Area,• Team leader controls for assigning enquiries to the appropriate staff member.,Team and Admin Operations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0117,Website_Planning_Proposal.pdf,4,31,4. Suggested Private Team / Admin Area,"• Content tools for updating services, portfolio, featured authors, books, blog posts and testimonials.",Team and Admin Operations,requirement_or_heading,planned,,not_run,
+PROP-0118,Website_Planning_Proposal.pdf,4,32,4. Suggested Private Team / Admin Area,• Approval workflow before submitted books or author profiles go public.,Team and Admin Operations,requirement_or_heading,planned,,not_run,
+PROP-0119,Website_Planning_Proposal.pdf,4,33,4. Suggested Private Team / Admin Area,"• Staff roles and permissions, especially for private client files and sensitive information.",Team and Admin Operations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0120,Website_Planning_Proposal.pdf,4,34,4. Suggested Private Team / Admin Area,"• Reports showing enquiry volume, referral performance and service demand.",Team and Admin Operations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0121,Website_Planning_Proposal.pdf,4,35,5. Suggested Main Menu,5. Suggested Main Menu,Navigation,requirement_or_heading,planned,,not_run,
+PROP-0122,Website_Planning_Proposal.pdf,4,36,5. Suggested Main Menu,MENU,Navigation,reference_context,reference_only,,not_applicable,
+PROP-0123,Website_Planning_Proposal.pdf,4,37,5. Suggested Main Menu,SUBSECTIONS,Navigation,reference_context,reference_only,,not_applicable,
+PROP-0124,Website_Planning_Proposal.pdf,4,38,5. Suggested Main Menu,Home,Navigation,requirement_or_heading,planned,,not_run,
+PROP-0125,Website_Planning_Proposal.pdf,4,39,5. Suggested Main Menu,"Overview, services, featured books and testimonials",Navigation,requirement_or_heading,planned,,not_run,
+PROP-0126,Website_Planning_Proposal.pdf,4,40,5. Suggested Main Menu,Services,Navigation,requirement_or_heading,planned,,not_run,
+PROP-0127,Website_Planning_Proposal.pdf,4,41,5. Suggested Main Menu,"Writing, Editing, Design, Publishing, Audiobooks, Marketing, Video",Navigation,requirement_or_heading,planned,,not_run,
+PROP-0128,Website_Planning_Proposal.pdf,5,1,5. Suggested Main Menu,Internal planning proposal,Navigation,reference_context,reference_only,,not_applicable,
+PROP-0129,Website_Planning_Proposal.pdf,5,2,5. Suggested Main Menu,Page 5,Navigation,reference_context,reference_only,,not_applicable,
+PROP-0130,Website_Planning_Proposal.pdf,5,3,5. Suggested Main Menu,MENU,Navigation,reference_context,reference_only,,not_applicable,
+PROP-0131,Website_Planning_Proposal.pdf,5,4,5. Suggested Main Menu,SUBSECTIONS,Navigation,reference_context,reference_only,,not_applicable,
+PROP-0132,Website_Planning_Proposal.pdf,5,5,5. Suggested Main Menu,Our Work,Navigation,requirement_or_heading,planned,,not_run,
+PROP-0133,Website_Planning_Proposal.pdf,5,6,5. Suggested Main Menu,"Portfolio, samples and case studies",Navigation,requirement_or_heading,planned,,not_run,
+PROP-0134,Website_Planning_Proposal.pdf,5,7,5. Suggested Main Menu,Authors & Books,Navigation,requirement_or_heading,planned,,not_run,
+PROP-0135,Website_Planning_Proposal.pdf,5,8,5. Suggested Main Menu,"Featured Authors, Featured Books, Submit Your Book",Navigation,requirement_or_heading,planned,,not_run,
+PROP-0136,Website_Planning_Proposal.pdf,5,9,5. Suggested Main Menu,Resources,Navigation,requirement_or_heading,planned,,not_run,
+PROP-0137,Website_Planning_Proposal.pdf,5,10,5. Suggested Main Menu,"Blog, guides and FAQs",Navigation,requirement_or_heading,planned,,not_run,
+PROP-0138,Website_Planning_Proposal.pdf,5,11,5. Suggested Main Menu,About,Navigation,requirement_or_heading,planned,,not_run,
+PROP-0139,Website_Planning_Proposal.pdf,5,12,5. Suggested Main Menu,"Company, team and How It Works",Navigation,requirement_or_heading,planned,,not_run,
+PROP-0140,Website_Planning_Proposal.pdf,5,13,5. Suggested Main Menu,Contact,Navigation,requirement_or_heading,planned,,not_run,
+PROP-0141,Website_Planning_Proposal.pdf,5,14,5. Suggested Main Menu,"Enquiry form, email, phone and social links",Navigation,requirement_or_heading,planned,,not_run,
+PROP-0142,Website_Planning_Proposal.pdf,5,15,6. Recommended Author Enquiry Journey,6. Recommended Author Enquiry Journey,Author Enquiry Journey,requirement_or_heading,planned,,not_run,
+PROP-0143,Website_Planning_Proposal.pdf,5,16,1. Discover,1. Discover,Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0144,Website_Planning_Proposal.pdf,5,17,1. Discover,"An author visits through a team member's referral link, social media, search or direct visit.",Public Information Architecture,requirement_or_heading,planned,,not_run,
+PROP-0145,Website_Planning_Proposal.pdf,5,18,2. Explore,2. Explore,Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0146,Website_Planning_Proposal.pdf,5,19,2. Explore,"The author reviews services, samples, featured books and the process.",Services Catalogue,requirement_or_heading,planned,,not_run,
+PROP-0147,Website_Planning_Proposal.pdf,5,20,3. Enquire,3. Enquire,Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0148,Website_Planning_Proposal.pdf,5,21,3. Enquire,"The author submits a form, selects a service and provides project details.",Public Features and Integrations,requirement_or_heading,planned,,not_run,
+PROP-0149,Website_Planning_Proposal.pdf,5,22,4. Assign,4. Assign,Team and Admin Operations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0150,Website_Planning_Proposal.pdf,5,23,4. Assign,The enquiry is recorded and assigned to the appropriate team member.,Team and Admin Operations,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0151,Website_Planning_Proposal.pdf,5,24,5. Consult and quote,5. Consult and quote,Navigation,requirement_or_heading,planned,,not_run,
+PROP-0152,Website_Planning_Proposal.pdf,5,25,5. Consult and quote,"The team confirms scope, deliverables, timeline and price before work begins.",Navigation,requirement_or_heading,planned,,not_run,
+PROP-0153,Website_Planning_Proposal.pdf,5,26,6. Deliver and follow up,6. Deliver and follow up,Author Enquiry Journey,requirement_or_heading,planned,,not_run,
+PROP-0154,Website_Planning_Proposal.pdf,5,27,6. Deliver and follow up,"The team completes the agreed work, obtains approval and requests feedback or permission to showcase it.",Author Enquiry Journey,requirement_or_heading,planned,,not_run,
+PROP-0155,Website_Planning_Proposal.pdf,5,28,7. Suggested Development Phases,7. Suggested Development Phases,Phased Delivery,requirement_or_heading,planned,,not_run,
+PROP-0156,Website_Planning_Proposal.pdf,5,29,7. Suggested Development Phases,PHASE,Phased Delivery,reference_context,reference_only,,not_applicable,
+PROP-0157,Website_Planning_Proposal.pdf,5,30,7. Suggested Development Phases,RECOMMENDED SCOPE,Phased Delivery,reference_context,reference_only,,not_applicable,
+PROP-0158,Website_Planning_Proposal.pdf,5,31,7. Suggested Development Phases,Phase 1: Launch,Phased Delivery,requirement_or_heading,planned,,not_run,
+PROP-0159,Website_Planning_Proposal.pdf,5,32,7. Suggested Development Phases,"Home, About, Services, Portfolio, How It Works, FAQs, Contact, mobile layout and policies.",Phased Delivery,requirement_or_heading,planned,,not_run,
+PROP-0160,Website_Planning_Proposal.pdf,5,33,7. Suggested Development Phases,Phase 2: Author discovery,Phased Delivery,requirement_or_heading,planned,,not_run,
+PROP-0161,Website_Planning_Proposal.pdf,5,34,7. Suggested Development Phases,"Featured Authors, Featured Books, book submission form, author feature application and blog.",Phased Delivery,requirement_or_heading,planned,,not_run,
+PROP-0162,Website_Planning_Proposal.pdf,5,35,7. Suggested Development Phases,Phase 3: Team operations,Phased Delivery,requirement_or_heading,planned,,not_run,
+PROP-0163,Website_Planning_Proposal.pdf,5,36,7. Suggested Development Phases,"Staff login, lead dashboard, enquiry assignment, referral tracking, notifications and reporting.",Phased Delivery,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0164,Website_Planning_Proposal.pdf,5,37,8. Important Notes for the Team,8. Important Notes for the Team,Publishing and Marketing Quality Gates,requirement_or_heading,planned,,not_run,
+PROP-0165,Website_Planning_Proposal.pdf,5,38,8. Important Notes for the Team,• Only list services the office can reliably deliver or provide through approved partners.,Publishing and Marketing Quality Gates,requirement_or_heading,planned,,not_run,
+PROP-0166,Website_Planning_Proposal.pdf,5,39,8. Important Notes for the Team,"• Do not promise guaranteed sales, bestseller status, publishing acceptance or marketing results.",Publishing and Marketing Quality Gates,requirement_or_heading,planned,,not_run,
+PROP-0167,Website_Planning_Proposal.pdf,5,40,8. Important Notes for the Team,"• Get written permission before displaying an author's photo, book cover, testimonial, manuscript excerpt or project sample.",Publishing and Marketing Quality Gates,requirement_or_heading,planned,,not_run,
+PROP-0168,Website_Planning_Proposal.pdf,5,41,8. Important Notes for the Team,"• Confirm actual prices, turnaround times, revision policies, payment terms and service boundaries before publishing them.",Publishing and Marketing Quality Gates,requirement_or_heading,planned,,not_run,
+PROP-0169,Website_Planning_Proposal.pdf,5,42,8. Important Notes for the Team,• Keep the public website focused on helping authors understand the offer and take the next step.,Publishing and Marketing Quality Gates,requirement_or_heading,planned,,not_run,
+PROP-0170,Website_Planning_Proposal.pdf,5,43,8. Important Notes for the Team,• Make referral tracking simple and consistent so every team member can use it.,Publishing and Marketing Quality Gates,requirement_or_heading,partial,app/team/dashboard.tsx,partial,docs/PHASE_4.md
+PROP-0171,Website_Planning_Proposal.pdf,5,44,OVERALL RECOMMENDATION,OVERALL RECOMMENDATION,Full Product Scope,requirement_or_heading,planned,,not_run,
+PROP-0172,Website_Planning_Proposal.pdf,5,45,OVERALL RECOMMENDATION,Build the website as both an author-facing service hub and a team-wide lead-generation platform. Public pages should,Full Product Scope,requirement_or_heading,planned,,not_run,
+PROP-0173,Website_Planning_Proposal.pdf,6,1,OVERALL RECOMMENDATION,Internal planning proposal,Full Product Scope,reference_context,reference_only,,not_applicable,
+PROP-0174,Website_Planning_Proposal.pdf,6,2,OVERALL RECOMMENDATION,Page 6,Full Product Scope,reference_context,reference_only,,not_applicable,
+PROP-0175,Website_Planning_Proposal.pdf,6,3,OVERALL RECOMMENDATION,"attract and inform authors; private team tools should help staff manage referrals, enquiries and follow-ups.",Full Product Scope,requirement_or_heading,planned,,not_run,

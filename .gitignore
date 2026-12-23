@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.env*
+!.env.example
+data/*.json
+*.tsbuildinfo
+test-results/
+playwright-report/
+
+data/*.sqlite*
+
+.vercel/
+supabase/.temp/
+supabase/.branches/
+

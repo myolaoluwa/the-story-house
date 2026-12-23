@@ -1,0 +1,270 @@
+# Implementation status
+
+Updated: 2026-12-19
+
+## Phase 0 — Discovery and scope lock
+
+Status: implemented and verified for this greenfield workspace.
+
+- Read `AGENTS.md`, `PRODUCT_VISION.md`, `BUILD_PLAN (3).md` and `REQUIREMENTS_TRACEABILITY.csv`.
+- Confirmed there was no existing application, package manager, migration, test or deployment configuration.
+- Created owner-input register, architecture decisions and this status file.
+- Mapped the source register to public content, forms/intake, auth/roles, operations, files, client delivery, SEO and handover modules.
+
+## Phase 1 — Foundation and authorization
+
+Status: implemented baseline; integration verification blocked on Supabase credentials.
+
+- Added Next.js/TypeScript foundation, design tokens, responsive layout, route metadata, robots and sitemap.
+- Added SQL foundation migration with UUIDs, status constraints, idempotency, outbox, media scan state and initial RLS policies.
+- Added complete service-family catalogue in draft-safe code content.
+- Added private portal route shells that do not expose records.
+
+Evidence: `supabase/migrations/0001_foundation.sql`, `lib/content.ts`, `app/layout.tsx`.
+
+## Phase 2 — Public agency and durable conversion
+
+Status: implemented local staging slice; production email/Supabase verification pending.
+
+- Added home, about, services, service detail, portfolio, pricing, process, FAQ, contact, quote and policy routes.
+- Added server-side validated quote endpoint with honeypot handling, idempotency and persisted local staging records plus queued notification state.
+- Added honest empty/private states for unavailable proof, contact details and policies.
+
+## Later phases
+
+Status: earlier historical checkpoints superseded below.
+
+- Phase 3: editorial submissions, moderation, publication and rights controls implemented locally; live Supabase and provider verification remain open.
+- Phase 4: staff/scout applications, leads, attribution, follow-ups and scoped reports implemented locally; live provider/identity verification remains open.
+- Phase 5: client project delivery, quarantine, revisions, invoices and support are implemented locally; live Auth/Storage/scanner verification remains open.
+- Phase 6: local production hardening, browser smoke, security headers and route inventory are complete; live RLS/storage, restore, crawl, performance and accessibility verification remain open.
+- Phase 7: no operational CMS/reporting queue yet.
+
+## Verification run log
+
+Verification evidence from this checkpoint:
+
+- `npm install`: completed; registry reported 4 audit vulnerabilities after the Next.js upgrade. Review with `npm audit` before production.
+- `npm run typecheck`: passed.
+- `npm test`: passed (2 domain tests).
+- `npm run build`: passed; 53 routes generated.
+- `npm run lint`: passed with ESLint 0 findings.
+- API smoke: passed idempotency check; record removed after the test.
+
+Dependency audit: `npm audit --omit=dev --audit-level=high` reports 0 production vulnerabilities after the Zod upgrade; development/transitive audit output still reports 3 vulnerabilities and requires a later dependency review.
+
+Detailed source grouping and evidence: `docs/SOURCE_COVERAGE.md`.
+
+External blockers: no Supabase, mail, scanner, canonical domain, approved contact details, legal review, rights-backed media or production deployment credentials are present.
+
+## Phase 3 checkpoint — partial
+STRUCT-0201–0231, 0250–0267 and 0399–0408 map to the discovery pages, private submissions, editorial review, release controls and discovery tests. The earlier empty routes did not establish these capabilities. See PHASE_3.md for the setup, evidence and remaining work.
+
+The new migrations, Supabase editorial session, review interface, intake actions, search and detail routes supersede the Phase 3 empty states above. The register contains 53 partial, 610 planned and 21 reference rows. The local quote endpoint remains JSON-backed and does not send mail.
+
+npm run lint, npm run typecheck, npm test (three tests), npm run build and npm audit --omit=dev passed locally. Embedded PostgreSQL exercised the editorial workflow and RLS with simulated auth identities. Edge checked five widths, noindex, unavailable intake, missing details, admin redirect and quote retry. Live Supabase Auth, storage and provider verification remain open.
+
+## Landing page review · 19 December 2026
+
+Rebuilt the home page and shared header and footer. The book-and-house mark is a proposed identity. See LANDING_ART.md for illustration provenance. No client media, testimonials, brand clearance or operational approvals were inferred.
+
+Lint, unit and embedded PostgreSQL tests, production build and a separate post-build typecheck passed. An overlapping typecheck encountered transient missing .next/dev types during the build. Run the two commands consecutively.
+
+Edge on the local production build passed node tests/landing.mjs 3197 at 320, 390, 768, 1024, 1280 and 1440 pixels, including Escape dismissal, services disclosure and manuscript stage plus editing preselection. node tests/preview.mjs also passed. No full accessibility audit, live submission or deployment was performed. Earlier phase limitations remain.
+
+## Landing page and enquiry refinement
+
+Replaced stock stage icons with original SVG illustrations and unified navigation controls. The portfolio and home page share a fictional line-edit demonstration. No client work or endorsement is implied. The home page now embeds the same quote form as /request-a-quote. Choosing “I’m not sure yet” routes the brief to author support.
+
+npm run lint, npm run typecheck, npm test and npm run build passed. On the production build at port 3197 both node tests/landing.mjs 3197 and node tests/preview.mjs passed. Edge verified the six landing widths, keyboard comparison, guidance selection, failed-request text preservation, menu dismissal and service preselection. No live email was sent. Local JSON persistence, missing approved portfolio records and unmeasured conversion remain limitations.
+
+## Phase 4 — implemented locally, partial verification
+
+STRUCT-0330–0344 and PROP-0112–0120 cover staff access, assignment, internal notes, follow-ups and reporting. STRUCT-0345–0374 cover scout approval, lead intake, referral codes, attribution and status history. Extend enquiries as the lead record and separate scout-visible summaries from private operations. Verify the new migration with distinct identities before marking any coverage.
+
+Added migrations 0004–0006, verified-session role checks, applications, team approvals, scoped lead and scout views, referral choices, durable intake and reminder jobs, history, follow-ups, suppression, reporting and audited summary exports. See PHASE_4.md. This supersedes the earlier JSON-only and dashboard shell notes.
+
+Passed npm run build, npm run typecheck, npm run lint and npm test (four tests). tests/operations.test.ts exercised seven identities using embedded PostgreSQL and a simulated auth schema. A malformed code initially returned 200. Corrected UUID validation and reran node tests/team.mjs on port 3197 successfully. Signed-out redirects, invalid code 404, one-time referral without cookie, missing database rejection and export origin checks passed. node tests/landing.mjs 3197 and node tests/preview.mjs passed on the rebuilt preview.
+
+No signed-in browser session against Supabase, mail worker, uploads or production release was verified. No invitation or outreach was sent. The register now contains 105 partial, 558 planned and 21 reference-only rows.
+
+## Phase 5 — in progress
+
+STRUCT-0312–0318 and 0336–0338 map to managed client access, quote acceptance, team assignment and milestones. STRUCT-0319–0325 and 0328 cover quarantine, versions, review, messaging and delivery. STRUCT-0326–0327 and 0329 map to invoice and support controls. Test the database with two clients and separate staff identities. Keep provider verification separate.
+
+## Phase 5 — implemented locally, provider and live-RLS verification partial
+
+STRUCT-0312–0338 map to client access, quote acceptance, projects, assignments, milestones, private files, versioned reviews, correspondence, invoices, manual payment verification and support. The Phase 5 implementation now includes client project and invoice pages, private support, project detail, upload quarantine, clean-scan downloads, delivery decisions and server actions for project, billing and review operations.
+
+Evidence:
+- `app/client/projects/[id]/page.tsx`
+- `app/client/invoices/page.tsx`
+- `app/client/support/page.tsx`
+- `app/client/delivery.css`
+- `app/api/projects/[id]/files/route.ts`
+- `app/api/files/[id]/route.ts`
+- `supabase/migrations/0007_agreements.sql`
+- `supabase/migrations/0008_delivery.sql`
+- `supabase/migrations/0009_billing.sql`
+- `tests/delivery.test.ts`
+
+Fresh verification:
+- `npm run lint` passed.
+- `npm run typecheck` passed.
+- `npm test` passed with 4 test files and 5 tests.
+- `npm run build` passed and generated 60 routes, including `/client/dashboard`, `/client/projects/[id]`, `/client/invoices` and `/client/support`.
+
+Verification boundary: embedded PostgreSQL exercises private role, file, revision and payment behavior, but live Supabase Auth, Storage, a real scanner, real storage objects and separate production identities are not configured. No online Pay action is enabled; payment and refund records remain manually verified and are not treated as payment by the database. Live upload/download, invoice display and staff/client authorization require Supabase credentials and scanner setup.
+
+## Phase 5 review close
+
+The Phase 5 acceptance review found and closed local implementation gaps:
+- Added project-detail milestones, clean deliverable sharing, staff assignment controls and support resolution.
+- Added issued-invoice and support routes.
+- Tightened `quote_items` and `payments` RLS to require project, client or authorised role scope.
+- Added a private 404 state and production security headers.
+- Added service and policy routes to the indexing sitemap when indexing is explicitly enabled.
+
+Phase 5 is locally complete and remains production-partially-unverified because live Auth, Storage and scanner identities are unavailable.
+
+## Phase 6 — local hardening in progress
+
+Completed:
+- Production build compiles all public and private routes.
+- Private routes redirect signed-out visitors to the relevant login route.
+- Robots and private `noindex` behavior pass local production smoke.
+- Public sitemap excludes private routes and includes approved public route families only when indexing is enabled.
+- Public route metadata has `metadataBase` when a real HTTPS site URL is configured.
+- `npm audit --omit=dev --audit-level=high` reports zero production vulnerabilities.
+- Responsive preview and landing browser smoke tests pass on the local production build.
+
+Remaining external and operational verification:
+- Live Supabase identities and independent RLS/storage integration
+- Real malware scanner, upload interruption and download recovery
+- Database/storage backup and staged restore exercise
+- Canonical-domain crawl, approved public content, search verification and performance lab
+- Formal accessibility and WCAG manual review
+- Notification provider, worker, scheduler, monitoring and dead-letter alerting
+- Retention/export/deletion and recovery runbooks
+
+## Phase 7 — locally implemented, provider verification pending
+
+Completed:
+- Added an administrator operations queue with notification counts and queued/failed/dead-letter job visibility.
+- Added audited notification retry behavior with an administrator-only database function.
+- Added an operational summary function for administrator, project-manager and content-editor roles.
+- Preserved role scope and no private applicant/lead text is included in summary counts.
+- Documented the review and retry procedure in `docs/PHASE_7.md`.
+
+Verification boundary:
+- Embedded migrations test the operational summary and retry function.
+- Live notification delivery, scheduler, provider retry, monitoring and real staging data remain external setup.
+- No real outreach or campaign is enabled.
+
+Fresh verification:
+- `npm run lint` passed.
+- `npm run typecheck` passed.
+- `npm test` passed with 4 test files and 5 tests.
+- `npm run build` passed.
+- `npm audit --omit=dev --audit-level=high` reports zero production vulnerabilities.
+- Production preview and responsive landing browser smoke passed.
+- Signed-out `/admin` returns a login redirect.
+
+## Review remediation map
+8 ? operations 0005?0010, permissions, billing and dependencies.
+9 ? intake, notification delivery, storage and recovery.
+10 ? public and portal design, accessibility.
+11 ? editorial revisions, crawl eligibility and traceability.
+12 ? regression, browser, recovery and staging checks.
+
+### 8 — local controls
+0011 limits queue access and enforces retry eligibility. Invoice balances use the caller’s RLS context. Typecheck and billing tests passed. The operations test passed after correcting its simulated role fixture. Full npm audit returned zero after upgrading Vitest.
+
+### 9 — local recovery
+0012–0013, SQLite development fallback, scripts/notify.mjs and scripts/scan.mjs. Typecheck and embedded database tests passed including stale delivery leases. Recovery and delivery rerun passed with expired reservations, duplicate requests and malformed JSON. No external sends or live storage calls.
+
+### 10 — public and portal experience
+Updated contact, pricing, agency, FAQ, empty directories, invoice lists and focus styles. Edge landing, preview and team tests passed. Initial automated crawl found a missing homepage title.
+
+### 11 — publication and SEO
+0014 supports unpublishing for corrections through the existing approval chain. Embedded discovery test passed. Policy pages are noindex and contain no draft legal text. Removed noindex sections from the sitemap. Mapped 12 more requirements to partial evidence.
+
+### 12 — local verification and remaining gates
+
+- npm run lint and npm run typecheck passed. Final directory adjustment also passed targeted ESLint and npm run build with 60 static outputs.
+- npm test -- --maxWorkers=2 passed 10 tests across seven files. Recovery was rerun after adding a copy and restore check for six synthetic SQLite references. PGlite uses simulated Auth and Storage schemas. Notification tests exercise cancellation, simulated gateway outage, idempotent request keys and acknowledgement.
+- npm audit reported zero findings including development dependencies.
+- Edge on loopback port 3197 passed tests/landing.mjs 3197, tests/preview.mjs and tests/team.mjs. After the homepage metadata fix and final directory update, node tests/crawl.mjs passed 35 public routes, noindex checks, /home redirect, representative axe and overflow checks. Reviewed desktop homepage, quotation and directory screenshots. One local Edge navigation load event was 436 ms. FCP was unavailable. No field performance or full accessibility certification.
+- 0015 restricts global operational counts to administrators and separates cancellation and scan failures. No production migrations, live mail, client data transfer or external deployment performed.
+- Register now has 546 planned, 117 partial, 21 reference-only. Counts track evidence, not percent delivered. Project history, legal content and real-service acceptance still require further verification. See [handover](REVIEW_HANDOVER.md) for staging, workers, role testing, rollback and recovery procedures.
+
+### Phase 13 — homepage and author enquiries
+Scope map: STRUCT-0004–0007 hero and services, 0008–0015 eligible publication highlights and illustrative edit, 0016–0018 process, questions, navigation and enquiry. Newsletter signup, unverified team details and client work remain unpublished.
+
+Implemented the persistent quote link with a short-screen exception, sample edit shortcut, three enquiry reassurances, illustrative memoir brief, six keyboard-accessible FAQs, revised footer and optional publication links through the public view. Highlights omit unavailable or empty groups. The memoir example is original illustrative copy. No private client work, unverified contact details, team identities or testimonials were supplied. The header and footer also apply to the other routes.
+
+Verification: npm run build, npm run typecheck and npm run lint passed. npm test -- --maxWorkers=2 passed 11 tests across eight files after fixing a timestamp tie in the queue test fixture. Public-view fetch simulation checked empty and unavailable sections. Edge node tests/landing.mjs 3197 passed at 320, 390, 768, 1024, 1280 and 1440 px including FAQ keyboard interaction, sticky header clearance, failed submission retention and stage selection. Reviewed 390 and 1440 screenshots. node tests/crawl.mjs passed 35 routes with representative automated accessibility checks. Eleven public-home rows now have partial evidence. Live CMS, email, real submissions, conversion impact and hosting remain unverified.
+
+### Phase 14 — services, quote scopes and sample work
+
+Scope covers the services catalogue, pricing and quotes, portfolio and case studies, and author enquiry journey. The public catalogue remains the source of service identifiers.
+
+All 17 service families have tailored guidance and quote links. Pricing compares deliverables and scope without fixed prices. The service finder makes a recommendation from the selected task, uses book stage when the author is unsure and gives genre-specific guidance. Service and stage carry into the quote form. Three original samples cover line editing, cover design and typesetting. The editing sample retains its interactive comparison. Approved client work and other media categories remain open. Updated 22 rows with partial evidence.
+
+The production build, lint and typecheck passed. All 11 existing automated tests passed. Edge passed the Phase 14 journey across all 17 service pages, three viewport widths, sample filters, quote prefill and a missing sample route. Automated axe checks passed on five representative Phase 14 routes. The landing regression test also passed. Preview ran locally on port 3199 and used no live Supabase, email or Vercel services.
+
+### Phase 15 — enquiries, consultations and author resources
+
+Scope covers contact and intake, the author enquiry journey, resources and the existing staff consultation workflow.
+
+Implemented separate quote, consultation and general enquiry routes with optional project context and accessible receipt and retry feedback. Migration 0016 persists intent and optional details with the existing scoped lead, referral and transactional outbox workflow. Consultation requests collect preferred availability for staff review and do not create appointments. Added three original author guides with relevant service and quote links. Mapped three contact requirements to partial evidence.
+
+The build, TypeScript, lint and all 11 tests passed. The database suite verified consultation persistence, notification queue entries, identical retries and rejection of changed availability under the same key. Edge passed the homepage regression and Phase 15 checks at 320, 390 and 1440 pixels. The Phase 15 browser test simulated intake responses and verified retry, request type, quote prefill, guide navigation and representative automated accessibility. Reviewed desktop consultation and guide screenshots. Live email, Supabase migration and real-time appointment scheduling remain unverified or pending configuration.
+
+### Phase 16 — administration and structured CMS
+
+Scope maps to public pages, content versions, publication events, permissions and private previews. Existing moderation, staff and notification controls remain entry points from the administration desk.
+
+Website copy now supports headings, introductions and plain-language paragraphs for existing pages, services, samples, guides and policies. Individual FAQ entries and package descriptions use the same approval workflow. Migration 0017 adds role-scoped revision history, publication activity and the effective public view. Editors can draft, preview and request review. Administrators can approve, release in UTC and withdraw. Pending drafts preserve active copy. No schema change was applied to a hosted environment. Full media library, new portfolio item creation, category management and broader site settings remain open.
+
+Production build, TypeScript, lint and all 12 tests passed. The CMS migration test exercised editor and administrator permissions, anonymous and client isolation, stale edit rejection, scheduled visibility, fallback to the active version and withdrawal. Edge verified signed-out redirects for the copy desk and previews, public fallback copy, homepage interactions and service journeys. Local preview ran on port 3201. Authenticated browser verification against hosted Supabase is pending.
+
+### Phase 17 — client, staff and scout portals
+
+Scope covers client project actions, support history, quote and billing records, account preferences, staff project work and scoped scout reporting. The existing RLS and operations functions remain the source of access decisions.
+
+Clients now have dashboard review and billing actions, tracked support, private printable invoice and quote records, verified payment history, and name and time-zone preferences. Staff have an assigned-project queue and open support requests. Managers can set project target dates. Scouts can copy their existing revocable referral links and see upcoming follow-ups in the scoped desk. Uploads report transfer progress and keep the existing quarantine route. Migration 0018 adds retry-safe support, permissions for scoped quote items, dates and preferences. Three scope rows have partial evidence.
+
+The production build, TypeScript, lint and all 12 tests passed. Delivery tests covered duplicate support requests, revised retry payloads, cross-client and revoked access, staff assignment, manager target dates, preferences isolation and quote-line visibility. Preview requests verified redirects on nine private routes. Hosted sign-in, printable document review with real account fixtures and live storage verification remain pending. An in-app notification inbox and server-generated PDFs remain outside this pass.
+
+### Phase 18 — production hardening
+
+Scope maps to direct private uploads, application controls, search readiness, conversion reporting and performance verification. Hosted acceptance is tracked separately.
+
+The portal reserves a non-overwriting direct upload, sends manuscript bytes to private Storage and finalizes with current authorization and Storage size checks. The scan worker validates actual content before requesting the malware verdict. Added an opt-in durable Vercel intake limit, static CSP and private response headers. Hosted previews suppress search indexing, while configured canonical pages support share images, verification tags and factual Organization and Service markup. Admin reporting counts saved public intake without browser tracking.
+
+Build, lint, TypeScript and all 15 tests passed. npm audit reported zero findings. Embedded database tests and mocked Storage API tests covered 25 MiB registration, size mismatch, repeat finalization, quarantine isolation, rate limits and administrator-only reporting. The Edge crawl passed 44 routes with representative axe checks. The browser header check passed. One 390 px loopback lab run measured 325 ms TTFB, 1,328 ms LCP and 0.015 CLS. No field metrics were collected.
+
+Supabase signed upload and browser CORS, live scanner, rate-limit configuration, administrative MFA, strict nonce CSP and hosted recovery remain open. The static CSP permits framework inline scripts. No deployment, hosted migration, email or real manuscript was sent in this pass. The next hosted phase must verify all these prerequisites with test accounts and synthetic files.
+
+### Phase 19 — Supabase and Vercel preparation
+
+Added local Supabase configuration and Auth OTP templates, explicit hosted API grants in 0020, Vercel configuration, Node 26 runtime and redacted build preflight. The staging probe exercises read-only Data API and Storage checks. The deployment guide covers separate Preview and Production projects, migration dry runs, configuration, account bootstrap and acceptance. Hosted connections and deployments are pending access.
+
+Verified npm ci --dry-run --ignore-scripts, production build, TypeScript, lint and 17 automated tests. The hosted Preview preflight correctly rejected the missing credentials and printed variable names only. Supabase CLI 3.1 parsed the local project config and attempted to list migrations, but the local PostgreSQL port was unavailable. Migration and permission tests ran in embedded Postgres. No hosted database was linked or changed and no deployment ran.
+
+### Phase 19 hosted connection — December 21, 2026
+
+The owner confirmed Supabase project onyxpublishing for The Story House. The initialized database had zero public application tables, Auth users and Storage buckets before migration. The CLI dry run listed 0001–0020, the push applied all 20, and a read-only history check confirmed version 0020. Hosted API checks passed for publication views, the server receipt grant, anonymous denial and the private 25 MiB bucket.
+
+Created and linked the Vercel project the-story-house, set the Next.js framework and configured its Preview environment. Vercel rejected the Preview deployment because the first deployment for a new project must target Production. Approval for the first frontend release was requested. The Vercel-assigned domain is the-story-house-delta.vercel.app.
+
+### First Vercel Production release — December 21, 2026
+
+The owner explicitly approved the first Production deployment with indexing, Auth email and outbound notifications disabled. Vercel deployed the full Next.js app and aliased the ready deployment to https://the-story-house-delta.vercel.app. The production build preflight passed. Supabase project onyxpublishing remains at migration 0020. Server keys and the intake rate secret were configured as sensitive environment variables without printing values.
+
+Hosted checks passed for the homepage, canonical URL, noindex, empty sitemap, security policy, quote page, public catalogue, signed-out client and administrator redirects, disabled Auth email and rejection of an invalid intake request. Edge verified mobile layout, the sample edit interaction and the quote link. No production test enquiry, account, email or upload was created. Hosted sign-in with real roles, live scanning, inbox delivery and recovery checks remain open.
+
+## Homepage artwork follow-up (STRUCT-0004)
+
+The homepage and share image use a generated pop-up interpretation of the lighthouse scene. See docs/LANDING_ART.md for provenance. The 206,610-byte WebP is below the 250 KB budget. npm run lint, npm run typecheck, npm run build and npm test (17 tests) passed before the shadow adjustment. Edge decoded the image and reached #enquire without horizontal overflow at 320, 390, 768 and 1440 px. Final shadow checked locally with desktop and mobile captures in test-results/preview-{1440,390}.png. Vercel denied preview deployment and project access for the active CLI account. Production remains unchanged.

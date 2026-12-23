@@ -1,0 +1,145 @@
+.desk {
+  padding-block: clamp(38px, 6vw, 90px);
+  overflow-wrap: anywhere;
+}
+.desk h1 {
+  font-size: clamp(48px, 6vw, 80px);
+  max-width: none;
+  margin: 18px 0 0;
+  letter-spacing: -0.05em;
+}
+.desk h2 {
+  font-size: clamp(34px, 4vw, 48px);
+  margin: 40px 0 20px;
+}
+.desk h3 {
+  margin: 20px 0 8px;
+}
+.desk .row,
+.desk .metrics,
+.desk article {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: end;
+  padding: 20px 0;
+}
+.desk > .row:first-child {
+  align-items: center;
+  margin-bottom: 28px;
+}
+.desk > .row:first-child > div:first-child {
+  margin-right: auto;
+}
+.desk label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+.desk .row label {
+  flex: 1 1 170px;
+}
+.desk :is(input, select, textarea, button) {
+  font: inherit;
+  border: 1px solid #87958c;
+  padding: 12px;
+  background: var(--white);
+  color: var(--ink);
+  min-width: 0;
+  border-radius: 4px;
+}
+.desk button {
+  font-size: 15px;
+  font-weight: 600;
+}
+.desk .action,
+.desk button:hover {
+  background: var(--forest);
+  color: var(--paper);
+}
+.desk textarea {
+  min-height: 110px;
+}
+.desk .panel {
+  padding: 20px clamp(14px, 2vw, 32px);
+  border: 1px solid var(--border);
+  background: var(--white);
+  margin: 14px 0;
+}
+.desk summary {
+  font: 500 23px var(--serif);
+  padding-top: 4px;
+}
+.desk .fields,
+.desk dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 24px 0;
+}
+.desk .wide {
+  grid-column: 1/-1;
+}
+.desk .metrics {
+  background: var(--forest);
+  color: white;
+  margin-bottom: 26px;
+  gap: 0;
+  align-items: stretch;
+}
+.desk .metrics div {
+  flex: 1;
+  padding: 18px 24px;
+  font-size: 14px;
+}
+.desk .metrics strong {
+  display: block;
+  font: 400 44px var(--serif);
+  color: #edc599;
+}
+.desk article,
+.desk .event,
+.desk .panel .row {
+  border-top: 1px solid var(--border);
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 18px;
+}
+.desk article h3 {
+  margin-top: 0;
+}
+.desk article > div:first-child {
+  max-width: 100%;
+}
+.desk dd {
+  margin: 0;
+  white-space: pre-wrap;
+}
+.desk dt,
+.desk small {
+  color: #566960;
+  font-size: 14px;
+}
+.desk dt {
+  text-transform: capitalize;
+}
+.desk .event p {
+  margin: 0;
+}
+@media (max-width: 700px) {
+  .desk .fields,
+  .desk dl {
+    grid-template-columns: 1fr;
+  }
+  .desk .metrics div {
+    min-width: 50%;
+  }
+  .desk .row label {
+    flex-basis: 100%;
+  }
+  .desk .action {
+    white-space: normal;
+  }
+}
