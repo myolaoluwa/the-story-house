@@ -21,7 +21,7 @@ export default async function Faq() {
       {faqs.map(([q, a], index) => {
         const revision = answers.get("faq/item-" + (index + 1));
         return (
-          <details className="card" key={q}>
+          <details id={"answer-" + (index + 1)} className="card" key={q}>
             <summary>
               <strong>{revision?.title ?? q}</strong>
             </summary>

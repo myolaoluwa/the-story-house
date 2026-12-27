@@ -1,3 +1,4 @@
+import Catalog, { type Filters } from "./catalog";
 import { getPublicCopy } from "@/lib/managed-copy";
 import CopyParagraphs from "@/app/copy-paragraphs";
 import Link from "next/link";
@@ -6,15 +7,24 @@ import { pageMeta } from "@/lib/site";
 import { Mark } from "@/app/marks";
 import SampleArt from "./sample-art";
 
-export const metadata = pageMeta(
+const baseMeta = pageMeta(
   "/portfolio",
-  "Studio samples",
-  "Explore a sample line edit, a concept book cover and a typeset chapter opening.",
+  "Studio portfolio",
+  "Explore book covers, interiors, editorial work, audiobook production and launch materials across fiction and nonfiction.",
 );
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Filters>;
+}) {
+  return Object.keys(await searchParams).length
+    ? { ...baseMeta, robots: { index: false, follow: true } }
+    : baseMeta;
+}
 export default async function Portfolio({
   searchParams,
 }: {
-  searchParams: Promise<{ category?: string }>;
+  searchParams: Promise<Filters>;
 }) {
   const copy = await getPublicCopy("portfolio");
   const { category } = await searchParams;
@@ -23,18 +33,24 @@ export default async function Portfolio({
     ? samples.filter((item) => item.label === filter)
     : samples;
   return (
-    <div className="wrap page studio-page">
-      <div className="studio-intro">
-        <h1>{copy?.title ?? "Studio samples"}</h1>
+    <div className="folioBody studio-page">
+      <div className="folioIntro">
+        <h1>{copy?.title ?? "Portfolio"}</h1>
         <p>
           {copy?.intro ??
-            "See what changes in a line edit, how a cover sets expectations and what makes a print page easy to read. Each piece is a demonstration made for The Story House."}
+            "Browse original cover designs, book interiors and illustrations from The Story House. Search by title or genre, or explore how we prepare a book for print, audio and launch."}
         </p>
         <CopyParagraphs body={copy?.body} />
       </div>
-      <nav aria-label="Filter studio samples" className="work-filters">
+      <Catalog filters={await searchParams} />
+      <p>
+        Looking for published titles?{" "}
+        <Link href="/books">Browse the book catalogue</Link>
+      </p>
+      <h2 className="craftHeading">A closer look at the craft</h2>
+      <nav aria-label="Filter craft articles" className="work-filters">
         <Link href="/portfolio" aria-current={!filter ? "page" : undefined}>
-          All samples
+          All articles
         </Link>
         {samples.map((item) => (
           <Link

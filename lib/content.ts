@@ -244,6 +244,8 @@ export const nav = [
   ["Home", "/"],
   ["Services", "/services"],
   ["Our Work", "/portfolio"],
+  ["Pricing", "/pricing"],
+  ["Tools", "/tools"],
   ["Authors & Books", "/authors"],
   ["Resources", "/resources"],
   ["About", "/about"],

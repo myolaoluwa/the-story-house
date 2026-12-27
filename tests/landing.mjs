@@ -1,4 +1,4 @@
-/* global document, innerWidth, process */
+/* global document, innerWidth, process, getComputedStyle */
 import { chromium } from "@playwright/test";
 import assert from "node:assert/strict";
 const browser = await chromium.launch({ channel: "msedge" });
@@ -9,12 +9,44 @@ try {
   });
   await page.goto("/");
   page.setDefaultTimeout(7000);
-  for (const width of [1440, 390, 320, 768, 1024, 1280]) {
+  for (const width of [1440, 390, 320, 768, 1024, 1101, 1280]) {
     await page.setViewportSize({ width, height: 930 });
     await page.evaluate(async () => {
       await document.fonts.ready;
-      await document.querySelector("main img").decode();
+      await Promise.all(
+        Array.from(document.querySelectorAll("main img"), (image) => {
+          image.loading = "eager";
+          return image.decode();
+        }),
+      );
     });
+    const layout = await page.evaluate(() => {
+      const rect = (selector) =>
+        document.querySelector(selector).getBoundingClientRect();
+      const title = getComputedStyle(document.querySelector(".opening h1"));
+      return {
+        heading: title.fontFamily,
+        lines: Math.round(
+          (rect(".heroWords").top - rect(".opening h1").top) /
+            parseFloat(title.lineHeight) +
+            1,
+        ),
+        gutter: Math.abs(rect(".mastRow").left - rect(".opening").left),
+        buttons: Math.abs(
+          rect(".opening .action").bottom - rect(".opening .call").bottom,
+        ),
+        panel: Math.abs(
+          rect(".intake").bottom - rect(".opening .choices").bottom,
+        ),
+      };
+    });
+    assert.match(layout.heading, /DM/);
+    assert.equal(layout.lines, width <= 760 ? 2 : 3, String(width));
+    assert.ok(
+      layout.gutter < 1 && (width <= 760 || layout.buttons < 1),
+      String(width),
+    );
+    if (width > 760) assert.ok(layout.panel < 1, String(width));
     await page.screenshot({
       path: "test-results/home-" + width + ".png",
       fullPage: true,
@@ -44,6 +76,13 @@ try {
       assert.ok(await page.getByText(/A few sentences will do/).isVisible());
       await page.locator(".opening a[href='#enquire']").click();
       await page.waitForURL("**/#enquire");
+      await page.fill("#reply", "test@example.test");
+      await page.getByRole("button", { name: "Continue", exact: true }).click();
+      await page.locator("#service").waitFor();
+      await page.waitForFunction(
+        () => document.activeElement?.id === "service",
+      );
+      assert.equal(await page.inputValue("#email"), "test@example.test");
       const mast = await page.locator(".mast").boundingBox();
       const field = await page.locator("#service").boundingBox();
       assert.ok(mast.y === 0 && field.y > mast.height && field.y < 930);

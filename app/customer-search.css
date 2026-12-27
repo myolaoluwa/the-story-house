@@ -1,0 +1,210 @@
+﻿.askLaunch,
+.askHead button,
+.askScroll button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  cursor: pointer;
+}
+.askLaunch {
+  position: fixed;
+  z-index: 6;
+  right: clamp(14px, 2vw, 32px);
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  color: var(--paper);
+  background: var(--forest);
+  box-shadow: 0 6px 18px #03231e33;
+  border: 1px solid #ffffff80;
+}
+.askLaunch:hover {
+  background: var(--terracotta);
+}
+.askWindow {
+  position: fixed;
+  inset: auto clamp(12px, 2vw, 32px) calc(18px + env(safe-area-inset-bottom))
+    auto;
+  width: min(410px, calc(100vw - 24px));
+  height: min(640px, calc(100dvh - 42px));
+  max-height: 100dvh;
+  max-width: none;
+  overflow: hidden;
+  border: none;
+  margin: 0;
+  padding: 0;
+  border-radius: 20px;
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 16px 64px #041e1844;
+  font: 400 16px/1.5 var(--ui);
+}
+.askWindow::backdrop {
+  background: #05181340;
+}
+body:has(.askWindow[open]) {
+  overflow: hidden;
+}
+.askInside {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.askHead {
+  background: var(--forest);
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+.askHead span {
+  font: 600 13px var(--ui);
+  color: var(--highlight);
+}
+.askHead #askTitle {
+  font: 700 24px/1.2 var(--ui);
+  margin: 4px 0 0;
+  color: white;
+  letter-spacing: -0.035em;
+}
+.askHead button {
+  color: inherit;
+  background: transparent;
+  flex: 0 0 40px;
+  height: 40px;
+}
+.askHead button:focus-visible {
+  outline: 2px solid white;
+}
+.askField {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid #899c94;
+  border-radius: 10px;
+  background: white;
+  margin: 18px 18px 6px;
+  min-height: 48px;
+}
+.askField:focus-within {
+  outline: 2px solid var(--forest);
+}
+.askField input {
+  background: none;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  padding: 0;
+  width: 100%;
+  color: var(--ink);
+  font: inherit;
+}
+.askScroll {
+  padding: 0 20px 20px;
+  flex: 1;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.askScroll p,
+.askResults p {
+  font: 450 15px/1.45 var(--ui);
+  margin: 14px 0;
+  color: var(--muted);
+}
+.askScroll button {
+  justify-content: space-between;
+  text-align: left;
+  gap: 8px;
+  color: inherit;
+  width: 100%;
+  background: none;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+  font: 600 15px/1.4 var(--ui);
+}
+.askScroll button:hover,
+.askResults a:hover strong {
+  color: var(--terracotta);
+}
+.askResults a {
+  display: block;
+  border-top: 1px solid var(--border);
+  padding: 14px 0;
+  font: 400 15px/1.5 var(--ui);
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.askResults small {
+  font: 650 13px var(--ui);
+  color: var(--terracotta);
+}
+.askResults strong {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 4px 0;
+  font-size: 17px;
+}
+.askResults svg,
+.askScroll svg {
+  flex: none;
+}
+.askFooter {
+  padding: 16px 20px;
+  background: var(--paper);
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.askFooter p {
+  width: 100%;
+  font: 400 13px/1.4 var(--ui);
+  margin: 0;
+}
+.askFooter a {
+  text-underline-offset: 4px;
+}
+@media (max-width: 640px) {
+  .askLaunch {
+    width: 46px;
+    height: 46px;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+  }
+  .askLaunch svg {
+    width: 22px;
+  }
+  .askHead {
+    padding: 14px 16px;
+  }
+  .askHead #askTitle {
+    font-size: 21px;
+  }
+}
+@media (max-height: 470px) {
+  .askHead,
+  .askFooter {
+    padding: 6px 16px;
+  }
+  .askHead span,
+  .askFooter p {
+    display: none;
+  }
+  .askField {
+    margin-top: 8px;
+  }
+}
+@media print {
+  .askLaunch,
+  .askWindow {
+    display: none;
+  }
+}

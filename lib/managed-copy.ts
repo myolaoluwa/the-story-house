@@ -1,3 +1,4 @@
+import { catalogue } from "./tools";
 import { cache } from "react";
 import { z } from "zod";
 import { serviceFamilies, policies, faqs } from "./content";
@@ -6,6 +7,14 @@ import { samples } from "./work-samples";
 import { database } from "./discovery";
 
 export const copyTargets = [
+  { key: "support", label: "Support centre", path: "/support" },
+  ...catalogue.map(([slug, title]) => ({
+    key: "tool/" + slug,
+    label: "Tool · " + title,
+    path: "/tools/" + slug,
+  })),
+  { key: "home/film", label: "Homepage film", path: "/#film" },
+  { key: "tools", label: "Author tools", path: "/tools" },
   { key: "home", label: "Homepage", path: "/" },
   { key: "about", label: "About", path: "/about" },
   { key: "contact", label: "Contact", path: "/contact" },
@@ -87,23 +96,25 @@ export const getPublicCopy = cache(
   },
 );
 
-export const getCopyGroup = cache(async (group: "package" | "faq") => {
-  const db = database();
-  const content = new Map<string, Copy>();
-  if (!db) return content;
-  try {
-    const { data, error } = await db
-      .from("published_copy")
-      .select("page_key,title,intro,body")
-      .like("page_key", group + "/%")
-      .abortSignal(AbortSignal.timeout(1800));
-    if (error) return content;
-    for (const item of data) {
-      const parsed = copySchema.safeParse(item);
-      if (parsed.success) content.set(item.page_key, parsed.data);
+export const getCopyGroup = cache(
+  async (group: "package" | "faq" | "service" | "guide" | "tool") => {
+    const db = database();
+    const content = new Map<string, Copy>();
+    if (!db) return content;
+    try {
+      const { data, error } = await db
+        .from("published_copy")
+        .select("page_key,title,intro,body")
+        .like("page_key", group + "/%")
+        .abortSignal(AbortSignal.timeout(1800));
+      if (error) return content;
+      for (const item of data) {
+        const parsed = copySchema.safeParse(item);
+        if (parsed.success) content.set(item.page_key, parsed.data);
+      }
+    } catch {
+      return content;
     }
-  } catch {
     return content;
-  }
-  return content;
-});
+  },
+);

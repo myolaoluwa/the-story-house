@@ -1,8 +1,10 @@
+import CustomerSearch from "./customer-search";
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
 import Masthead, { Wordmark } from "./masthead";
 import "./house.css";
+import "./studio.css";
 
 import { origin, canIndex } from "@/lib/site";
 export const metadata: Metadata = {
@@ -49,7 +51,7 @@ export default function RootLayout({
               <div className="footer-links">
                 <Link href="/about">About us</Link>
                 <Link href="/services">Services</Link>
-                <Link href="/portfolio">Studio samples</Link>
+                <Link href="/portfolio">Studio portfolio</Link>
                 <Link href="/pricing">Pricing</Link>
                 <Link href="/how-it-works">How it works</Link>
               </div>
@@ -59,6 +61,7 @@ export default function RootLayout({
               <div className="footer-links">
                 <Link href="/authors">Authors</Link>
                 <Link href="/books">Books</Link>
+                <Link href="/tools">Author tools</Link>
                 <Link href="/resources">Guides &amp; interviews</Link>
                 <Link href="/testimonials">Author stories</Link>
                 <Link href="/faq">FAQs</Link>
@@ -70,6 +73,7 @@ export default function RootLayout({
                 <Link href="/request-a-quote">Request a quote</Link>
                 <Link href="/contact">Contact</Link>
                 <Link href="/contact/consultation">Consultation</Link>
+                <Link href="/support">Support centre</Link>
                 <Link href="/client/support">Project support</Link>
                 <Link href="/login?area=client">Client sign-in</Link>
                 <Link href="/login?area=staff">Team sign-in</Link>
@@ -77,6 +81,7 @@ export default function RootLayout({
             </div>
           </div>
         </footer>
+        <CustomerSearch />
       </body>
     </html>
   );

@@ -1,7 +1,10 @@
+import { Access, AccessMessage } from "@/app/login/access";
+import Credentials from "@/app/login/credentials";
+import Link from "next/link";
 import { database } from "@/lib/discovery";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
-export const metadata = { robots: { index: false } };
+export const metadata = { title: "Sign in", robots: { index: false } };
 export default async function Login({
   searchParams,
 }: {
@@ -9,13 +12,17 @@ export default async function Login({
 }) {
   const query = await searchParams;
   const destinations = {
-    client:"/client/dashboard",admin: "/admin",
+    client: "/client/dashboard",
+    admin: "/admin",
     staff: "/staff/dashboard",
     scout: "/scout/dashboard",
     apply: "/team/apply",
   };
   const area =
-    query.area === "client" ||query.area === "scout" || query.area === "staff" || query.area === "apply"
+    query.area === "client" ||
+    query.area === "scout" ||
+    query.area === "staff" ||
+    query.area === "apply"
       ? query.area
       : "admin";
   const failure = "/login?failed=1&area=" + area;
@@ -39,48 +46,72 @@ export default async function Login({
     });
     redirect(destinations[area]);
   }
+
+  const client = area === "client";
+  const enabled = Boolean(database());
+  const areas = {
+    client: [
+      "Clients",
+      "Client sign-in",
+      "Review your quotes, follow your book’s progress and access your project files.",
+    ],
+    staff: [
+      "Staff",
+      "Staff sign-in",
+      "Sign in with your approved team account to manage assigned projects.",
+    ],
+    scout: [
+      "Scout",
+      "Scout sign-in",
+      "Sign in to manage your referrals and follow their progress.",
+    ],
+    admin: [
+      "Editorial",
+      "Editorial sign-in",
+      "Use your approved editorial account to review and manage website content.",
+    ],
+    apply: [
+      "Apply for access",
+      "Team application",
+      "Sign in with your verified email to continue your application.",
+    ],
+  };
+  const [, heading, description] = areas[area];
   return (
-    <div className="shell page">
-      <h1>
-        {
-          {
-            client:"Client sign-in",admin: "Editorial sign-in",
-            staff: "Staff sign-in",
-            scout: "Scout sign-in",
-            apply: "Team application",
-          }[area]
-        }
-      </h1>
-      <p>Use your verified email address. Team access requires approval.</p>
-      <nav aria-label="Account areas" className="hero-actions">
-        <a href="/login?area=client">Clients</a><a href="/login?area=staff">Staff</a>
-        <a href="/login?area=scout">Scout</a>
-        <a href="/login?area=admin">Editorial</a>
-        <a href="/login?area=apply">Apply for access</a>
-      </nav>
-      {area==="client"&&<p><a href="/client/register">Create a client account</a> · <a href="/client/register?mode=recovery">Reset password</a></p>}{query.failed && (
-        <p role="alert">
-          Sign-in failed or access expired. Check your credentials and role
-          access.
+    <Access key={area} heading={heading} description={description}>
+      {!enabled ? (
+        <AccessMessage>
+          Sign-in is currently unavailable.{" "}
+          <Link href="/contact/general">Contact the team</Link> for help with
+          your project.
+        </AccessMessage>
+      ) : query.failed ? (
+        <AccessMessage error>
+          We couldn’t sign you in. Check your email, password and account type,
+          then try again.
+        </AccessMessage>
+      ) : null}
+      <form action={signIn}>
+        <Credentials mode={client ? "client" : "team"} disabled={!enabled} />
+      </form>
+      {client && (
+        <p className="accessSwitch">
+          New to The Story House?{" "}
+          <Link href="/client/register">Create a client account</Link>
         </p>
       )}
-      {database() ? (
-        <form action={signIn} className="form">
-          <label className="field">
-            Email
-            <input type="email" required name="email" />
-          </label>
-          <label className="field">
-            Password
-            <input type="password" required name="password" />
-          </label>
-          <button className="button">Sign in</button>
-        </form>
-      ) : (
-        <p className="notice">
-          Sign-in is unavailable until Supabase is connected.
-        </p>
-      )}
-    </div>
+      <details className="accessAreas">
+        <summary>Other account types</summary>
+        <nav aria-label="Account areas">
+          {Object.entries(areas)
+            .filter(([key]) => key !== area)
+            .map(([key, [title]]) => (
+              <Link key={key} href={"/login?area=" + key}>
+                {title}
+              </Link>
+            ))}
+        </nav>
+      </details>
+    </Access>
   );
 }

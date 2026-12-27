@@ -1,3 +1,4 @@
+import { EditorialAssistant } from "@/app/tools/assistant";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { z } from "zod";
@@ -179,7 +180,7 @@ export default async function WebsiteCopy({
             </p>
           )}
           {editable && (
-            <form action={save} className="fields">
+            <form id="copy-draft" action={save} className="fields">
               {hidden}
               <label>
                 Heading
@@ -216,6 +217,7 @@ export default async function WebsiteCopy({
                   : "Use blank lines to separate paragraphs. "}{" "}
                 Include only copy cleared for public use.
               </p>
+              <EditorialAssistant />
               <button name="operation" value="save">
                 Save a new draft revision
               </button>

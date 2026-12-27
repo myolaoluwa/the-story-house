@@ -268,3 +268,52 @@ Hosted checks passed for the homepage, canonical URL, noindex, empty sitemap, se
 ## Homepage artwork follow-up (STRUCT-0004)
 
 The homepage and share image use a generated pop-up interpretation of the lighthouse scene. See docs/LANDING_ART.md for provenance. The 206,610-byte WebP is below the 250 KB budget. npm run lint, npm run typecheck, npm run build and npm test (17 tests) passed before the shadow adjustment. Edge decoded the image and reached #enquire without horizontal overflow at 320, 390, 768 and 1440 px. Final shadow checked locally with desktop and mobile captures in test-results/preview-{1440,390}.png. Vercel denied preview deployment and project access for the active CLI account. Production remains unchanged.
+
+## 2026-12-27 · Reference redesign and tools
+
+Source map and exclusions in [design audit](DESIGN_AUDIT.md) and [reference routes](REFERENCE_ROUTES.csv). Local review build only. No GitHub push, Vercel release, live enquiry or Supabase mutation.
+
+1. Public design and conversion. Shared header, navigation, split homepage and 17 service introductions, two-step enquiry, service shortcuts, editable scope comparison and original silent film with replaceable cover examples. Edge tests/landing.mjs checked widths 320, 390, 768, 1024, 1280 and 1440, mobile navigation, sample editing, FAQ, failed receipt retry state and quote context. tests/services.mjs passed on the initial redesign build.
+2. Author tools. Twenty-six local tools with search, on-device suggestions where supported, calculators and text file exports. tests/tools.mjs passed on the final build for film playback, scope selection, support search, service prefill, word counting, template and unavailable-model fallback, royalty calculation, barcode, QR, mockup and synthetic EPUB → PDF → DOCX → draft. No real AI inference was observed. Full-format document fidelity, real external integrations and hosted role tests remain open.
+3. CMS and support. Existing revision targets extended to film copy, tools, tool pages and support. Added an optional on-device draft assistant. No new database privilege or migration. Existing PGlite tests passed. Hosted editorial workflow was not exercised.
+4. Verification. npm run lint, npm run typecheck, npm run build and npm test (21 tests in 12 files) passed during implementation. Final production build generated 100 pages. node tests/crawl.mjs 3162 reached 72 routes with no reported navigation, noindex, sampled overflow or automated accessibility issues under the test’s selection rules. No field performance claim. Final local screenshots in test-results/home-{width}.png. The project is awaiting owner review of content, asset rights and external dependencies.
+
+## Hero background video
+
+The homepage now plays an original 10-second silent bookshelf loop behind the headline and quote form. Source and export notes are in STUDIO_FILM.md. The MP4 is 712,201 bytes, with a 57,878-byte still fallback. This optional motion asset exceeds the original 250 KB static hero target. It loads on visibility with reduced motion and browser data saving respected. The separate below-hero film remains click-to-play. Lint, typecheck, production build and node tests/hero-film.mjs 3171 passed. Edge verified automatic playback, pause, resume, reduced motion and email handoff at 1440 and 390 px. No horizontal overflow at 320, 390, 768, 1052 or 1440 px. Data saver was not tested on a physical device. No hosted deployment.
+
+## Typography and responsive alignment
+
+Newsreader now carries the wordmark, page titles and main editorial headings. DM Sans is used for controls, navigation, supporting headings and body copy. Existing self-hosted fonts were reused. Shared section spacing and responsive type scales cover the landing page. The menu collapses at 1100 px and below. At 340 px and below the header keeps the full business name and omits the decorative mark.
+
+Measured the default headline at 26 widths from 320 to 1920 px. Production-build checks passed with npm run lint, npm run typecheck, npm run build, node tests/landing.mjs 3176 and node tests/services.mjs 3176. The landing test exercises seven widths and checks font family, three-line heading, shared gutters, button alignment and desktop panel baseline. The service suite covers all 17 service routes, with sampled responsive and accessibility checks. Local only.
+
+## Account access and publishing portfolio
+
+Replaced the outdated preview on port 3171 after confirming its CSS request returned 404. A dedicated layout now serves sign-in, registration and recovery, with role-specific descriptions and disabled controls when unavailable. Existing Supabase actions and role destinations are preserved. tests/access.mjs and tests/portal-preview.mjs passed on 3171, including unavailable states and role guards. Real sign-in, recovery email and the live failure path remain unverified without local credentials.
+
+Twelve AI-generated publishing visuals in public/studio/ appear across the home page, portfolio and related service pages. [Asset notes and prompts](STUDIO_ART.md) record provenance. No title is represented as a commissioned project or customer publication. Confirm title clearance and media approval before release. tests/gallery.mjs passed on 3171 for image decoding, dialog keyboard navigation, three widths and quote destinations. npm run lint, npm run typecheck and npm run build passed during implementation. Final build generated 100 pages. tests/landing.mjs, tests/services.mjs and tests/cms-preview.mjs passed on port 3176. No GitHub push or production deployment.
+
+## 2026-12-27 — Studio portfolio and homepage spotlight
+
+Reference coverage and artwork sources are recorded in DESIGN_AUDIT.md and STUDIO_ART.md. Replaced the six-photo home gallery with a motion-aware linked bookshelf and consultation CTA. Added 12 covers, four illustrations and four typeset interiors to the existing 12 photographs. Added portfolio filtering, search, pagination, title detail pages, dimensional cover views, related designs, sitemap entries and service-specific quote links. Retained the three craft articles and CMS introduction.
+
+Local verification with npm run lint, npm run typecheck and npm run build succeeded. Edge against the local production build passed node tests/gallery.mjs 3176, node tests/services.mjs 3176 and node tests/landing.mjs 3176. Checked 32 project responses, 11 service selections, keyboard navigation, motion controls, reduced motion, mobile overflow and desktop and phone screenshots. The archive is test-results/Story-House-Studio.zip. No deployment, public client credits, rights clearance or external integrations were performed in this pass.
+
+## 2026-12-27 — Pricing comparison and quote handoff
+
+Reviewed HMD homepage pricing on desktop and mobile and cross-checked the public package and individual service pages. See [pricing sources](PRICING.md) for scope, reference USD amounts and units. Added shared package cards and mobile switching on /#pricing and /pricing, plus 16 rates across 12 service families. Five families remain individually quoted. Selected packages populate editable enquiry text and the service selector. No checkout, database updates or live deployment.
+
+Passed npm run build, npm run typecheck, npm run lint and node tests/{pricing,services,cms-preview,tools,landing}.mjs individually against port 3176. Verified prices, responsive layouts at five widths, three package selections and visual captures in test-results/price1440.jpg and price390.jpg. Agency review of scope and commercial terms remains in OWNER_INPUTS.md.
+
+## 2026-12-27 — Brand palette, headline and automatic shelf
+
+Restored the original forest, paper, ink and terracotta palette from app/house.css. The hero uses the local DM Sans font and an eight-second two-phrase cycle based on the desktop and phone reference. Only the first phrase is exposed to assistive technology. The decorative hero film has no playback control. The independent film and shelf retain their own controls. The shelf scrolls automatically and resumes 1.4 seconds after touch. Reduced motion leaves the poster, a static headline and a manually scrollable shelf.
+
+Passed npm run lint, npm run typecheck and npm run build. Local Edge tests landing, gallery, cms-preview, pricing and access passed against port 3176. The first hero-film transition check detected overlap. Adjusted the CSS timing, then passed hero-film on 3171 and the rebuilt 3176 production preview. Confirmed the heading fits at 320, 390, 768, 960, 1024, 1280 and 1440 px. Touch events were simulated. No hosted deployment.
+
+## 2026-12-27 — Customer search and Studio spotlight
+
+Removed the spotlight button and retained auto-scroll, swipe recovery, keyboard focus handling and reduced motion. Added a public-page search dialog and shared support search, local nearest-neighbour intent ranking, linked excerpts, no-match guidance, retry and separate human contact links. See CUSTOMER_SEARCH.md for reference evidence and scope. The reference chat backend was not tested and no customer messages were sent.
+
+Passed build, lint, typecheck, gallery, tools and landing checks. Initial Escape behaviour was corrected. The development test failed on 127.0.0.1 and passed using localhost:3171 after guarding launcher availability. Final node tests/customer-search.mjs 3176 passed on the local production build including keyboard, privacy, missing answers, outage recovery and automated dialog accessibility checks. Inspected desktop and mobile captures. Checked all 102 distinct destinations for the 109 local entries, including pricing and FAQ anchors and the client support redirect. No live CMS integration, external deployment or staffed chat tested.

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Mark } from "./marks";
 import { useState, useRef, useEffect } from "react";
 import { usePathname } from "next/navigation";
-import { nav } from "@/lib/content";
+import { nav, serviceFamilies } from "@/lib/content";
 
 export function Wordmark() {
   return (
@@ -30,17 +30,7 @@ export function Wordmark() {
   );
 }
 const groups: Record<string, string[][]> = {
-  Services: [
-    ["All services", "/services"],
-    ["Find a service", "/services/finder"],
-    ["Writing", "/services/book-writing"],
-    ["Editing", "/services/editing-proofreading"],
-    ["Cover design", "/services/book-cover-design"],
-    ["Formatting", "/services/book-formatting"],
-    ["Publishing support", "/services/amazon-kdp"],
-    ["Book marketing", "/services/book-marketing"],
-    ["Pricing", "/pricing"],
-  ],
+  Services: [],
   "Authors & Books": [
     ["Authors", "/authors"],
     ["Books", "/books"],
@@ -50,6 +40,8 @@ const groups: Record<string, string[][]> = {
     ["Guides & interviews", "/resources"],
     ["How it works", "/how-it-works"],
     ["FAQs", "/faq"],
+    ["Support centre", "/support"],
+    ["Client sign-in", "/login?area=client"],
   ],
 };
 export default function Masthead() {
@@ -123,12 +115,44 @@ export default function Masthead() {
                   <Mark name="down" size={14} />
                 </button>
                 {open === name && (
-                  <div className="subnav">
-                    {groups[name].map(([title, href]) => (
-                      <Link key={href} href={href}>
-                        {title}
-                      </Link>
-                    ))}
+                  <div
+                    className={"subnav" + (name === "Services" ? " mega" : "")}
+                  >
+                    {name === "Services" ? (
+                      <>
+                        {[
+                          ["Write & edit", 0, 2],
+                          ["Produce & publish", 2, 9],
+                          ["Promote your book", 9, 17],
+                        ].map(([label, first, end]) => (
+                          <div key={label}>
+                            <strong>{label}</strong>
+                            {serviceFamilies
+                              .slice(Number(first), Number(end))
+                              .map((s) => (
+                                <Link key={s.slug} href={"/services/" + s.slug}>
+                                  {s.name}
+                                </Link>
+                              ))}
+                            {first === 0 && (
+                              <>
+                                <Link href="/services">All services</Link>
+                                <Link href="/services/finder">
+                                  Find a service
+                                </Link>
+                                <Link href="/pricing">Compare scope</Link>
+                              </>
+                            )}
+                          </div>
+                        ))}
+                      </>
+                    ) : (
+                      groups[name].map(([title, href]) => (
+                        <Link key={href} href={href}>
+                          {title}
+                        </Link>
+                      ))
+                    )}
                   </div>
                 )}
               </div>

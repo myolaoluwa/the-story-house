@@ -64,7 +64,7 @@ h3 {
   gap: 14px;
 }
 .wordmark {
-  font: 580 clamp(24px, 2.05vw, 32px)/1 var(--serif);
+  font-family: var(--serif);
   letter-spacing: -0.055em;
   gap: 10px;
   text-decoration: none;
@@ -170,7 +170,8 @@ h3 {
   filter: brightness(1.075) contrast(1.06);
   mix-blend-mode: multiply;
   /* Fade the studio shadow along the sloping right edge of the cover. */
-  mask-image: linear-gradient(to right, #000 97%, transparent),
+  mask-image:
+    linear-gradient(to right, #000 97%, transparent),
     linear-gradient(to bottom, transparent 63%, #000 72%);
   margin-left: -1%;
 }
@@ -388,7 +389,7 @@ h3 {
     display: none;
   }
 }
-@media (max-width: 1050px) {
+@media (max-width: 1100px) {
   .mast .toggle {
     display: flex;
     order: 3;
@@ -429,9 +430,8 @@ h3 {
   .topQuote {
     margin-left: auto;
   }
-  .opening {
-    grid-template-columns: 51% 49%;
-  }
+}
+@media (max-width: 1050px) {
   .coast {
     width: 106%;
   }
@@ -585,9 +585,7 @@ h3 {
   .process ol {
     grid-template-columns: 1fr;
   }
-  .mastRow {
-    width: 94%;
-  }
+
   .choices {
     gap: 12px;
   }

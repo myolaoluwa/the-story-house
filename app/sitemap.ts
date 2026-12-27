@@ -1,3 +1,5 @@
+import { projects } from "@/lib/portfolio";
+import { catalogue } from "@/lib/tools";
 import type { MetadataRoute } from "next";
 import { guides } from "@/lib/author-guides";
 import { samples } from "@/lib/work-samples";
@@ -10,6 +12,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const routes = [
     "/",
     "/about",
+    "/tools",
+    "/support",
+    ...catalogue.map(([slug]) => "/tools/" + slug),
     "/services",
     "/services/finder",
     "/portfolio",
@@ -24,6 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ];
   for (const service of serviceFamilies)
     routes.push("/services/" + service.slug);
+  for (const item of projects) routes.push("/portfolio/" + item.id);
   for (const sample of samples) routes.push("/portfolio/" + sample.slug);
   for (const guide of guides) routes.push("/resources/guides/" + guide.slug);
   const db = database();

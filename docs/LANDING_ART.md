@@ -1,6 +1,10 @@
-# Home artwork
+# Current landing page
 
-The homepage and link previews use `public/coastal-pop-up.webp`, a generated concept of a paper pop-up book. This is neither a commissioned photograph nor an example of client work. The portfolio sample retains the original illustration.
+The current hero features an enquiry form. The original motion study below it is documented in [STUDIO_FILM.md](STUDIO_FILM.md). The pop-up remains in share metadata and the earlier illustration remains in the sample portfolio.
+
+## Previous homepage artwork
+
+The previous homepage and link previews used `public/coastal-pop-up.webp`, a generated concept of a paper pop-up book. This is neither a commissioned photograph nor an example of client work. The portfolio sample retains the original illustration.
 
 ## Built-in imagegen prompt for the pop-up
 

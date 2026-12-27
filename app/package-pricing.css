@@ -1,0 +1,231 @@
+﻿#pricing.bookPlans {
+  background: var(--white);
+  color: var(--ink);
+  padding: clamp(60px, 7vw, 106px) 0;
+  scroll-margin-top: 78px;
+  font: 400 16px/1.55 var(--ui);
+}
+.planIntro,
+.planFoot {
+  text-align: center;
+  margin: auto;
+  width: 88%;
+  max-width: 740px;
+}
+.planIntro small,
+.bookPlans .planPrice h3 {
+  display: block;
+  font: 720 12px/1.5 var(--ui);
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin: 0;
+}
+#pricing #plansTitle {
+  color: inherit;
+  margin: 16px auto 18px;
+  font: 750 clamp(32px, 3.25vw, 47px)/1.18 var(--ui);
+  letter-spacing: -0.04em;
+  max-width: 640px;
+  text-wrap: balance;
+}
+.bookPlans .planIntro p {
+  font: 400 17px/1.63 var(--ui);
+  color: #525154;
+  margin: 0 auto;
+  max-width: 665px;
+}
+.planGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: min(90%, 1184px);
+  gap: 18px;
+  margin: 54px auto 28px;
+}
+.planGrid article {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 2.1vw, 32px);
+  background: white;
+  border: 1px solid #deddda;
+  box-shadow: 0 2px 6px #27160504;
+  border-radius: 24px;
+}
+.planGrid .planPrice h3 {
+  color: inherit;
+  font-size: 11.5px;
+  margin-bottom: 16px;
+}
+.planPrice strong {
+  display: block;
+  font: 770 clamp(28px, 3.05vw, 45px)/1.2 var(--ui);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+.planPrice span,
+.planTabs {
+  display: none;
+}
+.bookPlans .planGrid p {
+  font: 400 16px/1.5 var(--ui);
+  margin: 12px 0 22px;
+  min-height: 4.5em;
+  color: #484849;
+}
+.planGrid article ul {
+  padding: 24px 0 36px;
+  border-top: 1px solid #19191922;
+  margin: 0;
+  list-style: none;
+}
+.planGrid li {
+  display: flex;
+  gap: 9px;
+  align-items: start;
+  font: 450 15px/1.45 var(--ui);
+  margin: 0 0 12px;
+}
+.planGrid li svg {
+  color: var(--terracotta);
+  flex: none;
+  margin-top: 2px;
+}
+.planGrid article a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  margin-top: auto;
+  font: 700 16px var(--ui);
+  height: 52px;
+  border-radius: 32px;
+  border: 1px solid #a9a9a9;
+  color: inherit;
+}
+.planFoot {
+  max-width: 1170px;
+  font: 400 14px/1.65 var(--ui);
+  color: #525154;
+}
+.planFoot p {
+  font: inherit;
+  margin: 0 auto 16px;
+}
+.planFoot a {
+  display: inline-block;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  margin-inline: 6px;
+}
+@media (min-width: 941px) {
+  .planGrid article:nth-child(2) {
+    color: white;
+    background: var(--forest);
+    border-color: var(--forest);
+    box-shadow: 0 22px 56px #17171720;
+  }
+  .planGrid article:nth-child(2) :is(p, li svg) {
+    color: #fafafa;
+  }
+  .planGrid article:nth-child(2) li svg {
+    color: var(--highlight);
+  }
+  .planGrid article:nth-child(2) ul {
+    border-color: #ffffff32;
+  }
+  .planGrid article:nth-child(2) a {
+    background: var(--terracotta);
+    color: white;
+    border-color: var(--terracotta);
+  }
+}
+.planGrid article a:hover,
+.planGrid article:nth-child(2) a:hover {
+  background: var(--rust-hover);
+  color: white;
+  border-color: var(--rust-hover);
+}
+.rateLine {
+  display: block;
+  color: var(--terracotta);
+  font: 650 15px/1.45 var(--ui);
+  margin-top: 12px;
+  letter-spacing: 0;
+}
+.comparison-row[id] {
+  scroll-margin-top: 105px;
+}
+@media (max-width: 940px) {
+  .planIntro p,
+  .planGrid article[data-active="false"] {
+    display: none;
+  }
+  .planTabs {
+    display: flex;
+    margin: 28px auto 0;
+    justify-content: center;
+    border-bottom: 1px solid #ddd;
+  }
+  .planTabs button {
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: #575757;
+    font: 700 15px var(--ui);
+    padding: 16px 0;
+    width: min(29%, 184px);
+  }
+  .planTabs button[aria-pressed="true"] {
+    color: #171717;
+    border-color: var(--terracotta);
+  }
+  .planGrid {
+    display: block;
+    width: min(88%, 552px);
+    margin: 24px auto 20px;
+  }
+  .planGrid article {
+    padding: clamp(17px, 5.6vw, 30px);
+    border-radius: 19px;
+  }
+  .planPrice {
+    display: flex;
+    justify-content: space-between;
+    gap: 4px;
+    align-items: start;
+    flex-wrap: wrap;
+  }
+  .planPrice span {
+    display: block;
+    font: 730 23px/1.25 var(--ui);
+    letter-spacing: -0.03em;
+    text-transform: none;
+    margin-bottom: 10px;
+    color: var(--ink);
+  }
+  .planGrid .planPrice h3 {
+    font-size: 10px;
+    letter-spacing: 0.09em;
+    margin: 0;
+    color: #56565a;
+    max-width: 42%;
+  }
+  .planPrice strong {
+    font-size: clamp(20px, 5.85vw, 32px);
+  }
+  .bookPlans .planGrid p {
+    margin: 18px 0 20px;
+    min-height: 0;
+    font-size: 15px;
+  }
+  .planGrid article ul {
+    padding: 20px 0 26px;
+  }
+  .planFoot {
+    max-width: 560px;
+  }
+  .planFoot a:nth-of-type(n + 4) {
+    display: none;
+  }
+}

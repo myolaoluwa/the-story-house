@@ -1,15 +1,22 @@
 "use client";
 import { useRef, useEffect, useState } from "react";
+import { packages, usd } from "@/lib/pricing";
 import { stages } from "@/lib/service-guide";
 import { serviceFamilies } from "@/lib/content";
 import { Mark } from "./marks";
 export default function QuoteForm({
   embedded = false,
+  service = "",
+  bookStage = "",
   intent = "quote",
 }: {
   embedded?: boolean;
+  service?: string;
+  bookStage?: string;
   intent?: "quote" | "consultation" | "general";
 }) {
+  const [started, start] = useState(!embedded);
+  const [reply, setReply] = useState("");
   const Heading = embedded ? "h2" : "h1";
   const retry = useRef("");
   const pending = useRef(false);
@@ -29,18 +36,31 @@ export default function QuoteForm({
   const [queued, setQueued] = useState(false);
   const [referral, setReferral] = useState("");
   const [invalidRef, setInvalidRef] = useState(false);
-  const [initial, setInitial] = useState("");
-  const [stage, setStage] = useState("");
+  const [packageBrief, setPackageBrief] = useState("");
+  const [initial, setInitial] = useState(service);
+  const [stage, setStage] = useState(bookStage);
   useEffect(() => {
     if (embedded) return;
     const query = new URLSearchParams(window.location.search);
+    const selected = packages.find(
+      (p) =>
+        p.id === query.get("package") && p.service === query.get("service"),
+    );
+    if (selected && intent === "quote")
+      setPackageBrief(
+        "I’m interested in the " +
+          selected.name +
+          " package (" +
+          usd(selected.cents) +
+          "). ",
+      );
     setReferral(query.get("ref") ?? "");
     setInvalidRef(query.get("referral") === "unavailable");
     setStage(new URLSearchParams(window.location.search).get("stage") ?? "");
     setInitial(
       new URLSearchParams(window.location.search).get("service") ?? "",
     );
-  }, [embedded]);
+  }, [embedded, intent]);
   useEffect(() => {
     if (state === "success" || state === "error") feedback.current?.focus();
   }, [state]);
@@ -86,42 +106,95 @@ export default function QuoteForm({
   }
   return (
     <section
-      className="enquire wrap"
+      className={embedded ? "enquire intake" : "enquire wrap"}
       id="enquire"
       aria-label={title}
       tabIndex={-1}
     >
-      <div>
-        <div className="kicker">Contact The Story House</div>
-        <Heading>
-          {consultation ? (
-            <>
-              Request a <em>consultation.</em>
-            </>
-          ) : general ? (
-            <>
-              Ask us a <em>question.</em>
-            </>
-          ) : (
-            <>
-              Tell us about <em>your book.</em>
-            </>
+      {embedded ? (
+        <div>
+          <div className="progressLabel">
+            Project enquiry{" "}
+            <span>
+              {state === "success" ? "Received" : started ? "2 / 2" : "1 / 2"}
+            </span>
+          </div>
+          <h2>Tell us about your book</h2>
+          {!started && (
+            <p>Start with your email. No account or manuscript needed.</p>
           )}
-        </Heading>
-        <p>
-          {consultation
-            ? "Tell us what you’d like to discuss and when you’re usually available. The team will review your request before agreeing a time by email."
-            : general
-              ? "Send us a question about our services or working together. A short message is enough."
-              : "Tell us who you’re writing for and where you’d like help. A few sentences are enough to start. Keep your manuscript private for now."}
-        </p>
-        {!embedded && (
-          <a className="lineLink" href="/resources">
-            Prepare for your enquiry <Mark />
-          </a>
-        )}
-      </div>
-      {state === "success" ? (
+          <div className="meter" data-full={started} />
+        </div>
+      ) : (
+        <div>
+          <div className="kicker">Contact The Story House</div>
+          <Heading>
+            {consultation ? (
+              <>
+                Request a <em>consultation.</em>
+              </>
+            ) : general ? (
+              <>
+                Ask us a <em>question.</em>
+              </>
+            ) : (
+              <>
+                Tell us about <em>your book.</em>
+              </>
+            )}
+          </Heading>
+          <p>
+            {consultation
+              ? "Tell us what you’d like to discuss and when you’re usually available. The team will review your request before agreeing a time by email."
+              : general
+                ? "Send us a question about our services or working together. A short message is enough."
+                : "Tell us who you’re writing for and where you’d like help. A few sentences are enough to start. Keep your manuscript private for now."}
+          </p>
+          {!embedded && (
+            <a className="lineLink" href="/resources">
+              Prepare for your enquiry <Mark />
+            </a>
+          )}
+        </div>
+      )}
+      {!started ? (
+        <form
+          method="post"
+          className="brief"
+          onSubmit={(e) => {
+            e.preventDefault();
+            start(true);
+            requestAnimationFrame(() => {
+              document
+                .getElementById("enquire")
+                ?.scrollIntoView({ block: "start", behavior: "instant" });
+              document
+                .getElementById("service")
+                ?.focus({ preventScroll: true });
+            });
+          }}
+        >
+          <div className="field">
+            <label htmlFor="reply">Where can we reach you?</label>
+            <input
+              id="reply"
+              type="email"
+              autoComplete="email"
+              placeholder="you@example.com"
+              value={reply}
+              onChange={(e) => setReply(e.target.value)}
+              required
+              maxLength={240}
+            />
+          </div>
+          <button className="action" type="submit">
+            Continue <Mark />
+          </button>
+          <p className="discretion">
+            Nothing is sent until you submit your brief.
+          </p>
+        </form>
+      ) : state === "success" ? (
         <div className="receipt" role="status" tabIndex={-1} ref={feedback}>
           <h3>
             {consultation
@@ -206,6 +279,7 @@ export default function QuoteForm({
             </label>
             <textarea
               id="brief"
+              defaultValue={packageBrief}
               name="brief"
               required
               minLength={10}
@@ -273,6 +347,7 @@ export default function QuoteForm({
           <div className="field">
             <label htmlFor="email">Email</label>
             <input
+              defaultValue={reply}
               id="email"
               name="email"
               type="email"
