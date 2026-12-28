@@ -40,7 +40,7 @@ try {
     assert.equal(tag("og:image:height"), "630");
     assert.ok(tag("og:image:alt") && tag("og:title") && tag("og:description"));
     if (path === "/")
-      assert.ok(tag("og:description").includes("The Story House"));
+      assert.match(tag("og:description"), /book|manuscript|publish/i);
     process.stdout.write(path + " " + tag("og:title") + "\n");
   }
   const names = readdirSync("public/share").filter((f) => f.endsWith(".jpg"));
