@@ -2,13 +2,13 @@ import { Access, AccessMessage } from "@/app/login/access";
 import Credentials from "@/app/login/credentials";
 import Link from "next/link";
 import { database } from "@/lib/discovery";
-import { cookies } from "next/headers";
+import { saveAuthSession } from "@/lib/auth-cookies";
 import { redirect } from "next/navigation";
 export const metadata = { title: "Sign in", robots: { index: false } };
 export default async function Login({
   searchParams,
 }: {
-  searchParams: Promise<{ failed?: string; area?: string }>;
+  searchParams: Promise<{ failed?: string; area?: string; issue?: string }>;
 }) {
   const query = await searchParams;
   const destinations = {
@@ -31,19 +31,25 @@ export default async function Login({
     const db = database();
     if (!db) redirect(failure);
     const {
-      data: { session },
+      data: { session, user },
+      error,
     } = await db.auth.signInWithPassword({
       email: String(data.get("email")),
       password: String(data.get("password")),
     });
-    if (!session) redirect(failure);
-    (await cookies()).set("editor-session", session.access_token, {
-      httpOnly: true,
-      sameSite: "strict",
-      secure: process.env.NODE_ENV === "production",
-      maxAge: session.expires_in,
-      path: "/",
-    });
+    if (error?.code === "email_not_confirmed")
+      redirect("/login?area=" + area + "&issue=verification");
+    if (!session || !user) redirect(failure);
+    if (!user.email_confirmed_at)
+      redirect("/login?area=" + area + "&issue=verification");
+    if (area === "admin") {
+      const assigned = database(session.access_token);
+      const has = async (role: string) =>
+        (await assigned?.rpc("has_role", { required_role: role }))?.data === true;
+      if (!(await has("administrator")) && !(await has("content_editor")))
+        redirect("/login?area=admin&issue=approval");
+    }
+    await saveAuthSession(session);
     redirect(destinations[area]);
   }
 
@@ -84,6 +90,16 @@ export default async function Login({
           Sign-in is currently unavailable.{" "}
           <Link href="/contact/general">Contact the team</Link> for help with
           your project.
+        </AccessMessage>
+      ) : query.issue === "verification" ? (
+        <AccessMessage error>
+          Verify your email using the invitation or confirmation message before
+          signing in.
+        </AccessMessage>
+      ) : query.issue === "approval" ? (
+        <AccessMessage error>
+          This account does not have editorial access yet. Contact the site
+          administrator to review your role.
         </AccessMessage>
       ) : query.failed ? (
         <AccessMessage error>

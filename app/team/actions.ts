@@ -1,11 +1,11 @@
 "use server";
-import { cookies } from "next/headers";
+import { clearAuthSession } from "@/lib/auth-cookies";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { workspace, type Area } from "@/lib/operations";
 import { serviceFamilies } from "@/lib/content";
 export async function signOut() {
-  (await cookies()).delete("editor-session");
+  await clearAuthSession();
   redirect("/login");
 }
 export async function change(area: Area, form: FormData) {

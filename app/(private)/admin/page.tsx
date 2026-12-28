@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { editorial } from "@/lib/session";
 import { kinds, topics } from "@/lib/discovery";
-import { cookies } from "next/headers";
+import { clearAuthSession } from "@/lib/auth-cookies";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 export const metadata = { robots: { index: false, follow: false } };
@@ -215,7 +215,7 @@ export default async function Admin({
       <form
         action={async () => {
           "use server";
-          (await cookies()).delete("editor-session");
+          await clearAuthSession();
           redirect("/login");
         }}
       >
