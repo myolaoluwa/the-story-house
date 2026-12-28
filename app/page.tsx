@@ -8,12 +8,22 @@ import CopyParagraphs from "@/app/copy-paragraphs";
 import StructuredData from "./structured-data";
 import { origin } from "@/lib/site";
 import { pageMeta } from "@/lib/site";
-export const metadata = pageMeta("/", undefined);
+export async function generateMetadata() {
+  const copy = await getPublicCopy("home");
+  return pageMeta(
+    "/",
+    copy?.title ?? "Book formatting and publishing support",
+    copy?.intro ?? heroIntro,
+  );
+}
 import Link from "next/link";
 import Spotlight from "./spotlight";
 import { Mark, Engraving } from "./marks";
 import EditingExample from "./editing-example";
 import QuoteForm from "./quote-form";
+
+const heroIntro =
+  "Format your manuscript for print and ebook, shape its cover, and get practical help with publishing setup. Tell us what you have and we’ll quote the work you need.";
 
 import { faqs } from "@/lib/content";
 import Highlights from "./highlights";
@@ -106,25 +116,24 @@ export default async function Home() {
           <div className="lead">
             <div className="imprint">
               <Star size={17} fill="currentColor" />
-              Independent publishing services
+              Book formatting & publishing support
             </div>
             <h1>
               {copy?.title ?? (
                 <>
                   <span className="heroStart">
-                    From <span>first draft</span>
+                    From <span>manuscript</span>
                   </span>{" "}
                   to{" "}
                   <span className="heroWords">
-                    <span>bookshop.</span>
-                    <span aria-hidden="true">new readers.</span>
+                    <span>publication.</span>
+                    <span aria-hidden="true">finished book.</span>
                   </span>
                 </>
               )}
             </h1>
             <p>
-              {copy?.intro ??
-                "Work with one team to edit your manuscript, design your book and plan how it reaches readers."}
+              {copy?.intro ?? heroIntro}
             </p>
             <CopyParagraphs body={copy?.body} />
             <div className="choices">

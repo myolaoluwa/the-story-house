@@ -22,7 +22,12 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const service = serviceFamilies.find((item) => item.slug === slug);
   if (!service) notFound();
-  return pageMeta("/services/" + service.slug, service.name, service.summary);
+  const copy = await getPublicCopy("service/" + slug);
+  return pageMeta(
+    "/services/" + service.slug,
+    copy?.title ?? service.name,
+    copy?.intro ?? service.summary,
+  );
 }
 export function generateStaticParams() {
   return serviceFamilies.map(({ slug }) => ({ slug }));

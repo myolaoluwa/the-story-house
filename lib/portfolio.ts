@@ -1,5 +1,7 @@
 ﻿import { pieces, type StudioPiece } from "./studio-art";
 
+import { suppliedProjects, isSuppliedProject } from "./supplied-portfolio";
+
 const jackets = [
   [
     "river-of-salt",
@@ -174,7 +176,7 @@ const spreads = layouts.map(([key, , , , , detail]) => ({
   detail,
 }));
 const [a, b, c, d, e, f, g, h, i, j, k, l] = covers;
-export const projects = [
+const originalProjects = [
   a,
   b,
   spreads[0],
@@ -196,6 +198,10 @@ export const projects = [
   spreads[3],
   art[3],
   ...pieces,
+];
+export const projects: StudioPiece[] = [
+  ...suppliedProjects,
+  ...originalProjects.slice(0, 13),
 ];
 export const groups = [
   "All work",
@@ -219,5 +225,5 @@ export function groupOf(piece: StudioPiece) {
     : "Marketing";
 }
 export function isJacket(piece: StudioPiece) {
-  return covers.some((c) => c.id === piece.id);
+  return isSuppliedProject(piece.id) || covers.some((c) => c.id === piece.id);
 }

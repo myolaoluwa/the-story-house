@@ -1,6 +1,7 @@
 ﻿import Link from "next/link";
 import Image from "next/image";
 import { isJacket } from "@/lib/portfolio";
+import { isSuppliedProject } from "@/lib/supplied-portfolio";
 import type { StudioPiece } from "@/lib/studio-art";
 export default function Gallery({ items }: { items: StudioPiece[] }) {
   return (
@@ -28,6 +29,7 @@ export default function Gallery({ items }: { items: StudioPiece[] }) {
             <strong>{item.title}</strong>
             <span>{item.genre}</span>
             <span>{item.craft}</span>
+            {!isSuppliedProject(item.id) && <span>Studio concept</span>}
           </Link>
         );
       })}

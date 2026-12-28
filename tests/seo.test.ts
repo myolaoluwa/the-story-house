@@ -33,3 +33,32 @@ it("does not index Vercel Preview builds even when an indexing origin is set", a
   expect(await sitemap()).toEqual([]);
   expect(robots().sitemap).toBeUndefined();
 });
+
+it("shares only local, branded cards with canonical HTTPS URLs", async () => {
+  vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://house.example");
+  const { pageMeta } = await import("@/lib/site");
+  const { projects } = await import("@/lib/portfolio");
+  const { readFileSync } = await import("node:fs");
+  const { default: sharp } = await import("sharp");
+  for (const id of ["author-services"]) {
+    const bytes = readFileSync("public/share/" + id + ".jpg");
+    expect(await sharp(bytes).metadata()).toMatchObject({
+      width: 1200,
+      height: 630,
+      format: "jpeg",
+    });
+  }
+  for (const p of projects) {
+    const path = "/portfolio/" + p.id;
+    const { twitter, openGraph } = pageMeta(path, p.title, p.detail);
+    expect(openGraph.url).toBe("https://house.example" + path);
+    expect(openGraph.images?.[0]).toMatchObject({
+      url: "https://house.example/share/author-services.jpg",
+      alt: expect.stringContaining("editing"),
+    });
+    expect(twitter.card).toBe("summary_large_image");
+    expect(twitter.images).toEqual(openGraph.images);
+  }
+  expect(pageMeta("/").openGraph.description).toContain("The Story House");
+  expect(pageMeta("/blog/example").openGraph.type).toBe("article");
+});

@@ -1,3 +1,5 @@
+import LookInside, { LookLink } from "./look-inside";
+import { bookPreview } from "@/lib/book-preview";
 import {
   browse,
   pageNumber,
@@ -188,7 +190,12 @@ export async function Directory({
                 <Link href={"/" + kind + "/" + item.slug}>{item.title}</Link>
               </h3>
               <p>{item.byline}</p>
-              <p>{item.body.slice(0, 180)}</p>
+              <p>
+                {(kind === "books"
+                  ? bookPreview(item.body).blurb
+                  : item.body
+                ).slice(0, 180)}
+              </p>
               {kind === "blog" && topics.includes(item.category) && (
                 <Link href={"/resources/" + item.category}>
                   More on {item.category}
@@ -225,13 +232,19 @@ export function meta(kind: Kind) {
   return async function generateMetadata({ params }: Props) {
     const item = await get(kind, (await params).slug);
     const title = item.title,
-      description = item.body.slice(0, 155);
+      description = (
+        kind === "books" ? bookPreview(item.body).blurb : item.body
+      ).slice(0, 155);
     return pageMeta("/" + kind + "/" + item.slug, title, description);
   };
 }
 export function detail(kind: Kind) {
   return async function Detail({ params }: Props) {
     const item = await get(kind, (await params).slug);
+    const { blurb, pages } =
+      kind === "books"
+        ? bookPreview(item.body)
+        : { blurb: item.body, pages: [] };
     const schema = {
       "@context": "https://schema.org",
       "@type": {
@@ -241,7 +254,7 @@ export function detail(kind: Kind) {
         testimonials: "CreativeWork",
       }[kind],
       name: item.title,
-      description: item.body,
+      description: blurb,
       ...(kind === "authors"
         ? {}
         : {
@@ -271,7 +284,17 @@ export function detail(kind: Kind) {
         <p>
           {[item.genre, item.format, item.category].filter(Boolean).join(" · ")}
         </p>
-        <p style={{ whiteSpace: "pre-wrap" }}>{item.body}</p>
+        {pages.length > 0 && <LookLink />}
+        <p style={{ whiteSpace: "pre-wrap" }}>{blurb}</p>
+        {pages.length > 0 && (
+          <LookInside
+            key={item.slug}
+            title={item.title}
+            genre={item.genre || item.format}
+            heading={item.title}
+            pages={pages}
+          />
+        )}
         {item.link && (
           <a href={item.link} rel="noreferrer">
             {kind === "books"

@@ -1,3 +1,7 @@
+import { pageMeta } from "@/lib/site";
 import { directory } from "../discovery";
-export const metadata = { title: "books", robots: { index: false } };
+export const metadata = {
+  ...pageMeta("/books", "Books"),
+  robots: { index: false },
+};
 export default directory("books");

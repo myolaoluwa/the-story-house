@@ -84,7 +84,7 @@ try {
     .filter({ hasText: "Illustrations" })
     .click();
   await page.waitForURL(/type=Illustrations/);
-  assert.equal(await grid.count(), 5);
+  assert.equal(await grid.count(), 3);
   await page.goto("/portfolio");
   await page.locator("select[name=genre]").selectOption("Memoir");
   await page.waitForURL(/genre=Memoir/);

@@ -317,3 +317,43 @@ Passed npm run lint, npm run typecheck and npm run build. Local Edge tests landi
 Removed the spotlight button and retained auto-scroll, swipe recovery, keyboard focus handling and reduced motion. Added a public-page search dialog and shared support search, local nearest-neighbour intent ranking, linked excerpts, no-match guidance, retry and separate human contact links. See CUSTOMER_SEARCH.md for reference evidence and scope. The reference chat backend was not tested and no customer messages were sent.
 
 Passed build, lint, typecheck, gallery, tools and landing checks. Initial Escape behaviour was corrected. The development test failed on 127.0.0.1 and passed using localhost:3171 after guarding launcher availability. Final node tests/customer-search.mjs 3176 passed on the local production build including keyboard, privacy, missing answers, outage recovery and automated dialog accessibility checks. Inspected desktop and mobile captures. Checked all 102 distinct destinations for the 109 local entries, including pricing and FAQ anchors and the client support redirect. No live CMS integration, external deployment or staffed chat tested.
+
+## 2026-12-28 — Agency sharing previews and CMS access
+
+Replaced the lighthouse and initial per-book preview designs with one branded 1200 × 630 JPEG combining six original covers and the agency service list. Public metadata uses Open Graph and X large image cards with page-specific titles and canonical destinations. Regenerate with node scripts/social-cards.mjs on a workstation with Edge. Use node tests/social-live.mjs https://the-story-house-delta.vercel.app to check crawler HTML and served bytes. No external social posts or search indexing changes.
+
+Lint, typecheck, production build and four SEO tests passed. Vercel CLI production deployment dpl_24xUERFUc7i6npR2KswsSwXvRA14 passed crawler checks on eight routes, image comparison, editorial login and unauthenticated CMS redirects. Platform caches were not refreshed. The first Supabase invitation was generated with delivery and verified administrator activation pending. No privileged credentials are stored here.
+
+## 2026-12-28 — Look inside
+
+All 32 Studio projects and three craft pages have an inline reader with an expanded view. Related editions share original sample writing. Each preview has a title page and three reading pages, presented as two spreads on desktop. These are design samples. No client manuscripts were used.
+
+For CMS books, enter the description in Public text, then put [Look inside] on its own line before the authorized excerpt. Separate pages with [Page] on its own line. The book's existing publication review and withdrawal apply. Empty excerpts hide the reader. No published CMS books were available to test live.
+
+Local production build, lint, typecheck and npm test -- tests/inside.test.ts passed. node tests/inside.mjs 3176 checked all 35 reader links and tested representative layouts at 320, 390, 768 and 1440 pixels, including keyboard controls, focus return, simulated touch and a scoped axe check at 390 pixels. node tests/gallery.mjs 3176 passed the gallery and service selection regression checks. Local preview only.
+
+## 2026-12-28 — Supplied book samples and portfolio review
+
+The owner supplied a Google Drive folder and confirmed rights-holder permission and The Story House portfolio attribution in chat. The source inventory and match register are stored locally under ignored data/*.json. Four manuscript and cover pairs were confirmed by visible title. Ten PDF manuscripts had no supplied cover, so the build script creates original typographic cover studies. Five supplied covers had no matching manuscript, so original Story House sample writing was created for them. The unrelated Portlix document was excluded. Nineteen supplied titles plus thirteen retained original studio studies plus three craft pages keep the portfolio at 35 entries.
+
+The PDF previews use ten consecutive pages selected after front matter where feasible. Each PDF image is a rendered page from the supplied source, preserving its interior layout and language. Cover-only titles receive a title page and nine short pages of original sample writing. Existing studio studies remain placeholders with shorter excerpts. The public reader label is now Read a sample. CMS accepts [Read a sample] and retains support for the earlier [Look inside] marker. Source PDFs and the private match inventory stay in ignored local data/source-files and data/*.json.
+
+Verification passed: npm.cmd run lint, npm.cmd run typecheck, npm.cmd test -- tests/inside.test.ts, npm.cmd run build, node tests/inside.mjs 3176 and node tests/gallery.mjs 3176. Browser checks covered 35 links, ten-page navigation, four viewport widths, keyboard, touch, expanded view and a scoped accessibility audit. Source PDF first pages and all 19 covers were reviewed in contact sheets. A mobile page counter defect was found and fixed. The 16 retained placeholders have shorter original excerpts pending replacement. New cover studies need final art direction review. No deployment or Git push was requested for this phase. Media build dependencies are pinned in scripts/requirements-media.txt.
+
+## 2026-12-28 — Reader page-turn interaction
+
+Inspected the Crowded Margins reference in a browser. Its interior is a whole-spread image with a page-flip transition, clickable page surface, arrow buttons and keyboard navigation. A direct browser wheel check scrolled the reference page without advancing the spread. The Story House reader now advances from left/right page clicks and wheel input over the reader, with a 620 ms page-entry turn, reduced-motion fallback, existing arrow buttons, keyboard controls and touch swipes. Wheel input is prevented from scrolling the document while a page turn is available. At first/last page, normal document scrolling resumes. Supplied PDF interiors and original sample writing remain unchanged.
+
+Verification passed: npm.cmd run lint, npm.cmd run typecheck, npm.cmd test -- tests/inside.test.ts, npm.cmd run build, node tests/inside.mjs 3176 and node tests/gallery.mjs 3176. Browser checks include click turn, wheel turn, document scroll position, navigation boundaries, modal focus return, mobile touch, four viewport sizes and scoped axe analysis. No deployment or push in this phase.
+
+## 2026-12-28 — Reference-matched spread rebuild
+
+The owner rejected the earlier wide spread and page-entry effect. Re-inspected Crowded Margins at 1440 px and 390 px. Its book is approximately 710 × 558 px on desktop, keeps a 1.27253 aspect ratio on mobile, and turns a 3D half-sheet with front and reverse faces over a whole-spread base. Rebuilt the reader to use the same compact proportions and front/reverse page-turn structure while retaining The Story House content. Mobile also shows two pages per spread. The 10-page supplied samples show five spreads. Existing arrow, keyboard, click, swipe, wheel and expanded controls remain. Wheel page turns were retained from the owner's earlier request. Reduced-motion mode finishes the turn without relying on an animation event.
+
+A global .spread CSS rule initially introduced blank bands in the new component. The reader spread class was isolated and final screenshots at both viewport sizes show pages filling the frame. The latest production build, lint, typecheck, unit tests, 35-link browser reader check, accessibility check and gallery regression passed. The normal-motion browser check confirmed the front/reverse faces and completed turn. No deployment or Git push in this phase.
+
+## 2026-12-28 — Homepage hero copy for authors
+
+Revised the homepage hero fallback to focus on the manuscript-to-publication journey, with visible book formatting and publishing support language. The headline alternates between publication and finished book. The supporting copy names print and ebook formatting, cover design, publishing setup and a scoped quote. The primary Request a Quote link and embedded enquiry remain unchanged. Homepage metadata uses the revised title and description when there is no released CMS home copy. A released CMS home record can override the fallback and should be reviewed before production publication.
+
+Verification passed: npm.cmd run lint, npm.cmd run typecheck, npm.cmd run build, node tests/cms-preview.mjs 3176, plus browser inspection at 1440, 768, 390 and 320 pixels. Both animated headline states fit at mobile widths without horizontal scrolling. No deployment or Git push in this phase.

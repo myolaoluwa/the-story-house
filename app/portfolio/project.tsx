@@ -1,6 +1,9 @@
-﻿import Link from "next/link";
+import LookInside, { LookLink } from "@/app/look-inside";
+import { studioReading } from "@/lib/studio-readings";
+import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { projects, isJacket, groupOf } from "@/lib/portfolio";
+import { isSuppliedProject } from "@/lib/supplied-portfolio";
 import type { StudioPiece } from "@/lib/studio-art";
 import Preview from "./preview";
 import Gallery from "../gallery";
@@ -27,6 +30,8 @@ export default function Project({ item }: { item: StudioPiece }) {
         <div>
           <b>{item.craft}</b> · {item.genre}
           <h1>{item.title}</h1>
+          {!isSuppliedProject(item.id) && <p>Studio concept</p>}
+          <LookLink />
           {siblings.length > 0 && (
             <nav aria-label="Designs for this title">
               {[item, ...siblings].map((p) => (
@@ -58,6 +63,13 @@ export default function Project({ item }: { item: StudioPiece }) {
           </Link>
         </div>
       </div>
+      <LookInside
+        key={item.id}
+        studio
+        title={item.title}
+        genre={item.genre}
+        {...studioReading(item.id)}
+      />
       <h2>More from the studio</h2>
       <Gallery items={related} />
     </article>

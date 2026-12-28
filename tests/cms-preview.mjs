@@ -16,7 +16,7 @@ try {
     assert.match(response.headers().location, /\/login/);
   }
   for (const [path, title] of [
-    ["/", "From first draft to bookshop."],
+    ["/", "From manuscript to publication."],
     ["/pricing", "What does it cost to publish your book?"],
     ["/services/editing-proofreading", "Editing & proofreading"],
     ["/portfolio", "Portfolio"],

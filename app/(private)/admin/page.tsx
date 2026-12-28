@@ -157,6 +157,13 @@ function editor(row: Record<string, string> = {}) {
       </label>
       <label className="field">
         Public text
+        {(!row.kind || row.kind === "books") && (
+          <small>
+            For books, place [Read a sample] on its own line after the
+            description. Add only an excerpt cleared for public display.
+            Separate pages with [Page] on its own line.
+          </small>
+        )}
         <textarea name="body" required defaultValue={row.body} />
       </label>
       <button className="button" name="op" value={row.id ? "edit" : "new"}>

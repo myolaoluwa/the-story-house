@@ -12,7 +12,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const tool = toolBySlug((await params).slug);
   if (!tool) notFound();
-  return pageMeta("/tools/" + tool[0], tool[1], tool[3]);
+  const copy = await getPublicCopy("tool/" + tool[0]);
+  return pageMeta(
+    "/tools/" + tool[0],
+    copy?.title ?? tool[1],
+    copy?.intro ?? tool[3],
+  );
 }
 export default async function ToolPage({ params }: Props) {
   const tool = toolBySlug((await params).slug);

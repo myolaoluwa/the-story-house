@@ -1,0 +1,532 @@
+﻿.lookLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--forest);
+  font: 680 15px var(--ui);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  padding: 12px 0;
+}
+.folioProject .lookLink {
+  display: flex;
+  width: fit-content;
+}
+.insideBook {
+  scroll-margin-top: 90px;
+  color: var(--ink);
+  font: 400 16px/1.45 var(--ui);
+  padding: 0 0 46px;
+  margin: 44px auto 56px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  max-width: 1192px;
+}
+.insideHeading,
+.readingBar,
+.insideBook button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.insideHeading {
+  justify-content: space-between;
+  margin-bottom: 32px;
+  gap: 12px;
+}
+.insideHeading > div {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.insideBook .insideHeading h2 {
+  font: 730 clamp(28px, 2.6vw, 36px)/1.2 var(--ui);
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+.insideHeading span,
+.readingBar span,
+.readerFoot {
+  font: 450 14px/1.45 var(--ui);
+  color: var(--muted);
+}
+.insideBook button {
+  border-radius: 50px;
+  border: 1px solid var(--border);
+  color: var(--forest);
+  background: white;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  gap: 9px;
+  cursor: pointer;
+}
+.insideHeading button {
+  padding: 0 18px;
+}
+.insideBook button:hover:not(:disabled) {
+  background: var(--paper);
+  border-color: var(--forest);
+}
+.insideBook button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+.readingView {
+  max-width: 830px;
+  margin-inline: auto;
+  --tone: #793821;
+  container-type: inline-size;
+}
+.readingView[data-design="modern"] {
+  --tone: #a43912;
+}
+.readingView[data-design="picture"] {
+  --tone: #166257;
+}
+.readingView[data-design="noir"] {
+  --tone: #24384b;
+}
+.readingView[data-design="lyric"] {
+  --tone: #813356;
+}
+.pagePair {
+  display: flex;
+  justify-content: center;
+  touch-action: pan-y pinch-zoom;
+  cursor: pointer;
+  perspective: 1800px;
+  align-items: stretch;
+  filter: drop-shadow(0 13px 13px #2724131a);
+}
+.pagePair[data-turn="forward"] .leaf:last-child {
+  transform-origin: left center;
+  animation: leaf-enter-forward 620ms cubic-bezier(.2,.7,.2,1) both;
+}
+.pagePair[data-turn="back"] .leaf:first-child {
+  transform-origin: right center;
+  animation: leaf-enter-back 620ms cubic-bezier(.2,.7,.2,1) both;
+}
+@keyframes leaf-enter-forward {
+  from { transform: rotateY(74deg); box-shadow: -18px 0 26px #1e1b1729; }
+  to { transform: rotateY(0); box-shadow: none; }
+}
+@keyframes leaf-enter-back {
+  from { transform: rotateY(-74deg); box-shadow: 18px 0 26px #1e1b1729; }
+  to { transform: rotateY(0); box-shadow: none; }
+}
+.leaf {
+  padding: 6.3% 6% 9%;
+  position: relative;
+  width: 50%;
+  min-height: 68cqw;
+  overflow-wrap: anywhere;
+  background: linear-gradient(
+    90deg,
+    #fdfbf6,
+    #fffefa 77%,
+    #faf9f4 94%,
+    #e5e1da
+  );
+  border: 1px solid #e5e2dc;
+  color: #23231f;
+}
+.leaf + .leaf {
+  background: linear-gradient(90deg, #e3e0d9, #faf9f4 6%, #fffefa 23%, #fdfbf6);
+  border-left: 0;
+}
+.sourceLeaf {
+  padding: 0;
+  min-height: 0;
+  background: #fff;
+}
+.insideBook .sourceLeaf img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+.frontLeaf {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 3cqw;
+}
+.frontLeaf strong,
+.insideBook .leaf h3 {
+  font: 540 clamp(26px, 4.6cqw, 46px)/1.06 var(--serif);
+  letter-spacing: -0.04em;
+  color: var(--tone);
+  text-wrap: balance;
+  margin: 0;
+}
+.frontLeaf strong:after {
+  content: "";
+  display: block;
+  height: 1px;
+  width: 44px;
+  background: currentColor;
+  margin: 3cqw auto 0;
+}
+.insideBook .frontLeaf img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+.frontLeaf span,
+.chapterLabel,
+.runningHead,
+.folioNumber {
+  display: block;
+  font: 600 clamp(11px, 1.4cqw, 15px)/1.45 var(--ui);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.chapterLabel {
+  margin: 8cqw 0 2cqw;
+  color: var(--tone);
+}
+.insideBook .leaf h3 {
+  font-size: clamp(25px, 3.8cqw, 42px);
+  margin-bottom: 4cqw;
+}
+.runningHead {
+  font-size: clamp(10px, 1.2cqw, 14px);
+  text-align: center;
+  margin-bottom: 6cqw;
+  color: var(--tone);
+}
+.folioNumber {
+  position: absolute;
+  bottom: 5%;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+.leafText {
+  white-space: pre-wrap;
+  font: 430 clamp(17px, 2.42cqw, 24px)/1.52 var(--serif);
+  text-align: left;
+}
+[data-design="classic"] h3 + .leafText:first-letter {
+  float: left;
+  font: 540 3.2em/0.88 var(--serif);
+  margin: 0.08em 0.08em 0 0;
+  color: var(--tone);
+}
+[data-design="modern"] .leaf h3,
+[data-design="noir"] .leaf h3,
+[data-design="modern"] .frontLeaf strong,
+[data-design="noir"] .frontLeaf strong {
+  font-family: var(--ui);
+  font-weight: 780;
+  letter-spacing: -0.05em;
+}
+[data-design="noir"] .leaf h3 {
+  text-transform: uppercase;
+}
+[data-design="lyric"] .leaf h3,
+[data-design="lyric"] .frontLeaf strong {
+  font-style: italic;
+}
+[data-design="picture"] .leafText {
+  font-weight: 550;
+  font-size: clamp(19px, 2.7cqw, 27px);
+}
+.readingBar {
+  margin: 28px 0 0;
+  gap: 18px;
+  text-align: center;
+}
+.readingBar strong,
+.readingBar span {
+  display: block;
+  font-size: 14px;
+}
+.readingBar > div {
+  min-width: 126px;
+  max-width: 55%;
+}
+.insideBook dialog {
+  border: none;
+  padding: 64px 5vw 26px;
+  max-height: 100dvh;
+  height: 100dvh;
+  width: 100vw;
+  max-width: none;
+  margin: 0;
+  background: #f2efe9;
+  color: var(--ink);
+  overflow: auto;
+}
+body:has(.insideBook dialog[open]) {
+  overflow: hidden;
+}
+.insideBook dialog .readingView {
+  max-width: min(1150px, 116vh);
+}
+.closeReading {
+  position: fixed;
+  right: 16px;
+  top: 12px;
+  z-index: 1;
+}
+.readerFoot {
+  display: block;
+  text-align: center;
+  margin: 16px 0 0;
+}
+@media (max-width: 680px) {
+  .pagePair[data-turn="forward"] .leaf,
+  .pagePair[data-turn="back"] .leaf {
+    transform-origin: left center;
+  }
+  .insideHeading > div {
+    display: block;
+  }
+  .insideHeading button span {
+    display: none;
+  }
+  .insideHeading button {
+    padding: 0;
+  }
+  .insideHeading {
+    margin-bottom: 20px;
+  }
+  .insideBook .readingView {
+    max-width: 438px;
+  }
+  .leaf,
+  .leaf + .leaf {
+    width: 100%;
+    min-height: 132cqw;
+    padding: 11% 10% 18%;
+    background: linear-gradient(
+      90deg,
+      #e6e3dc,
+      #fffcf7 6%,
+      #fffefa 96%,
+      #f8f7f1
+    );
+  }
+  .sourceLeaf,
+  .sourceLeaf + .sourceLeaf {
+    min-height: 0;
+    padding: 0;
+    background: #fff;
+  }
+  .frontLeaf strong {
+    font-size: clamp(30px, 9.5cqw, 46px);
+  }
+  .insideBook .leaf h3 {
+    font-size: clamp(27px, 8cqw, 38px);
+    margin-bottom: 8cqw;
+  }
+  .leafText {
+    font-size: clamp(18px, 5.5cqw, 22px);
+  }
+  .readingBar {
+    margin-top: 20px;
+    gap: 10px;
+  }
+  .insideBook dialog .leafText {
+    font-size: 21px;
+  }
+  .insideBook dialog .readingView {
+    max-width: 500px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pagePair[data-turn] .leaf {
+    animation: none;
+  }
+}
+
+/* A single, proportioned spread with a turning sheet and two readable faces. */
+.insideBook .readingView,
+.insideBook dialog .readingView {
+  width: 100%;
+  max-width: 710px;
+}
+.bookStage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.27253;
+  perspective: 2400px;
+  cursor: pointer;
+  touch-action: pan-y pinch-zoom;
+  box-shadow: 0 1px 2px #00000014, 0 20px 40px -26px #0006;
+  background: #fffefa;
+}
+.bookStage .readerSpread,
+.bookStage .baseSpread {
+  position: absolute;
+  inset: 0;
+  display: flex;
+}
+.bookStage .baseSpread .readerSpread {
+  position: absolute;
+}
+.bookStage .leaf {
+  width: 50%;
+  height: 100%;
+  min-height: 0;
+  padding: 6.5% 6% 8%;
+  overflow: hidden;
+  overflow-wrap: normal;
+}
+.bookStage .sourceLeaf,
+.bookStage .sourceLeaf + .sourceLeaf,
+.bookStage .blankLeaf {
+  padding: 0;
+  background: #fff;
+}
+.bookStage .sourceLeaf img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.bookStage .frontLeaf img {
+  max-height: 40%;
+  object-fit: contain;
+}
+.bookStage .frontLeaf strong {
+  font-size: clamp(13px, 3.7cqw, 30px);
+}
+.bookStage .frontLeaf span,
+.bookStage .chapterLabel,
+.bookStage .runningHead,
+.bookStage .folioNumber {
+  font-size: clamp(7px, 1.1cqw, 12px);
+}
+.bookStage .leaf h3 {
+  font-size: clamp(13px, 3cqw, 24px);
+}
+.bookStage .leafText,
+.insideBook dialog .bookStage .leafText {
+  font-size: clamp(8px, 2.1cqw, 16px);
+  line-height: 1.5;
+}
+.bookStage .chapterLabel {
+  margin-top: 4cqw;
+}
+.bookStage .revealHalf,
+.bookStage .turnSheet {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+}
+.bookStage .revealHalf {
+  z-index: 1;
+  overflow: hidden;
+}
+.bookStage .revealHalf.forward,
+.bookStage .turnSheet.forward {
+  left: 50%;
+}
+.bookStage .revealHalf.back,
+.bookStage .turnSheet.back {
+  left: 0;
+}
+.bookStage .revealHalf .leaf,
+.bookStage .turnFace .leaf {
+  width: 100%;
+  height: 100%;
+}
+.bookStage .revealHalf .leaf:not(.sourceLeaf),
+.bookStage .turnFace .leaf:not(.sourceLeaf) {
+  padding: 13% 12% 16%;
+}
+.bookStage .turnSheet {
+  z-index: 2;
+  transform-style: preserve-3d;
+}
+.bookStage .turnSheet.forward {
+  transform-origin: left center;
+  animation: book-turn-forward 700ms ease-in-out both;
+}
+.bookStage .turnSheet.back {
+  transform-origin: right center;
+  animation: book-turn-back 700ms ease-in-out both;
+}
+.bookStage .turnFace {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  backface-visibility: hidden;
+}
+.bookStage .turnFace.reverse {
+  transform: rotateY(180deg);
+}
+.bookGutter {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(50% - 10px);
+  width: 20px;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, #211d1520 48%, #fff7 52%, transparent);
+}
+.spreadCaption {
+  margin: 18px 0 0;
+  text-align: center;
+  font: 650 14px/1.4 var(--ui);
+}
+.insideBook .readingBar {
+  margin: 16px 0 0;
+}
+.insideBook .readingBar output {
+  font: 450 14px/1.4 var(--ui);
+  min-width: 90px;
+}
+@keyframes book-turn-forward {
+  from { transform: rotateY(0); }
+  to { transform: rotateY(-180deg); }
+}
+@keyframes book-turn-back {
+  from { transform: rotateY(0); }
+  to { transform: rotateY(180deg); }
+}
+@media (max-width: 680px) {
+  .insideBook .readingView,
+  .insideBook dialog .readingView {
+    max-width: 710px;
+  }
+  .bookStage .leaf,
+  .bookStage .leaf + .leaf {
+    width: 50%;
+    height: 100%;
+    min-height: 0;
+    padding: 6.5% 6% 8%;
+  }
+  .bookStage .sourceLeaf,
+  .bookStage .sourceLeaf + .sourceLeaf,
+  .bookStage .blankLeaf {
+    padding: 0;
+  }
+  .bookStage .revealHalf .leaf,
+  .bookStage .turnFace .leaf {
+    width: 100%;
+  }
+  .bookStage .frontLeaf strong {
+    font-size: clamp(12px, 3.7cqw, 30px);
+  }
+  .bookStage .leaf h3 {
+    font-size: clamp(12px, 3cqw, 24px);
+    margin-bottom: 3cqw;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bookStage .turnSheet.forward,
+  .bookStage .turnSheet.back {
+    animation: none;
+  }
+}
