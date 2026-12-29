@@ -6,6 +6,7 @@ import { samples } from "@/lib/work-samples";
 import { pageMeta } from "@/lib/site";
 import { Mark } from "@/app/marks";
 import SampleArt from "./sample-art";
+import CmsGallery from "./cms-gallery";
 
 const baseMeta = pageMeta(
   "/portfolio",
@@ -43,6 +44,7 @@ export default async function Portfolio({
         <CopyParagraphs body={copy?.body} />
       </div>
       <Catalog filters={await searchParams} />
+      <CmsGallery />
       <p>
         Looking for published titles?{" "}
         <Link href="/books">Browse the book catalogue</Link>

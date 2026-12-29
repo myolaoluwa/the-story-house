@@ -386,3 +386,11 @@ The final password update now validates the reset session with `auth.getUser` an
 ## 2026-12-29 - Editorial dashboard usability
 
 Reshaped `/admin` for editors who do not work with database terminology. The page now opens with a three-step Review, Prepare, Release guide, plain-language navigation, readable status names, clearer submission actions, a focused public content area, explicit empty states and a calmer mobile layout. Field labels use publishing language while preserving the existing server actions, role checks, RLS and workflow transitions. Lint and production build passed after the UI change. Authenticated dashboard interaction still requires the verified administrator account.
+
+## 2026-12-29 - Administrator portfolio media library
+
+Added an administrator-only portfolio library at `/admin/portfolio`. An approved administrator can upload JPG, PNG or WebP cover art, book-interior artwork, illustrations and campaign assets up to 15 MB, supply a title, service, genre, accessible image description and rights confirmation, then save the item privately. The dashboard lists private drafts and live items, provides a manual rights/file review step before publishing, and supports withdrawing published work without exposing client delivery files.
+
+Added migration `0021_portfolio_media.sql` with separate private quarantine and public portfolio buckets, portfolio item/asset records, public-read RLS limited to published and rights-approved content, and public storage read policy. The portfolio page now renders approved CMS-managed work alongside the existing studio archive. Existing `story-private` client storage remains separate.
+
+Verification: Supabase CLI applied `0021_portfolio_media.sql` to production project `onyxpublishing` (`xhozanakvdalpvwuudyx`). `npm run lint`, `npm run typecheck`, `npm test` (14 files, 26 tests) and `npm run build` passed; the build includes `/admin/portfolio`. No real portfolio asset was uploaded or published during verification. Automated malware scanning is not connected: publishing is an explicit administrator manual-review step and this remains an external production limitation. Rights confirmation is recorded as an approval flag, so the administrator must only publish work for which The Story House has permission.

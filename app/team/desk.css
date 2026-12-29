@@ -34,6 +34,40 @@
   color: var(--ink) !important;
   border-color: var(--border) !important;
 }
+.deskFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 22px 0;
+}
+.deskWide { grid-column: 1 / -1; }
+.deskCheck {
+  display: flex !important;
+  grid-template-columns: none !important;
+  gap: 10px !important;
+  align-items: flex-start;
+  margin: 14px 0 20px;
+  font-size: 14px !important;
+}
+.deskCheck input { width: 18px; min-width: 18px !important; margin-top: 2px; accent-color: var(--forest); }
+.deskNotice {
+  margin: 18px 0;
+  padding: 15px 18px;
+  border-left: 3px solid #d5a16c;
+  background: #f8f3e9;
+  color: #53645d;
+}
+.deskNotice p { margin: 5px 0 0; }
+.portfolioUpload { padding: 28px; border: 1px solid var(--border); background: var(--white); }
+.portfolioAdminItem { display: grid; grid-template-columns: 145px minmax(0, 1fr); gap: 22px; align-items: start !important; }
+.portfolioAdminPreview { aspect-ratio: 4 / 5; display: grid; place-items: center; overflow: hidden; background: #eef2ed; color: #53645d; }
+.portfolioAdminPreview img { width: 100%; height: 100%; object-fit: cover; }
+.portfolioAdminCopy { min-width: 0; }
+.portfolioAdminTitle { display: flex; gap: 18px; align-items: start; justify-content: space-between; }
+.portfolioAdminTitle h3 { margin: 0; }
+.portfolioAdminTitle em { flex: none; padding: 5px 9px; border-radius: 999px; background: #eef2ed; color: var(--forest); font: 700 .73rem/1.2 var(--ui); font-style: normal; }
+.portfolioRelease { margin-top: 17px; padding-top: 15px; border-top: 1px solid var(--border); }
+.portfolioSafety { margin-top: 30px; }
 .deskNav {
   display: flex;
   flex-wrap: wrap;
@@ -320,4 +354,10 @@
   .desk .action {
     white-space: normal;
   }
+  .deskFields { grid-template-columns: 1fr; }
+  .deskWide { grid-column: auto; }
+  .portfolioUpload { padding: 20px; }
+  .portfolioAdminItem { grid-template-columns: 1fr; }
+  .portfolioAdminPreview { max-width: 180px; }
+  .portfolioAdminTitle { flex-direction: column; gap: 10px; }
 }

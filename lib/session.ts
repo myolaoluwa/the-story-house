@@ -13,5 +13,5 @@ export async function editorial() {
     !(await db.rpc("has_role", { required_role: "content_editor" })).data
   )
     return null;
-  return { db, admin };
+  return { db, admin, user };
 }

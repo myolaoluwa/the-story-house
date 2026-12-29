@@ -264,6 +264,7 @@ export default async function Admin({
         <Link className="deskNavPrimary" href="/admin/copy">
           Manage website copy
         </Link>
+        {admin && <Link href="/admin/portfolio">Manage portfolio media</Link>}
         {admin && <Link href="/staff/dashboard">Lead desk and team approvals</Link>}
         <Link href="/">View the public website</Link>
       </nav>
