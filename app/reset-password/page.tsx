@@ -21,7 +21,14 @@ export default async function ResetPassword({
     if (!db || !token) redirect("/reset-password?error=session");
     if (password.length < 12) redirect("/reset-password?error=length");
     if (password !== confirmation) redirect("/reset-password?error=match");
-    const result = await db.auth.updateUser({ password });
+    const {
+      data: { user },
+    } = await db.auth.getUser(token);
+    const trusted = database(undefined, true);
+    if (!user || !trusted) redirect("/reset-password?error=session");
+    const result = await trusted.auth.admin.updateUserById(user.id, {
+      password,
+    });
     if (result.error) redirect("/reset-password?error=update");
     await clearAuthSession();
     redirect("/login?area=admin&reset=1");

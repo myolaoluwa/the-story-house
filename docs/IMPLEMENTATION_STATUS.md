@@ -380,3 +380,5 @@ Verification passed with `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd t
 ## 2026-12-29 - Password reset diagnostics
 
 The reset page now distinguishes a short password, mismatched fields, missing or expired reset session, and Supabase password rejection. The production build, lint and typecheck passed. This improves recovery feedback without exposing Auth or password details.
+
+The final password update now validates the reset session with `auth.getUser` and performs the password change through the server-only Supabase Admin client for that verified user ID. This addresses the hosted failure where the reset page was reached but the browser-scoped `updateUser` call was rejected. Lint, typecheck, build and all 26 tests passed. A fresh recovery email is required because Supabase consumes each reset link once.
