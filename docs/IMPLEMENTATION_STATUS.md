@@ -376,3 +376,7 @@ Committed as 44560af and pushed to GitHub main. Vercel CLI production deployment
 Removed public client authentication entry points from the header, footer, support search, customer search index, login area selector, registration and verification pages. Legacy `/client-login` and `/client-dashboard` URLs now redirect to the general contact page. Public support copy asks visitors to contact the team with a project reference. Staff, scout and editorial authentication remains unchanged. Existing private client data models and staff-side project tooling remain in the codebase for operational continuity, but no public client sign-in CTA or recovery path is exposed.
 
 Verification passed with `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd test` (14 files, 26 tests), `npm.cmd run build`, `node tests/access.mjs 3176`, `node tests/portal-preview.mjs 3176`, and `node tests/customer-search.mjs 3176`. The browser checks confirmed the removed client entry points redirect to contact, staff and scout guards still redirect to their team sign-in areas, public search contains no client portal result, and the account layout remains accessible.
+
+## 2026-12-29 - Password reset diagnostics
+
+The reset page now distinguishes a short password, mismatched fields, missing or expired reset session, and Supabase password rejection. The production build, lint and typecheck passed. This improves recovery feedback without exposing Auth or password details.

@@ -18,10 +18,11 @@ export default async function ResetPassword({
     const confirmation = String(form.get("confirmation") ?? "");
     const token = (await cookies()).get("editor-session")?.value;
     const db = token ? database(token) : null;
-    if (!db || password.length < 12 || password !== confirmation)
-      redirect("/reset-password?error=1");
+    if (!db || !token) redirect("/reset-password?error=session");
+    if (password.length < 12) redirect("/reset-password?error=length");
+    if (password !== confirmation) redirect("/reset-password?error=match");
     const result = await db.auth.updateUser({ password });
-    if (result.error) redirect("/reset-password?error=1");
+    if (result.error) redirect("/reset-password?error=update");
     await clearAuthSession();
     redirect("/login?area=admin&reset=1");
   }
@@ -31,10 +32,24 @@ export default async function ResetPassword({
       heading="Set a new password"
       description="Choose a private password for your Story House account."
     >
-      {query.error ? (
+      {query.error === "length" ? (
         <AccessMessage error>
-          The passwords must match and contain at least 12 characters. The reset
-          link may also have expired. Request a new reset email if needed.
+          Use at least 12 characters in the new password.
+        </AccessMessage>
+      ) : query.error === "match" ? (
+        <AccessMessage error>
+          The two password fields do not match. Type the same password in both
+          fields.
+        </AccessMessage>
+      ) : query.error === "session" ? (
+        <AccessMessage error>
+          This reset link has expired or was opened in a different browser.
+          Request a new reset email and open the newest link in the same browser.
+        </AccessMessage>
+      ) : query.error === "update" ? (
+        <AccessMessage error>
+          Supabase rejected that password. Use a new password with at least 12
+          characters and try again.
         </AccessMessage>
       ) : null}
       {query.invite ? (
