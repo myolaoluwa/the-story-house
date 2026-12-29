@@ -30,9 +30,8 @@ export default async function Page() {
       <div className="prose">
         <h2>Already working with us?</h2>
         <p>
-          For questions about an invoice, a revision or a file,{" "}
-          <Link href="/client/support">open your private support area</Link> so
-          the conversation stays with your project.
+          For questions about an invoice, a revision or a file, send a general
+          enquiry and include your project reference so the team can help.
         </p>
       </div>
     </div>

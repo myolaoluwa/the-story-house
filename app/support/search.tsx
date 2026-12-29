@@ -33,9 +33,8 @@ export default function Search({ entries }: { entries: Entry[] }) {
         )}
       </div>
       <aside>
-        <h2>Current projects</h2>
-        <Link href="/client/support">Open private support</Link>
-        <Link href="/client/dashboard">Find my project</Link>
+        <h2>Need help with a project?</h2>
+        <Link href="/contact/general">Contact the team</Link>
         <h2>Before you start</h2>
         <Link href="/contact/general">Ask the team</Link>
         <Link href="/contact/consultation">Request a call</Link>

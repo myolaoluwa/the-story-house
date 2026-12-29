@@ -4,25 +4,24 @@ import Link from "next/link";
 import { database } from "@/lib/discovery";
 import { saveAuthSession } from "@/lib/auth-cookies";
 import { redirect } from "next/navigation";
+
 export const metadata = { title: "Sign in", robots: { index: false } };
+
 export default async function Login({
   searchParams,
 }: {
   searchParams: Promise<{ failed?: string; area?: string; issue?: string }>;
 }) {
   const query = await searchParams;
+  if (query.area === "client") redirect("/contact/general");
   const destinations = {
-    client: "/client/dashboard",
     admin: "/admin",
     staff: "/staff/dashboard",
     scout: "/scout/dashboard",
     apply: "/team/apply",
   };
   const area =
-    query.area === "client" ||
-    query.area === "scout" ||
-    query.area === "staff" ||
-    query.area === "apply"
+    query.area === "scout" || query.area === "staff" || query.area === "apply"
       ? query.area
       : "admin";
   const failure = "/login?failed=1&area=" + area;
@@ -52,15 +51,8 @@ export default async function Login({
     await saveAuthSession(session);
     redirect(destinations[area]);
   }
-
-  const client = area === "client";
   const enabled = Boolean(database());
   const areas = {
-    client: [
-      "Clients",
-      "Client sign-in",
-      "Review your quotes, follow your book’s progress and access your project files.",
-    ],
     staff: [
       "Staff",
       "Staff sign-in",
@@ -88,34 +80,24 @@ export default async function Login({
       {!enabled ? (
         <AccessMessage>
           Sign-in is currently unavailable.{" "}
-          <Link href="/contact/general">Contact the team</Link> for help with
-          your project.
+          <Link href="/contact/general">Contact the team</Link> for help.
         </AccessMessage>
       ) : query.issue === "verification" ? (
         <AccessMessage error>
-          Verify your email using the invitation or confirmation message before
-          signing in.
+          Verify your email using the invitation or confirmation message before signing in.
         </AccessMessage>
       ) : query.issue === "approval" ? (
         <AccessMessage error>
-          This account does not have editorial access yet. Contact the site
-          administrator to review your role.
+          This account does not have editorial access yet. Contact the site administrator to review your role.
         </AccessMessage>
       ) : query.failed ? (
         <AccessMessage error>
-          We couldn’t sign you in. Check your email, password and account type,
-          then try again.
+          We couldn’t sign you in. Check your email, password and account type, then try again.
         </AccessMessage>
       ) : null}
       <form action={signIn}>
-        <Credentials mode={client ? "client" : "team"} disabled={!enabled} />
+        <Credentials mode="team" disabled={!enabled} />
       </form>
-      {client && (
-        <p className="accessSwitch">
-          New to The Story House?{" "}
-          <Link href="/client/register">Create a client account</Link>
-        </p>
-      )}
       <details className="accessAreas">
         <summary>Other account types</summary>
         <nav aria-label="Account areas">

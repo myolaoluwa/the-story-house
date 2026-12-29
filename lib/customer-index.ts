@@ -143,20 +143,6 @@ export async function customerIndex(): Promise<Entry[]> {
         "speak with the team",
       ],
     },
-    {
-      kind: "Client area",
-      title: "Private project support",
-      text: "Sign in for help with an existing project.",
-      href: "/client/support",
-      tags: [
-        "where is my project",
-        "my project status",
-        "client login",
-        "invoice",
-        "client dashboard",
-        "existing order",
-      ],
-    },
   );
   return entries;
 }

@@ -41,7 +41,6 @@ const groups: Record<string, string[][]> = {
     ["How it works", "/how-it-works"],
     ["FAQs", "/faq"],
     ["Support centre", "/support"],
-    ["Client sign-in", "/login?area=client"],
   ],
 };
 export default function Masthead() {

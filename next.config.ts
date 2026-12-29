@@ -40,12 +40,12 @@ const nextConfig: NextConfig = {
       { source: "/home", destination: "/", permanent: true },
       {
         source: "/client-login",
-        destination: "/login?area=client",
+        destination: "/contact/general",
         permanent: true,
       },
       {
         source: "/client-dashboard",
-        destination: "/client/dashboard",
+        destination: "/contact/general",
         permanent: true,
       },
       {

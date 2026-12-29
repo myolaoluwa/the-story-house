@@ -72,11 +72,6 @@ export default async function Account({
           <button>Save preferences</button>
         </form>
       )}
-      <p>
-        <Link className="lineLink" href="/client/register?mode=recovery">
-          Reset your password
-        </Link>
-      </p>
     </div>
   );
 }

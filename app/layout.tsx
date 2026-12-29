@@ -74,8 +74,6 @@ export default function RootLayout({
                 <Link href="/contact">Contact</Link>
                 <Link href="/contact/consultation">Consultation</Link>
                 <Link href="/support">Support centre</Link>
-                <Link href="/client/support">Project support</Link>
-                <Link href="/login?area=client">Client sign-in</Link>
                 <Link href="/login?area=staff">Team sign-in</Link>
               </div>
             </div>

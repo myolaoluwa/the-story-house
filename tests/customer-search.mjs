@@ -23,7 +23,7 @@ try {
   assert.equal(entries.filter((e) => e.kind === "Studio").length, 32);
   assert.ok(
     entries.every((e) =>
-      /^\/(services|portfolio|resources|pricing|tools|faq|client\/support|request-a-quote|contact)(\/|#|$)/.test(
+      /^\/(services|portfolio|resources|pricing|tools|faq|request-a-quote|contact)(\/|#|$)/.test(
         e.href,
       ),
     ),
@@ -74,7 +74,6 @@ try {
     ["How much to publish my book?", "/pricing"],
     ["How do I publish on Amazon?", "/services/amazon-kdp"],
     ["I need a ghostwriter", "/services/book-writing"],
-    ["Where is my project?", "/client/support"],
     ["Calculate royalties", "/tools/royalty-calculator"],
     ["River of Salt", "/portfolio/river-of-salt"],
     ["Do you guarantee sales?", "/faq#answer-7"],
@@ -110,7 +109,7 @@ try {
   await p.goto("/support");
   await p.getByRole("searchbox").fill("guarantee");
   assert.equal(await p.locator("main .askResults a").count(), 1);
-  await p.goto("/login?area=client");
+  await p.goto("/login?area=admin");
   assert.equal(await launch.count(), 0);
   assert.deepEqual(errors, []);
   process.stdout.write(

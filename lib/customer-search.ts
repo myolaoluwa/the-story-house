@@ -112,12 +112,6 @@ const examples: Record<string, string[]> = {
     "tools",
   ],
   Contact: ["talk to a human", "book a call", "speak to someone"],
-  "Client area": [
-    "where is my project",
-    "login",
-    "my invoice",
-    "client support",
-  ],
   Enquiries: ["request a quote", "start a project"],
   Service: [
     "edit my manuscript",

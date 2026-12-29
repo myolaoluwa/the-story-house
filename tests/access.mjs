@@ -16,9 +16,6 @@ try {
   });
   page.setDefaultTimeout(10000);
   for (const path of [
-    "/login?area=client",
-    "/client/register",
-    "/client/register?mode=recovery",
     "/login?area=staff",
     "/login?area=scout",
     "/login?area=apply",
@@ -48,7 +45,7 @@ try {
       );
     }
   }
-  await page.goto("/login?area=client&failed=1");
+  await page.goto("/login?area=admin&failed=1");
   if (await page.locator("#accessEmail").isDisabled()) {
     assert.ok(
       await page.getByText(/Sign-in is currently unavailable/).isVisible(),
@@ -73,15 +70,8 @@ try {
       .getByRole("navigation", { name: "Account areas" })
       .getByRole("link")
       .count(),
-    4,
+    3,
   );
-  await page.getByText("Forgot password?").click();
-  await page.getByRole("heading", { name: "Reset password" }).waitFor();
-  await page.getByText("Back to client sign-in").click();
-  await page.getByText("Create a client account").click();
-  await page
-    .getByRole("heading", { name: "Create a client account" })
-    .waitFor();
   await page.getByText("Back to website").click();
   await page.locator(".mast").waitFor();
   assert.deepEqual(failed, []);
