@@ -382,3 +382,7 @@ Verification passed with `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd t
 The reset page now distinguishes a short password, mismatched fields, missing or expired reset session, and Supabase password rejection. The production build, lint and typecheck passed. This improves recovery feedback without exposing Auth or password details.
 
 The final password update now validates the reset session with `auth.getUser` and performs the password change through the server-only Supabase Admin client for that verified user ID. This addresses the hosted failure where the reset page was reached but the browser-scoped `updateUser` call was rejected. Lint, typecheck, build and all 26 tests passed. A fresh recovery email is required because Supabase consumes each reset link once.
+
+## 2026-12-29 - Editorial dashboard usability
+
+Reshaped `/admin` for editors who do not work with database terminology. The page now opens with a three-step Review, Prepare, Release guide, plain-language navigation, readable status names, clearer submission actions, a focused public content area, explicit empty states and a calmer mobile layout. Field labels use publishing language while preserving the existing server actions, role checks, RLS and workflow transitions. Lint and production build passed after the UI change. Authenticated dashboard interaction still requires the verified administrator account.
