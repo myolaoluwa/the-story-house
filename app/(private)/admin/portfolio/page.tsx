@@ -55,9 +55,17 @@ async function updatePortfolio(form: FormData) {
   if (!z.uuid().safeParse(id).success || !parsed.success) redirect("/admin/portfolio?failed=edit");
   const db = database(undefined, true);
   if (!db) redirect("/admin/portfolio?failed=setup");
-  const item = await db.from("portfolio_items").update({ title: parsed.data.title, description: parsed.data.description, genre: parsed.data.genre, service: parsed.data.service, updated_at: new Date().toISOString() }).eq("id", id).neq("status", "archived").select("id");
-  const asset = await db.from("portfolio_assets").update({ alt_text: parsed.data.altText }).eq("portfolio_id", id).neq("status", "archived").select("id");
-  if (item.error || !item.data?.length || asset.error || !asset.data?.length) redirect("/admin/portfolio?failed=edit");
+  const { data: previous } = await db.from("portfolio_items").select("title,description,genre,service").eq("id", id).neq("status", "archived").single();
+  const { data: previousAsset } = await db.from("portfolio_assets").select("id,alt_text").eq("portfolio_id", id).neq("status", "archived").single();
+  if (!previous || !previousAsset) redirect("/admin/portfolio?failed=edit");
+  const asset = await db.from("portfolio_assets").update({ alt_text: parsed.data.altText }).eq("id", previousAsset.id).select("id");
+  if (asset.error || !asset.data?.length) redirect("/admin/portfolio?failed=edit");
+  const item = await db.from("portfolio_items").update({ title: parsed.data.title, description: parsed.data.description, genre: parsed.data.genre, service: parsed.data.service, updated_at: new Date().toISOString() }).eq("id", id).select("id");
+  if (item.error || !item.data?.length) {
+    await db.from("portfolio_assets").update({ alt_text: previousAsset.alt_text }).eq("id", previousAsset.id);
+    await db.from("portfolio_items").update({ ...previous, updated_at: new Date().toISOString() }).eq("id", id);
+    redirect("/admin/portfolio?failed=edit");
+  }
   redirect("/admin/portfolio?saved=1");
 }
 
@@ -95,10 +103,14 @@ async function withdrawPortfolio(form: FormData) {
   if (!db) redirect("/admin/portfolio?failed=setup");
   const { data: assets } = await db.from("portfolio_assets").select("public_key").eq("portfolio_id", id);
   const keys = (assets ?? []).map((asset) => asset.public_key).filter((key): key is string => Boolean(key));
-  if (keys.length) { const removed = await db.storage.from("story-portfolio").remove(keys); if (removed.error) redirect("/admin/portfolio?failed=withdraw"); }
   const assetsUpdate = await db.from("portfolio_assets").update({ status: "archived", public_key: null }).eq("portfolio_id", id).select("id");
   const itemUpdate = await db.from("portfolio_items").update({ status: "archived", updated_at: new Date().toISOString() }).eq("id", id).select("id");
-  if (assetsUpdate.error || itemUpdate.error || !itemUpdate.data?.length) redirect("/admin/portfolio?failed=withdraw");
+  if (itemUpdate.error || !itemUpdate.data?.length) {
+    await db.from("portfolio_assets").update({ status: "published", public_key: keys[0] ?? null }).eq("portfolio_id", id);
+    redirect("/admin/portfolio?failed=withdraw");
+  }
+  if (assetsUpdate.error) redirect("/admin/portfolio?failed=withdraw");
+  if (keys.length) { const removed = await db.storage.from("story-portfolio").remove(keys); if (removed.error) redirect("/admin/portfolio?failed=withdraw"); }
   redirect("/admin/portfolio?withdrawn=1");
 }
 
