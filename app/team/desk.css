@@ -67,6 +67,10 @@
 .portfolioAdminTitle h3 { margin: 0; }
 .portfolioAdminTitle em { flex: none; padding: 5px 9px; border-radius: 999px; background: #eef2ed; color: var(--forest); font: 700 .73rem/1.2 var(--ui); font-style: normal; }
 .portfolioRelease { margin-top: 17px; padding-top: 15px; border-top: 1px solid var(--border); }
+.portfolioEdit { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+.portfolioEdit summary { font: 600 1rem var(--ui); color: var(--forest); cursor: pointer; }
+.portfolioEdit .form { margin-top: 15px; }
+.portfolioEdit .field { margin: 10px 0; }
 .portfolioSafety { margin-top: 30px; }
 .deskNav {
   display: flex;
