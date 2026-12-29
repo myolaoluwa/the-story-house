@@ -5,9 +5,9 @@ import { useState, useRef, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { nav, serviceFamilies } from "@/lib/content";
 
-export function Wordmark() {
+export function Wordmark({ href = "/" }: { href?: string }) {
   return (
-    <Link className="wordmark" href="/">
+    <Link className="wordmark" href={href}>
       <svg
         width="46"
         height="44"
@@ -48,6 +48,7 @@ export default function Masthead() {
   const [mobile, toggle] = useState(false);
   const head = useRef<HTMLElement>(null);
   const path = usePathname();
+  const editorial = path.startsWith("/admin");
   function close() {
     set("");
     toggle(false);
@@ -83,7 +84,7 @@ export default function Masthead() {
       }}
     >
       <div className="wrap mastRow">
-        <Wordmark />
+        <Wordmark href={editorial ? "/admin" : "/"} />
         <button
           type="button"
           className="toggle"
@@ -101,6 +102,14 @@ export default function Masthead() {
             <Mark name="menu" size={24} />
           )}
         </button>
+        {editorial ? (
+          <nav aria-label="Editorial navigation" id="main-nav" data-open={mobile}>
+            <Link aria-current={path === "/admin" ? "page" : undefined} href="/admin">Editorial desk</Link>
+            <Link aria-current={path.startsWith("/admin/copy") ? "page" : undefined} href="/admin/copy">Website copy</Link>
+            <Link aria-current={path.startsWith("/admin/portfolio") ? "page" : undefined} href="/admin/portfolio">Portfolio library</Link>
+            <Link href="/">View public website</Link>
+          </nav>
+        ) : (
         <nav aria-label="Primary" id="main-nav" data-open={mobile}>
           {nav.slice(1).map(([name, url]) =>
             groups[name] ? (
@@ -166,12 +175,13 @@ export default function Masthead() {
             ),
           )}
         </nav>
-        <Link
+        )}
+        {!editorial && <Link
           className="action topQuote"
           href={path === "/" ? "#enquire" : "/request-a-quote"}
         >
           Request a Quote <Mark />
-        </Link>
+        </Link>}
       </div>
     </header>
   );
