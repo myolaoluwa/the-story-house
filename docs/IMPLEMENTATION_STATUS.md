@@ -398,3 +398,7 @@ Verification: Supabase CLI applied `0021_portfolio_media.sql` to production proj
 Follow-up audit closed two CMS gaps: existing non-archived portfolio entries can now have their title, description, genre, service and accessibility text corrected; publish and withdraw actions now validate affected rows and roll back public storage/database state when a release update fails. Re-ran lint, typecheck, all 26 tests and the production build successfully. No live portfolio asset was created during the audit.
 
 The first parallel full-suite rerun had one unrelated SEO test exceed its 5-second timeout under worker contention; `npx vitest run tests/seo.test.ts --pool=threads --maxWorkers=1` passed all 4 SEO tests in 1.02s. The production build passed after the final consistency fixes.
+
+## 2026-12-29 - Editorial navigation correction
+
+The shared public masthead was also rendered inside `/admin`, so its logo incorrectly returned editors to the public homepage. Editorial routes now use the logo as a home control for `/admin`, expose direct Editorial desk, Website copy and Portfolio library links, and provide a deliberate View public website exit. Public routes retain the original masthead behavior. Lint, typecheck and production build passed; deployed as Vercel production deployment `dpl_3mUbVRd9Us1fVatjHcmHqYdDwTjQ` and pushed as commit `58be031`.
