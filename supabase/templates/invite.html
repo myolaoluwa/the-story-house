@@ -3,7 +3,8 @@
 <head><meta charset="utf-8"><title>Invitation to The Story House</title></head>
 <body>
 <h1>Set up your account</h1>
-<p>Open the <a href="{{ .SiteURL }}/client/verify?type=invite">invitation page</a> and enter this code with the email address that received the invitation.</p>
+<p><a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=invite&next=/reset-password?invite=1">Accept the invitation and set a password</a></p>
+<p>If the button does not open, use this code on the invitation page:</p>
 <p><strong>{{ .Token }}</strong></p>
 <p>Your account’s access depends on the roles assigned to you.</p>
 </body>
