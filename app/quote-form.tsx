@@ -106,7 +106,7 @@ export default function QuoteForm({
   }
   return (
     <section
-      className={embedded ? "enquire intake" : "enquire wrap"}
+      className={embedded ? "enquire intake" : "enquire quotePage wrap"}
       id="enquire"
       aria-label={title}
       tabIndex={-1}

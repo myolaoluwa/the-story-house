@@ -408,3 +408,9 @@ The shared public masthead was also rendered inside `/admin`, so its logo incorr
 Added the owner-supplied `IMG_6151.MP4` as `public/story-house-welcome.mp4` and replaced the previous concept-cover film in the homepage section with id `film`. The section remains the second post-hero story moment, keeps native controls and inline playback, and now has accurate accessible labeling and supporting copy for the welcome message. The original `public/studio.mp4` remains in place for preservation but is no longer used by the homepage section.
 
 Verification: `npm run lint`, `npm run typecheck`, `npm test` (14 files, 26 tests) and `npm run build` passed. The supplied video is 35 seconds, 960×540, 25 fps and includes audio. Rights/provenance were supplied by the owner; no additional public claim was inferred.
+
+## 2026-12-30 - Compact enquiry page layout
+
+Reduced the standalone `/request-a-quote` form page at desktop and mobile widths without changing the embedded homepage enquiry panel. The page now uses a narrower content measure, smaller heading scale, tighter field gaps, reduced section padding and a shorter message field for a more focused completion path.
+
+Verification: `npm run lint`, `npm run typecheck`, `npm test` (14 files, 26 tests) and `npm run build` passed.

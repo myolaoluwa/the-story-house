@@ -728,6 +728,22 @@ h3 {
 .enquire {
   align-items: start;
 }
+.quotePage {
+  width: min(90%, 1080px);
+  grid-template-columns: minmax(0, 32%) minmax(0, 61%);
+  padding-block: clamp(52px, 5vw, 82px);
+}
+.quotePage h1,
+.quotePage h2 {
+  font-size: clamp(38px, 3.6vw, 56px);
+  margin-block: 18px;
+}
+.quotePage .brief {
+  gap: 16px 18px;
+}
+.quotePage .brief textarea {
+  min-height: 112px;
+}
 .enquire p + p {
   margin-top: 1rem;
 }
@@ -827,6 +843,18 @@ h3 {
   .exampleInside,
   .enquire {
     display: block;
+  }
+  .quotePage {
+    width: min(91%, 560px);
+    padding-block: 42px 54px;
+  }
+  .quotePage .brief {
+    margin-top: 28px;
+    gap: 15px;
+  }
+  .quotePage h1,
+  .quotePage h2 {
+    font-size: clamp(34px, 10vw, 46px);
   }
   .proof,
   .brief,
