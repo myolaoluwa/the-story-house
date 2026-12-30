@@ -409,6 +409,8 @@ Added the owner-supplied `IMG_6151.MP4` as `public/story-house-welcome.mp4` and 
 
 Verification: `npm run lint`, `npm run typecheck`, `npm test` (14 files, 26 tests) and `npm run build` passed. The supplied video is 35 seconds, 960×540, 25 fps and includes audio. Rights/provenance were supplied by the owner; no additional public claim was inferred.
 
+The owner later supplied `IMG_6154.MP4` as the replacement. It now occupies the same `public/story-house-welcome.mp4` path used by the story section. The replacement is 35 seconds, 1920×1080, 25 fps and includes audio; no page layout or playback behavior changed.
+
 ## 2026-12-30 - Compact enquiry page layout
 
 Reduced the standalone `/request-a-quote` form page at desktop and mobile widths without changing the embedded homepage enquiry panel. The page now uses a narrower content measure, smaller heading scale, tighter field gaps, reduced section padding and a shorter message field for a more focused completion path.
