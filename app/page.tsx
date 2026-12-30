@@ -183,19 +183,18 @@ export default async function Home() {
       </div>
       <section id="film" className="wrap motion">
         <video
-          aria-label="Three concept book covers rotating in the studio"
+          aria-label="A welcome message from The Story House about writing, editing and publishing books"
           aria-describedby="film-note"
           controls
           playsInline
-          preload="none"
-          poster="/studio.jpg"
-          src="/studio.mp4"
+          preload="metadata"
+          src="/story-house-welcome.mp4"
         />
         <div>
           <h2>{film?.title ?? "What does your story look like?"}</h2>
           <p id="film-note">
             {film?.intro ??
-              "Watch three original cover studies turn in the light. A quiet seascape, a bold sunburst and a spiral of petals each suggest a different kind of story."}
+              "Meet The Story House and see how we help authors shape manuscripts into books they are proud to share."}
           </p>
           <CopyParagraphs body={film?.body} />
           <Link className="lineLink" href="/portfolio">

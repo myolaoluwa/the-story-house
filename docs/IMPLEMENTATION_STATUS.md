@@ -402,3 +402,9 @@ The first parallel full-suite rerun had one unrelated SEO test exceed its 5-seco
 ## 2026-12-29 - Editorial navigation correction
 
 The shared public masthead was also rendered inside `/admin`, so its logo incorrectly returned editors to the public homepage. Editorial routes now use the logo as a home control for `/admin`, expose direct Editorial desk, Website copy and Portfolio library links, and provide a deliberate View public website exit. Public routes retain the original masthead behavior. Lint, typecheck and production build passed; deployed as Vercel production deployment `dpl_3mUbVRd9Us1fVatjHcmHqYdDwTjQ` and pushed as commit `58be031`.
+
+## 2026-12-30 - Supplied welcome video in the story section
+
+Added the owner-supplied `IMG_6151.MP4` as `public/story-house-welcome.mp4` and replaced the previous concept-cover film in the homepage section with id `film`. The section remains the second post-hero story moment, keeps native controls and inline playback, and now has accurate accessible labeling and supporting copy for the welcome message. The original `public/studio.mp4` remains in place for preservation but is no longer used by the homepage section.
+
+Verification: `npm run lint`, `npm run typecheck`, `npm test` (14 files, 26 tests) and `npm run build` passed. The supplied video is 35 seconds, 960×540, 25 fps and includes audio. Rights/provenance were supplied by the owner; no additional public claim was inferred.
